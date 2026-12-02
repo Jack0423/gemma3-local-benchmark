@@ -1,0 +1,719 @@
+﻿model,condition,id,task,tier,group,expected,output,finish_reason,correct,final_found,raw_parse,fenced,tolerant_parse,root_object,schema_ok,field_acc,exact_strict,exact_tolerant,ttft_ms,total_ms,generation_tps,output_tokens
+27b-iq3,direct,FM01,math,regression,FM01,"""1026""","1026
+",stop,1,,,,,,,,,,123.3,231.2,46.38692259878095,6
+27b-iq3,direct,FM02,math,regression,FM02,"""39""","39
+",stop,1,,,,,,,,,,126.3,193.6,44.64285714285714,4
+27b-iq3,direct,FM03,math,regression,FM03,"""1625""","1625
+",stop,1,,,,,,,,,,130.8,238.5,46.42482428204009,6
+27b-iq3,direct,FM04,math,regression,FM04,"""27""",23,stop,0,,,,,,,,,,120.4,169.1,41.254125412541256,3
+27b-iq3,direct,FM05,math,regression,FM05,"""4.5""",4.5,stop,1,,,,,,,,,,132.6,200.4,44.286325858785666,4
+27b-iq3,direct,FM06,math,regression,FM06,"""12""","12
+",stop,1,,,,,,,,,,119.4,187.2,44.29024876356389,4
+27b-iq3,direct,FM07,math,regression,FM07,"""1.375""","1.125
+",stop,0,,,,,,,,,,119.9,246.5,47.40796927963591,7
+27b-iq3,direct,FM08,math,regression,FM08,"""135""","135
+",stop,1,,,,,,,,,,130.2,217.5,45.90683208428494,5
+27b-iq3,direct,FM09,math,regression,FM09,"""1260""","1260
+",stop,1,,,,,,,,,,120.3,229.5,45.893032519802844,6
+27b-iq3,direct,FM10,math,regression,FM10,"""1880""","2040
+",stop,0,,,,,,,,,,130.2,238.8,46.051540884557994,6
+27b-iq3,direct,FM11,math,regression,FM11,"""903""","901
+",stop,0,,,,,,,,,,139.9,227.8,45.60067488998837,5
+27b-iq3,direct,FM12,math,regression,FM12,"""900""","900
+",stop,1,,,,,,,,,,141.7,236.7,42.19631837122211,5
+27b-iq3,direct,FM13,math,regression,FM13,"""20""",20,stop,1,,,,,,,,,,140.8,190.3,40.43671653861706,3
+27b-iq3,direct,FM14,math,regression,FM14,"""16""",16,stop,1,,,,,,,,,,130.3,180.6,39.946471727884635,3
+27b-iq3,direct,FM15,math,regression,FM15,"""42""",42,stop,1,,,,,,,,,,128.4,178.6,39.91219317501497,3
+27b-iq3,direct,FM16,math,regression,FM16,"""9""","9
+",stop,1,,,,,,,,,,124.2,172.7,41.382164287192225,3
+27b-iq3,direct,FM17,math,regression,FM17,"""6""","4.8
+",stop,0,,,,,,,,,,132.1,221.9,44.57321149988857,5
+27b-iq3,direct,FM18,math,regression,FM18,"""2""","2.2
+",stop,0,,,,,,,,,,138.2,226.1,45.58144835052134,5
+27b-iq3,direct,FM19,math,regression,FM19,"""4""","4
+",stop,1,,,,,,,,,,140.7,190.1,40.76225415265464,3
+27b-iq3,direct,FM20,math,regression,FM20,"""180""","90
+",stop,0,,,,,,,,,,132.0,200.4,43.93801810246346,4
+27b-iq3,direct,FM21,math,regression,FM21,"""156""","120
+",stop,0,,,,,,,,,,135.1,221.5,46.302191251200966,5
+27b-iq3,direct,FM22,math,regression,FM22,"""42""","42
+",stop,1,,,,,,,,,,129.5,199.6,42.918454935622314,4
+27b-iq3,direct,FM23,math,regression,FM23,"""560""",420,stop,0,,,,,,,,,,136.3,206.2,43.05581468777358,4
+27b-iq3,direct,FM24,math,regression,FM24,"""10""","12.5
+",stop,0,,,,,,,,,,133.4,242.8,45.779580475924526,6
+27b-iq3,direct,FM25,math,regression,FM25,"""70""",50,stop,0,,,,,,,,,,143.1,191.3,41.495497738495374,3
+27b-iq3,direct,FM26,math,regression,FM26,"""176""","148
+",stop,0,,,,,,,,,,130.1,219.5,44.837017441599784,5
+27b-iq3,direct,FM27,math,regression,FM27,"""63""","63
+",stop,1,,,,,,,,,,122.3,190.4,44.17351356126866,4
+27b-iq3,direct,FM28,math,regression,FM28,"""78.5""","78.5
+",stop,1,,,,,,,,,,127.4,242.0,43.69865408145429,6
+27b-iq3,direct,FM29,math,regression,FM29,"""240""","240
+",stop,1,,,,,,,,,,143.1,233.3,44.41680731988985,5
+27b-iq3,direct,FM30,math,regression,FM30,"""3.5""","7.0
+",stop,0,,,,,,,,,,129.7,217.8,45.45402893148941,5
+27b-iq3,direct,FM31,math,regression,FM31,"""89""","82*5=410
+410-321=89
+89
+",stop,0,,,,,,,,,,124.3,590.6,49.3352609835306,24
+27b-iq3,direct,FM32,math,regression,FM32,"""32""","32
+",stop,1,,,,,,,,,,138.8,206.8,44.18717688126905,4
+27b-iq3,direct,FM33,math,regression,FM33,"""175""","190
+",stop,0,,,,,,,,,,130.8,219.1,45.35713070791142,5
+27b-iq3,direct,FM34,math,regression,FM34,"""15""","15
+",stop,1,,,,,,,,,,131.8,200.7,43.66176684616505,4
+27b-iq3,direct,FM35,math,regression,FM35,"""19""","11
+",stop,0,,,,,,,,,,137.9,206.8,43.566656985187336,4
+27b-iq3,direct,FM36,math,regression,FM36,"""6""","8
+",stop,0,,,,,,,,,,129.0,177.9,40.99788860873665,3
+27b-iq3,direct,FM37,math,regression,FM37,"""5""",5,stop,1,,,,,,,,,,139.1,168.1,34.899141481119564,2
+27b-iq3,direct,FM38,math,regression,FM38,"""5""","9
+",stop,0,,,,,,,,,,144.8,195.1,39.91936288696832,3
+27b-iq3,direct,FM39,math,regression,FM39,"""0.375""","0.375
+",stop,1,,,,,,,,,,129.6,258.3,46.67154124986388,7
+27b-iq3,direct,FM40,math,regression,FM40,"""100""","150
+",stop,0,,,,,,,,,,137.3,226.2,45.08261388995334,5
+27b-iq3,direct,FM41,math,regression,FM41,"""132""","99
+",stop,0,,,,,,,,,,126.8,195.7,43.608454225659216,4
+27b-iq3,direct,FM42,math,regression,FM42,"""7""","7
+",stop,1,,,,,,,,,,133.4,185.0,38.90596428432479,3
+27b-iq3,direct,FM43,math,regression,FM43,"""10""","9.285714285714286
+",stop,0,,,,,,,,,,125.5,498.7,48.243145453083535,19
+27b-iq3,direct,FM44,math,regression,FM44,"""5""","29
+",stop,0,,,,,,,,,,134.3,201.6,44.62492748449283,4
+27b-iq3,direct,FM45,math,regression,FM45,"""155""","165
+",stop,0,,,,,,,,,,136.6,226.4,44.60054635669287,5
+27b-iq3,direct,FM46,math,regression,FM46,"""189""","245.00
+",stop,0,,,,,,,,,,130.4,278.6,47.29442128519212,8
+27b-iq3,direct,FM47,math,regression,FM47,"""28""","29
+",stop,0,,,,,,,,,,137.9,208.0,42.90924694271615,4
+27b-iq3,direct,FM48,math,regression,FM48,"""12""","24
+",stop,0,,,,,,,,,,126.4,195.0,43.76431457789318,4
+27b-iq3,direct,FM49,math,regression,FM49,"""28""","32
+",stop,0,,,,,,,,,,134.7,204.3,43.15801588214984,4
+27b-iq3,direct,FM50,math,regression,FM50,"""605""","605
+",stop,1,,,,,,,,,,127.4,215.7,45.32988826182543,5
+27b-iq3,direct,FR01,choice,regression,passage-01,"""A""","A
+",stop,1,,,,,,,,,,137.1,186.0,40.92322802422655,3
+27b-iq3,direct,FR02,choice,regression,passage-01,"""B""","B
+",stop,1,,,,,,,,,,136.9,185.9,40.85217639969769,3
+27b-iq3,direct,FR03,choice,regression,passage-02,"""B""","B
+",stop,1,,,,,,,,,,140.3,189.8,40.51863857374392,3
+27b-iq3,direct,FR04,choice,regression,passage-02,"""C""","C
+",stop,1,,,,,,,,,,129.0,177.9,40.99620785077381,3
+27b-iq3,direct,FR05,choice,regression,passage-03,"""C""","C
+",stop,1,,,,,,,,,,149.9,198.6,41.15734452813104,3
+27b-iq3,direct,FR06,choice,regression,passage-03,"""B""","B
+",stop,1,,,,,,,,,,133.8,184.5,39.541320680110715,3
+27b-iq3,direct,FR07,choice,regression,passage-04,"""C""","C
+",stop,1,,,,,,,,,,146.3,198.1,38.704183922282,3
+27b-iq3,direct,FR08,choice,regression,passage-04,"""D""","D
+",stop,1,,,,,,,,,,152.5,201.5,40.93998198640793,3
+27b-iq3,direct,FR09,choice,regression,passage-05,"""A""","A
+",stop,1,,,,,,,,,,143.1,191.7,41.24816961247345,3
+27b-iq3,direct,FR10,choice,regression,passage-05,"""A""","A
+",stop,1,,,,,,,,,,142.5,190.8,41.561896053697964,3
+27b-iq3,direct,FR11,choice,regression,passage-06,"""C""","C
+",stop,1,,,,,,,,,,143.8,191.8,41.79466282155769,3
+27b-iq3,direct,FR12,choice,regression,passage-06,"""C""","C
+",stop,1,,,,,,,,,,134.8,183.0,41.55844155844156,3
+27b-iq3,direct,FR13,choice,regression,passage-07,"""C""","C
+",stop,1,,,,,,,,,,144.4,194.1,40.37223197884495,3
+27b-iq3,direct,FR14,choice,regression,passage-07,"""C""","C
+",stop,1,,,,,,,,,,134.4,183.3,41.008816895632556,3
+27b-iq3,direct,FR15,choice,regression,passage-08,"""A""","A
+",stop,1,,,,,,,,,,143.7,192.5,41.077883667433454,3
+27b-iq3,direct,FR16,choice,regression,passage-08,"""A""","A
+",stop,1,,,,,,,,,,131.6,179.9,41.477425910947964,3
+27b-iq3,direct,FR17,choice,regression,passage-09,"""C""","C
+",stop,1,,,,,,,,,,159.4,206.9,42.069835927639886,3
+27b-iq3,direct,FR18,choice,regression,passage-09,"""D""","D
+",stop,1,,,,,,,,,,144.4,193.5,40.9240653966565,3
+27b-iq3,direct,FR19,choice,regression,passage-10,"""D""","D
+",stop,1,,,,,,,,,,143.4,192.9,40.61408496466574,3
+27b-iq3,direct,FR20,choice,regression,passage-10,"""D""","D
+",stop,1,,,,,,,,,,144.5,192.1,42.11856375697589,3
+27b-iq3,direct,FR21,choice,regression,passage-11,"""A""","A
+",stop,1,,,,,,,,,,153.2,201.8,41.21926588487459,3
+27b-iq3,direct,FR22,choice,regression,passage-11,"""C""","C
+",stop,1,,,,,,,,,,146.5,195.4,41.01049868766404,3
+27b-iq3,direct,FR23,choice,regression,passage-12,"""D""","D
+",stop,1,,,,,,,,,,142.4,190.9,41.38644593895499,3
+27b-iq3,direct,FR24,choice,regression,passage-12,"""D""","D
+",stop,1,,,,,,,,,,147.8,200.8,37.97155930208274,3
+27b-iq3,direct,FR25,choice,regression,passage-13,"""B""","B
+",stop,1,,,,,,,,,,148.4,198.5,40.016807058964766,3
+27b-iq3,direct,FR26,choice,regression,passage-13,"""D""","D
+",stop,1,,,,,,,,,,134.8,184.2,40.59759662227996,3
+27b-iq3,direct,FR27,choice,regression,passage-14,"""C""","C
+",stop,1,,,,,,,,,,143.7,193.3,40.46698905367946,3
+27b-iq3,direct,FR28,choice,regression,passage-14,"""D""","D
+",stop,1,,,,,,,,,,132.6,182.9,39.95684660566588,3
+27b-iq3,direct,FR29,choice,regression,passage-15,"""C""","C
+",stop,1,,,,,,,,,,138.7,186.4,41.93927193423922,3
+27b-iq3,direct,FR30,choice,regression,passage-15,"""C""","C
+",stop,1,,,,,,,,,,133.5,183.5,40.05206768799439,3
+27b-iq3,direct,FR31,choice,regression,passage-16,"""B""","B
+",stop,1,,,,,,,,,,146.3,195.8,40.49566696363489,3
+27b-iq3,direct,FR32,choice,regression,passage-16,"""A""","A
+",stop,1,,,,,,,,,,134.8,182.9,41.67621746650274,3
+27b-iq3,direct,FR33,choice,regression,passage-17,"""A""","A
+",stop,1,,,,,,,,,,136.1,184.9,41.16751060063398,3
+27b-iq3,direct,FR34,choice,regression,passage-17,"""A""","A
+",stop,1,,,,,,,,,,143.2,192.4,40.78552929420642,3
+27b-iq3,direct,FR35,choice,regression,passage-18,"""D""","D
+",stop,1,,,,,,,,,,143.6,193.7,40.10507529727887,3
+27b-iq3,direct,FR36,choice,regression,passage-18,"""D""","D
+",stop,1,,,,,,,,,,144.7,192.5,41.972717733473246,3
+27b-iq3,direct,FR37,choice,regression,passage-19,"""C""","C
+",stop,1,,,,,,,,,,152.0,199.6,42.09019929709367,3
+27b-iq3,direct,FR38,choice,regression,passage-19,"""C""","C
+",stop,1,,,,,,,,,,144.0,193.4,40.64792797187163,3
+27b-iq3,direct,FR39,choice,regression,passage-20,"""A""","A
+",stop,1,,,,,,,,,,143.1,193.1,40.17112900958082,3
+27b-iq3,direct,FR40,choice,regression,passage-20,"""A""","A
+",stop,1,,,,,,,,,,136.1,184.6,41.282225937622556,3
+27b-iq3,direct,FR41,choice,regression,passage-21,"""B""","B
+",stop,1,,,,,,,,,,151.1,204.0,37.93410845361607,3
+27b-iq3,direct,FR42,choice,regression,passage-21,"""A""","A
+",stop,1,,,,,,,,,,142.5,194.2,38.82741215298,3
+27b-iq3,direct,FR43,choice,regression,passage-22,"""C""","C
+",stop,1,,,,,,,,,,139.4,188.4,40.86553196706238,3
+27b-iq3,direct,FR44,choice,regression,passage-22,"""B""","B
+",stop,1,,,,,,,,,,131.5,180.5,40.935792209918745,3
+27b-iq3,direct,FR45,choice,regression,passage-23,"""B""","B
+",stop,1,,,,,,,,,,141.0,189.4,41.465386768395085,3
+27b-iq3,direct,FR46,choice,regression,passage-23,"""D""","D
+",stop,1,,,,,,,,,,134.0,184.7,39.59768749505029,3
+27b-iq3,direct,FR47,choice,regression,passage-24,"""C""","C
+",stop,1,,,,,,,,,,139.2,188.0,41.16835800004117,3
+27b-iq3,direct,FR48,choice,regression,passage-24,"""A""","A
+",stop,1,,,,,,,,,,129.8,178.5,41.17344312918168,3
+27b-iq3,direct,FR49,choice,regression,passage-25,"""D""","D
+",stop,1,,,,,,,,,,148.1,197.9,40.36571336306941,3
+27b-iq3,direct,FR50,choice,regression,passage-25,"""B""","B
+",stop,1,,,,,,,,,,147.2,195.3,41.71794497403058,3
+27b-iq3,direct,FJ01,json,regression,template-01,"{""item"": ""綠茶"", ""qty"": 2}","```json
+[
+  {
+    ""item"": ""綠茶"",
+    ""qty"": 2
+  }
+]
+```
+",stop,0,,0,1,1,0,0,0.0,0,0,134.7,767.7,48.984751520897525,32
+27b-iq3,direct,FJ02,json,regression,template-02,"{""city"": ""台南"", ""confirmed"": false}","```json
+{
+  ""city"": ""台南"",
+  ""confirmed"": false
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,144.4,639.0,48.53897679836909,25
+27b-iq3,direct,FJ03,json,regression,template-03,"{""name"": ""小晴"", ""email"": ""user1@example.com"", ""phone"": null}","```json
+{
+  ""name"": ""小晴"",
+  ""email"": ""user1@example.com"",
+  ""phone"": null
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,149.7,924.9,47.72912560241897,38
+27b-iq3,direct,FJ04,json,regression,template-04,"{""items"": [""綠茶"", ""布丁"", ""紅茶""]}","```json
+{
+  ""items"": [""綠茶"", ""布丁"", ""紅茶""]
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,137.1,646.1,49.11938761877067,26
+27b-iq3,direct,FJ05,json,regression,template-05,"{""time"": ""13:30"", ""online"": true, ""room"": null}","```json
+{
+  ""time"": ""13:30"",
+  ""online"": true,
+  ""room"": null
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,133.7,816.1,49.82685169037594,35
+27b-iq3,direct,FJ06,json,regression,template-06,"{""amount"": 125, ""currency"": ""TWD"", ""paid"": true}","```json
+{
+  ""amount"": 125,
+  ""currency"": ""TWD"",
+  ""paid"": true
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,136.4,823.5,49.49392462075281,35
+27b-iq3,direct,FJ07,json,regression,template-07,"{""recipient"": {""name"": ""小晴"", ""city"": ""台南""}, ""fragile"": true}","```json
+{
+  ""recipient"": {
+    ""name"": ""小晴"",
+    ""city"": ""台南""
+  },
+  ""fragile"": true
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,148.0,1037.3,48.358292210041434,44
+27b-iq3,direct,FJ08,json,regression,template-08,"{""title"": ""整理台南行程"", ""done"": false, ""tags"": []}","```json
+{
+  ""title"": ""整理台南行程"",
+  ""done"": false,
+  ""tags"": []
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,148.7,818.5,49.27071871048078,34
+27b-iq3,direct,FJ09,json,regression,template-09,"{""item"": ""綠茶"", ""qty"": 1}","```json
+{
+  ""item"": ""綠茶"",
+  ""qty"": 1
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,139.2,651.1,48.8530285946547,26
+27b-iq3,direct,FJ10,json,regression,template-10,"{""author"": ""小晴"", ""message"": ""請在門口等我，不要按門鈴！""}","```json
+{
+  ""author"": ""小晴"",
+  ""message"": ""請在門口等我，不要按門鈴！""
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,139.5,889.4,49.34307036588553,38
+27b-iq3,direct,FJ11,json,regression,template-01,"{""item"": ""蛋塔"", ""qty"": 4}","```json
+{""item"": ""蛋塔"", ""qty"": 4}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,132.8,541.2,46.53589264414493,20
+27b-iq3,direct,FJ12,json,regression,template-02,"{""city"": ""新竹"", ""confirmed"": false}","```json
+{
+  ""city"": ""新竹"",
+  ""confirmed"": false
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,148.3,640.4,48.785148174724014,25
+27b-iq3,direct,FJ13,json,regression,template-03,"{""name"": ""阿哲"", ""email"": ""user2@example.com"", ""phone"": null}","```json
+{
+  ""name"": ""阿哲"",
+  ""email"": ""user2@example.com"",
+  ""phone"": null
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,144.6,902.0,48.8576552022839,38
+27b-iq3,direct,FJ14,json,regression,template-04,"{""items"": [""蛋塔"", ""布丁"", ""紅茶""]}","```json
+{
+  ""items"": [""蛋塔"", ""布丁"", ""紅茶""]
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,151.4,663.6,48.82640844657804,26
+27b-iq3,direct,FJ15,json,regression,template-05,"{""time"": ""14:30"", ""online"": true, ""room"": null}","```json
+{
+  ""time"": ""14:30"",
+  ""online"": true,
+  ""room"": null
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,152.4,855.4,48.37378709842643,35
+27b-iq3,direct,FJ16,json,regression,template-06,"{""amount"": 200, ""currency"": ""TWD"", ""paid"": true}","```json
+{
+  ""amount"": 200,
+  ""currency"": ""TWD"",
+  ""paid"": true
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,150.2,846.2,48.86356287231519,35
+27b-iq3,direct,FJ17,json,regression,template-07,"{""recipient"": {""name"": ""阿哲"", ""city"": ""新竹""}, ""fragile"": true}","```json
+{
+  ""recipient"": {
+    ""name"": ""阿哲"",
+    ""city"": ""新竹""
+  },
+  ""fragile"": true
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,146.8,1025.9,48.92418003643146,44
+27b-iq3,direct,FJ18,json,regression,template-08,"{""title"": ""整理新竹行程"", ""done"": false, ""tags"": []}","```json
+{
+  ""title"": ""整理新竹行程"",
+  ""done"": false,
+  ""tags"": []
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,156.6,826.4,49.283374925514906,34
+27b-iq3,direct,FJ19,json,regression,template-09,"{""item"": ""蛋塔"", ""qty"": 2}","```json
+{
+  ""item"": ""蛋塔"",
+  ""qty"": 2
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,159.6,686.5,47.454088169695815,26
+27b-iq3,direct,FJ20,json,regression,template-10,"{""author"": ""阿哲"", ""message"": ""請在門口等我，不要按門鈴！""}","```json
+{
+  ""author"": ""阿哲"",
+  ""message"": ""請在門口等我，不要按門鈴！""
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,153.3,906.4,49.140571252500195,38
+27b-iq3,direct,FJ21,json,regression,template-01,"{""item"": ""豆漿"", ""qty"": 6}","```json
+{""item"": ""豆漿"", ""qty"": 6}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,129.9,519.0,48.86077251452965,20
+27b-iq3,direct,FJ22,json,regression,template-02,"{""city"": ""嘉義"", ""confirmed"": false}","```json
+{
+  ""city"": ""嘉義"",
+  ""confirmed"": false
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,147.4,638.3,48.899456604788476,25
+27b-iq3,direct,FJ23,json,regression,template-03,"{""name"": ""小雯"", ""email"": ""user3@example.com"", ""phone"": null}","```json
+{
+  ""name"": ""小雯"",
+  ""email"": ""user3@example.com"",
+  ""phone"": null
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,144.7,900.3,48.972763202130444,38
+27b-iq3,direct,FJ24,json,regression,template-04,"{""items"": [""豆漿"", ""布丁"", ""紅茶""]}","```json
+{
+  ""items"": [""豆漿"", ""布丁"", ""紅茶""]
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,140.0,670.0,47.172303442446015,26
+27b-iq3,direct,FJ25,json,regression,template-05,"{""time"": ""15:30"", ""online"": true, ""room"": null}","```json
+{
+  ""time"": ""15:30"",
+  ""online"": true,
+  ""room"": null
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,155.0,852.0,48.77824834440886,35
+27b-iq3,direct,FJ26,json,regression,template-06,"{""amount"": 275, ""currency"": ""TWD"", ""paid"": true}","```json
+{
+  ""amount"": 275,
+  ""currency"": ""TWD"",
+  ""paid"": true
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,164.0,864.6,48.53613586691963,35
+27b-iq3,direct,FJ27,json,regression,template-07,"{""recipient"": {""name"": ""小雯"", ""city"": ""嘉義""}, ""fragile"": true}","```json
+{
+  ""recipient"": {
+    ""name"": ""小雯"",
+    ""city"": ""嘉義""
+  },
+  ""fragile"": true
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,161.7,1061.6,47.78834431168669,44
+27b-iq3,direct,FJ28,json,regression,template-08,"{""title"": ""整理嘉義行程"", ""done"": false, ""tags"": []}","```json
+{
+  ""title"": ""整理嘉義行程"",
+  ""done"": false,
+  ""tags"": []
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,157.6,859.5,47.023484668206564,34
+27b-iq3,direct,FJ29,json,regression,template-09,"{""item"": ""豆漿"", ""qty"": 3}","```json
+{
+  ""item"": ""豆漿"",
+  ""qty"": 3
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,169.9,683.5,48.67525427952836,26
+27b-iq3,direct,FJ30,json,regression,template-10,"{""author"": ""小雯"", ""message"": ""請在門口等我，不要按門鈴！""}","```json
+{
+  ""author"": ""小雯"",
+  ""message"": ""請在門口等我，不要按門鈴！""
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,154.1,881.5,50.8812774776088,38
+27b-iq3,direct,FJ31,json,regression,template-01,"{""item"": ""飯糰"", ""qty"": 8}","```json
+{""item"": ""飯糰"", ""qty"": 8}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,128.5,505.0,50.47137608878712,20
+27b-iq3,direct,FJ32,json,regression,template-02,"{""city"": ""花蓮"", ""confirmed"": false}","```json
+{
+  ""city"": ""花蓮"",
+  ""confirmed"": false
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,135.1,610.2,50.5248266366886,25
+27b-iq3,direct,FJ33,json,regression,template-03,"{""name"": ""家豪"", ""email"": ""user4@example.com"", ""phone"": null}","```json
+{
+  ""name"": ""家豪"",
+  ""email"": ""user4@example.com"",
+  ""phone"": null
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,150.3,874.8,51.075413538297596,38
+27b-iq3,direct,FJ34,json,regression,template-04,"{""items"": [""飯糰"", ""布丁"", ""紅茶""]}","```json
+{
+  ""items"": [""飯糰"", ""布丁"", ""紅茶""]
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,136.5,627.4,50.92655779247631,26
+27b-iq3,direct,FJ35,json,regression,template-05,"{""time"": ""16:30"", ""online"": true, ""room"": null}","```json
+{
+  ""time"": ""16:30"",
+  ""online"": true,
+  ""room"": null
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,140.4,806.7,51.0271464419071,35
+27b-iq3,direct,FJ36,json,regression,template-06,"{""amount"": 350, ""currency"": ""TWD"", ""paid"": true}","```json
+{
+  ""amount"": 350,
+  ""currency"": ""TWD"",
+  ""paid"": true
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,147.0,814.0,50.98628468941855,35
+27b-iq3,direct,FJ37,json,regression,template-07,"{""recipient"": {""name"": ""家豪"", ""city"": ""花蓮""}, ""fragile"": true}","```json
+{
+  ""recipient"": {
+    ""name"": ""家豪"",
+    ""city"": ""花蓮""
+  },
+  ""fragile"": true
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,148.6,1007.4,50.06764954508301,44
+27b-iq3,direct,FJ38,json,regression,template-08,"{""title"": ""整理花蓮行程"", ""done"": false, ""tags"": []}","```json
+{
+  ""title"": ""整理花蓮行程"",
+  ""done"": false,
+  ""tags"": []
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,144.0,797.1,50.521829257650616,34
+27b-iq3,direct,FJ39,json,regression,template-09,"{""item"": ""飯糰"", ""qty"": 4}","```json
+{
+  ""item"": ""飯糰"",
+  ""qty"": 4
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,141.2,638.6,50.27227463944725,26
+27b-iq3,direct,FJ40,json,regression,template-10,"{""author"": ""家豪"", ""message"": ""請在門口等我，不要按門鈴！""}","```json
+{
+  ""author"": ""家豪"",
+  ""message"": ""請在門口等我，不要按門鈴！""
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,149.5,884.1,50.374335773538775,38
+27b-iq3,direct,FJ41,json,regression,template-01,"{""item"": ""咖啡"", ""qty"": 10}","```json
+{""item"": ""咖啡"", ""qty"": 10}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,141.9,520.5,50.195763477562494,20
+27b-iq3,direct,FJ42,json,regression,template-02,"{""city"": ""高雄"", ""confirmed"": false}","```json
+{
+  ""city"": ""高雄"",
+  ""confirmed"": false
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,145.0,596.9,50.897567538859185,24
+27b-iq3,direct,FJ43,json,regression,template-03,"{""name"": ""怡君"", ""email"": ""user5@example.com"", ""phone"": null}","```json
+{
+  ""name"": ""怡君"",
+  ""email"": ""user5@example.com"",
+  ""phone"": null
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,144.8,869.9,51.039762734075936,38
+27b-iq3,direct,FJ44,json,regression,template-04,"{""items"": [""咖啡"", ""布丁"", ""紅茶""]}","```json
+{
+  ""items"": [""咖啡"", ""布丁"", ""紅茶""]
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,135.6,630.0,48.55979734377909,25
+27b-iq3,direct,FJ45,json,regression,template-05,"{""time"": ""17:30"", ""online"": true, ""room"": null}","```json
+{
+  ""time"": ""17:30"",
+  ""online"": true,
+  ""room"": null
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,155.0,859.7,48.26200020440376,35
+27b-iq3,direct,FJ46,json,regression,template-06,"{""amount"": 425, ""currency"": ""TWD"", ""paid"": true}","```json
+{
+  ""amount"": 425,
+  ""currency"": ""TWD"",
+  ""paid"": true
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,143.7,812.7,50.83473627237851,35
+27b-iq3,direct,FJ47,json,regression,template-07,"{""recipient"": {""name"": ""怡君"", ""city"": ""高雄""}, ""fragile"": true}","```json
+{
+  ""recipient"": {
+    ""name"": ""怡君"",
+    ""city"": ""高雄""
+  },
+  ""fragile"": true
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,143.8,1036.0,47.080557075086766,43
+27b-iq3,direct,FJ48,json,regression,template-08,"{""title"": ""整理高雄行程"", ""done"": false, ""tags"": []}","```json
+{
+  ""title"": ""整理高雄行程"",
+  ""done"": false,
+  ""tags"": []
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,169.5,826.2,48.73799065449029,33
+27b-iq3,direct,FJ49,json,regression,template-09,"{""item"": ""咖啡"", ""qty"": 5}","```json
+{
+  ""item"": ""咖啡"",
+  ""qty"": 5
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,148.5,633.0,49.55339998265631,25
+27b-iq3,direct,FJ50,json,regression,template-10,"{""author"": ""怡君"", ""message"": ""請在門口等我，不要按門鈴！""}","```json
+{
+  ""author"": ""怡君"",
+  ""message"": ""請在門口等我，不要按門鈴！""
+}
+```
+",stop,0,,0,1,1,1,1,1.0,0,1,157.8,958.1,46.24462406245274,38
+27b-iq3,direct,HM01,math,hard,HM01,"""117""","67.5
+",stop,0,,,,,,,,,,160.6,273.8,44.27795931741098,6
+27b-iq3,direct,HM02,math,hard,HM02,"""60""","84
+",stop,0,,,,,,,,,,143.0,214.3,42.21606180431448,4
+27b-iq3,direct,HM03,math,hard,HM03,"""64""","62
+",stop,0,,,,,,,,,,155.9,227.8,41.804854937153365,4
+27b-iq3,direct,HM04,math,hard,HM04,"""3.6""","2.5
+",stop,0,,,,,,,,,,169.2,261.3,43.47022832737429,5
+27b-iq3,direct,HM05,math,hard,HM05,"""40""",37,stop,0,,,,,,,,,,156.4,207.8,39.032006245120996,3
+27b-iq3,direct,HM06,math,hard,HM06,"""5""","3.75
+",stop,0,,,,,,,,,,155.5,276.0,41.512723649798666,6
+27b-iq3,direct,HM07,math,hard,HM07,"""6.75""","15
+",stop,0,,,,,,,,,,165.3,239.8,40.354582262815946,4
+27b-iq3,direct,HM08,math,hard,HM08,"""21218""","21218.00
+",stop,1,,,,,,,,,,157.3,361.1,44.10575580113204,10
+27b-iq3,direct,HM09,math,hard,HM09,"""60""","60
+",stop,1,,,,,,,,,,143.1,214.9,41.85910226178683,4
+27b-iq3,direct,HM10,math,hard,HM10,"""52""","38
+",stop,0,,,,,,,,,,145.6,216.7,42.27972264501945,4
+27b-iq3,direct,HM11,math,hard,HM11,"""75""",75,stop,1,,,,,,,,,,156.7,206.0,40.74232516449714,3
+27b-iq3,direct,HM12,math,hard,HM12,"""96""","96
+",stop,1,,,,,,,,,,162.9,232.8,42.93258153612777,4
+27b-iq3,direct,HM13,math,hard,HM13,"""30""","24
+",stop,0,,,,,,,,,,159.4,229.5,42.86142900004286,4
+27b-iq3,direct,HM14,math,hard,HM14,"""4""","13
+",stop,0,,,,,,,,,,142.4,215.3,41.2535581193878,4
+27b-iq3,direct,HM15,math,hard,HM15,"""1920""","1440
+",stop,0,,,,,,,,,,148.7,259.0,45.39924092469174,6
+27b-iq3,direct,HM16,math,hard,HM16,"""7""","10.5
+",stop,0,,,,,,,,,,135.4,244.2,46.0273770838895,6
+27b-iq3,direct,HM17,math,hard,HM17,"""1000""","1000
+",stop,1,,,,,,,,,,132.3,244.4,44.704325590544144,6
+27b-iq3,direct,HM18,math,hard,HM18,"""384""","384
+",stop,1,,,,,,,,,,138.6,228.1,44.84656867691411,5
+27b-iq3,direct,HM19,math,hard,HM19,"""47""","23
+",stop,0,,,,,,,,,,145.5,216.9,42.16444132115249,4
+27b-iq3,direct,HM20,math,hard,HM20,"""20""",20,stop,1,,,,,,,,,,144.3,194.4,40.00960230455309,3
+27b-iq3,direct,HM21,math,hard,HM21,"""35""",35,stop,1,,,,,,,,,,134.8,186.4,38.854567354392515,3
+27b-iq3,direct,HM22,math,hard,HM22,"""5""","6
+",stop,0,,,,,,,,,,145.0,196.8,38.71692123042376,3
+27b-iq3,direct,HM23,math,hard,HM23,"""0.3""","0.4666666667
+",stop,0,,,,,,,,,,149.2,419.8,48.068567963408725,14
+27b-iq3,direct,HM24,math,hard,HM24,"""95""","95
+",stop,1,,,,,,,,,,135.4,205.6,42.840006854401096,4
+27b-iq3,direct,HM25,math,hard,HM25,"""168""","1200 * 0.35 * (1 - 0.6) = 168
+",stop,0,,,,,,,,,,154.4,684.5,47.17951427746461,26
+27b-iq3,direct,HM26,math,hard,HM26,"""48""","48
+",stop,1,,,,,,,,,,156.8,229.8,41.180507892930684,4
+27b-iq3,direct,HM27,math,hard,HM27,"""282.6""","282.6
+",stop,1,,,,,,,,,,147.9,277.0,46.5361585952285,7
+27b-iq3,direct,HM28,math,hard,HM28,"""50""","50
+",stop,1,,,,,,,,,,154.7,224.8,42.8510212826739,4
+27b-iq3,direct,HM29,math,hard,HM29,"""15""","15
+",stop,1,,,,,,,,,,138.5,208.9,42.71982912068352,4
+27b-iq3,direct,HM30,math,hard,HM30,"""48""","50.4
+",stop,0,,,,,,,,,,154.8,268.9,43.867730020442366,6
+27b-iq3,direct,HM31,math,hard,HM31,"""4""","-16
+",stop,0,,,,,,,,,,153.4,247.0,42.78532463365066,5
+27b-iq3,direct,HM32,math,hard,HM32,"""8""","10
+",stop,0,,,,,,,,,,147.7,224.0,39.395929087327644,4
+27b-iq3,direct,HM33,math,hard,HM33,"""60""",60,stop,1,,,,,,,,,,142.3,191.6,40.8313257931485,3
+27b-iq3,direct,HM34,math,hard,HM34,"""72""","72
+",stop,1,,,,,,,,,,143.4,215.0,41.98681613973213,4
+27b-iq3,direct,HM35,math,hard,HM35,"""7""",7,stop,1,,,,,,,,,,144.6,173.3,35.03363228699551,2
+27b-iq3,direct,HM36,math,hard,HM36,"""24""","84
+",stop,0,,,,,,,,,,135.5,204.7,43.482672155146176,4
+27b-iq3,direct,HM37,math,hard,HM37,"""1200""","450
+",stop,0,,,,,,,,,,146.6,240.3,42.7780035505743,5
+27b-iq3,direct,HM38,math,hard,HM38,"""21""","21
+",stop,1,,,,,,,,,,149.1,226.9,38.58024691358025,4
+27b-iq3,direct,HM39,math,hard,HM39,"""100""","100
+",stop,1,,,,,,,,,,146.6,238.1,43.800575977574105,5
+27b-iq3,direct,HM40,math,hard,HM40,"""132""","120
+",stop,0,,,,,,,,,,158.1,245.0,46.19257685289974,5
+27b-iq3,direct,HM41,math,hard,HM41,"""20""","20
+",stop,1,,,,,,,,,,169.1,249.5,37.38364340988673,4
+27b-iq3,direct,HM42,math,hard,HM42,"""50""","25
+",stop,0,,,,,,,,,,150.9,221.0,42.87245444801715,4
+27b-iq3,direct,HM43,math,hard,HM43,"""120""","180
+",stop,0,,,,,,,,,,155.9,243.5,45.73623910905806,5
+27b-iq3,direct,HM44,math,hard,HM44,"""600""","600
+",stop,1,,,,,,,,,,143.8,238.8,42.185192997257964,5
+27b-iq3,direct,HM45,math,hard,HM45,"""12000""","8000
+",stop,0,,,,,,,,,,160.7,269.9,45.88376724082554,6
+27b-iq3,direct,HM46,math,hard,HM46,"""96""","96
+",stop,1,,,,,,,,,,140.6,212.4,41.828753084870534,4
+27b-iq3,direct,HM47,math,hard,HM47,"""24""","24
+",stop,1,,,,,,,,,,147.5,218.3,42.50797024442083,4
+27b-iq3,direct,HM48,math,hard,HM48,"""8750""","6300
+",stop,0,,,,,,,,,,153.5,266.3,44.45076633121155,6
+27b-iq3,direct,HM49,math,hard,HM49,"""10""","30
+",stop,0,,,,,,,,,,162.1,233.3,42.29402808323465,4
+27b-iq3,direct,HM50,math,hard,HM50,"""6""","3
+",stop,0,,,,,,,,,,141.9,191.3,40.62150908906266,3
+27b-iq3,direct,HR01,choice,hard,HR01,"""A""","A
+",stop,1,,,,,,,,,,177.5,227.1,40.53177691309987,3
+27b-iq3,direct,HR02,choice,hard,HR02,"""D""","D
+",stop,1,,,,,,,,,,148.0,196.6,41.43188597944979,3
+27b-iq3,direct,HR03,choice,hard,HR03,"""D""","D
+",stop,1,,,,,,,,,,156.5,206.1,40.484190923444395,3
+27b-iq3,direct,HR04,choice,hard,HR04,"""B""","B
+",stop,1,,,,,,,,,,147.0,196.1,40.844667728628025,3
+27b-iq3,direct,HR05,choice,hard,HR05,"""A""","A
+",stop,1,,,,,,,,,,149.8,199.9,39.9536537616365,3
+27b-iq3,direct,HR06,choice,hard,HR06,"""A""","A
+",stop,1,,,,,,,,,,158.0,208.4,39.76696558169129,3
+27b-iq3,direct,HR07,choice,hard,HR07,"""D""","D
+",stop,1,,,,,,,,,,172.7,222.3,40.4040404040404,3
+27b-iq3,direct,HR08,choice,hard,HR08,"""D""","D
+",stop,1,,,,,,,,,,151.6,203.4,38.77096055054764,3
+27b-iq3,direct,HR09,choice,hard,HR09,"""C""","C
+",stop,1,,,,,,,,,,179.2,230.0,39.51163617685408,3
+27b-iq3,direct,HR10,choice,hard,HR10,"""B""","B
+",stop,1,,,,,,,,,,163.4,215.5,38.37224918938623,3
+27b-iq3,direct,HR11,choice,hard,HR11,"""C""","C
+",stop,1,,,,,,,,,,167.8,217.2,40.59512452554448,3
+27b-iq3,direct,HR12,choice,hard,HR12,"""C""","C
+",stop,1,,,,,,,,,,162.3,209.9,42.1203378051092,3
+27b-iq3,direct,HR13,choice,hard,HR13,"""B""","B
+",stop,1,,,,,,,,,,170.9,221.9,39.34297236156191,3
+27b-iq3,direct,HR14,choice,hard,HR14,"""A""","A
+",stop,1,,,,,,,,,,165.3,215.6,39.93689969847641,3
+27b-iq3,direct,HR15,choice,hard,HR15,"""A""","C
+",stop,0,,,,,,,,,,166.2,215.7,40.58853373921867,3
+27b-iq3,direct,HR16,choice,hard,HR16,"""A""","A
+",stop,1,,,,,,,,,,167.3,219.4,38.67275117951891,3
+27b-iq3,direct,HR17,choice,hard,HR17,"""D""","A
+",stop,0,,,,,,,,,,163.6,211.8,41.615514263717515,3
+27b-iq3,direct,HR18,choice,hard,HR18,"""A""","B
+",stop,0,,,,,,,,,,151.8,200.6,41.12603072114495,3
+27b-iq3,direct,HR19,choice,hard,HR19,"""A""","A
+",stop,1,,,,,,,,,,171.8,221.8,40.10427110487267,3
+27b-iq3,direct,HR20,choice,hard,HR20,"""D""","D
+",stop,1,,,,,,,,,,158.5,207.4,41.089698812507706,3
+27b-iq3,direct,HR21,choice,hard,HR21,"""B""","B
+",stop,1,,,,,,,,,,155.6,204.4,41.09476452699926,3
+27b-iq3,direct,HR22,choice,hard,HR22,"""C""","C
+",stop,1,,,,,,,,,,161.6,210.4,41.15903852486006,3
+27b-iq3,direct,HR23,choice,hard,HR23,"""B""","B
+",stop,1,,,,,,,,,,150.9,200.3,40.712468193384225,3
+27b-iq3,direct,HR24,choice,hard,HR24,"""B""","B
+",stop,1,,,,,,,,,,153.8,201.5,41.98593471187152,3
+27b-iq3,direct,HR25,choice,hard,HR25,"""C""","C
+",stop,1,,,,,,,,,,146.8,194.7,41.90412336573919,3
+27b-iq3,direct,HR26,choice,hard,HR26,"""A""","D
+",stop,0,,,,,,,,,,165.2,214.7,40.538349278417385,3
+27b-iq3,direct,HR27,choice,hard,HR27,"""C""","C
+",stop,1,,,,,,,,,,157.2,205.7,41.385589537722964,3
+27b-iq3,direct,HR28,choice,hard,HR28,"""B""","B
+",stop,1,,,,,,,,,,182.2,230.2,41.79204279505182,3
+27b-iq3,direct,HR29,choice,hard,HR29,"""C""","C
+",stop,1,,,,,,,,,,168.0,216.5,41.3633355393779,3
+27b-iq3,direct,HR30,choice,hard,HR30,"""D""","D
+",stop,1,,,,,,,,,,155.5,204.0,41.46624647536905,3

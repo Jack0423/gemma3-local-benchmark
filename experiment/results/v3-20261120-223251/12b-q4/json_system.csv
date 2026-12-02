@@ -1,0 +1,92 @@
+﻿model,condition,id,task,tier,group,expected,output,finish_reason,correct,final_found,raw_parse,fenced,tolerant_parse,root_object,schema_ok,field_acc,exact_strict,exact_tolerant,ttft_ms,total_ms,generation_tps,output_tokens
+12b-q4,json_system,FJ01,json,regression,template-01,"{""item"": ""綠茶"", ""qty"": 2}","{""item"": ""綠茶"", ""qty"": 2}
+",stop,1,,1,0,1,1,1,1.0,1,1,116.4,300.1,76.26850873274424,15
+12b-q4,json_system,FJ02,json,regression,template-02,"{""city"": ""台南"", ""confirmed"": false}","{""city"": ""台南"", ""confirmed"": false}
+",stop,1,,1,0,1,1,1,1.0,1,1,106.1,264.4,82.16303674583811,14
+12b-q4,json_system,FJ03,json,regression,template-03,"{""name"": ""小晴"", ""email"": ""user1@example.com"", ""phone"": null}","{""name"": ""小晴"", ""email"": ""user1@example.com"", ""phone"": null}
+",stop,1,,1,0,1,1,1,1.0,1,1,111.5,411.8,79.94270772612961,25
+12b-q4,json_system,FJ04,json,regression,template-04,"{""items"": [""綠茶"", ""布丁"", ""紅茶""]}","{""items"": [""綠茶"", ""布丁"", ""紅茶""]}",stop,1,,1,0,1,1,1,1.0,1,1,111.7,278.3,84.10681565588297,15
+12b-q4,json_system,FJ05,json,regression,template-05,"{""time"": ""13:30"", ""online"": true, ""room"": null}","{""time"": ""13:30"", ""online"": true, ""room"": null}
+",stop,1,,1,0,1,1,1,1.0,1,1,104.0,358.9,82.43893630218189,22
+12b-q4,json_system,FJ06,json,regression,template-06,"{""amount"": 125, ""currency"": ""TWD"", ""paid"": true}","{""amount"": 125, ""currency"": ""TWD"", ""paid"": true}
+",stop,1,,1,0,1,1,1,1.0,1,1,103.2,358.3,82.37523094484389,22
+12b-q4,json_system,FJ07,json,regression,template-07,"{""recipient"": {""name"": ""小晴"", ""city"": ""台南""}, ""fragile"": true}","{""recipient"":{""name"":""小晴"",""city"":""台南""},""fragile"":true}
+",stop,1,,1,0,1,1,1,1.0,1,1,98.7,327.4,87.45539774714896,21
+12b-q4,json_system,FJ08,json,regression,template-08,"{""title"": ""整理台南行程"", ""done"": false, ""tags"": []}","{""title"": ""整理台南行程"", ""done"": false, ""tags"": []}
+",stop,1,,1,0,1,1,1,1.0,1,1,95.6,324.9,87.25813136711677,21
+12b-q4,json_system,FJ09,json,regression,template-09,"{""item"": ""綠茶"", ""qty"": 1}","{""item"": ""綠茶"", ""qty"": 1}
+",stop,1,,1,0,1,1,1,1.0,1,1,102.5,281.8,78.15334803360595,15
+12b-q4,json_system,FJ10,json,regression,template-10,"{""author"": ""小晴"", ""message"": ""請在門口等我，不要按門鈴！""}","{""author"": ""小晴"", ""message"": ""請在門口等我，不要按門鈴！""}",stop,1,,1,0,1,1,1,1.0,1,1,108.2,388.9,85.50997794555153,25
+12b-q4,json_system,FJ11,json,regression,template-01,"{""item"": ""蛋塔"", ""qty"": 4}","{""item"": ""蛋塔"", ""qty"": 4}
+",stop,1,,1,0,1,1,1,1.0,1,1,100.3,264.1,85.5348371172316,15
+12b-q4,json_system,FJ12,json,regression,template-02,"{""city"": ""新竹"", ""confirmed"": false}","{""city"": ""新竹"", ""confirmed"": false}
+",stop,1,,1,0,1,1,1,1.0,1,1,95.7,251.1,83.70409956924583,14
+12b-q4,json_system,FJ13,json,regression,template-03,"{""name"": ""阿哲"", ""email"": ""user2@example.com"", ""phone"": null}","{""name"": ""阿哲"", ""email"": ""user2@example.com"", ""phone"": null}
+",stop,1,,1,0,1,1,1,1.0,1,1,103.4,381.3,86.3980646833511,25
+12b-q4,json_system,FJ14,json,regression,template-04,"{""items"": [""蛋塔"", ""布丁"", ""紅茶""]}","{""items"": [""蛋塔"", ""布丁"", ""紅茶""]}",stop,1,,1,0,1,1,1,1.0,1,1,98.2,262.8,85.10431357292224,15
+12b-q4,json_system,FJ15,json,regression,template-05,"{""time"": ""14:30"", ""online"": true, ""room"": null}","{""time"": ""14:30"", ""online"": true, ""room"": null}
+",stop,1,,1,0,1,1,1,1.0,1,1,99.4,340.4,87.15211779646246,22
+12b-q4,json_system,FJ16,json,regression,template-06,"{""amount"": 200, ""currency"": ""TWD"", ""paid"": true}","{""amount"": 200, ""currency"": ""TWD"", ""paid"": true}
+",stop,1,,1,0,1,1,1,1.0,1,1,102.1,344.2,86.78295582747549,22
+12b-q4,json_system,FJ17,json,regression,template-07,"{""recipient"": {""name"": ""阿哲"", ""city"": ""新竹""}, ""fragile"": true}","{""recipient"": {""name"": ""阿哲"", ""city"": ""新竹""}, ""fragile"": true}
+",stop,1,,1,0,1,1,1,1.0,1,1,101.4,374.9,87.77255206009494,25
+12b-q4,json_system,FJ18,json,regression,template-08,"{""title"": ""整理新竹行程"", ""done"": false, ""tags"": []}","{""title"": ""整理新竹行程"", ""done"": false, ""tags"": []}
+",stop,1,,1,0,1,1,1,1.0,1,1,101.2,331.0,87.06440589426029,21
+12b-q4,json_system,FJ19,json,regression,template-09,"{""item"": ""蛋塔"", ""qty"": 2}","{""item"": ""蛋塔"", ""qty"": 2}
+",stop,1,,1,0,1,1,1,1.0,1,1,101.2,263.3,86.4854179407822,15
+12b-q4,json_system,FJ20,json,regression,template-10,"{""author"": ""阿哲"", ""message"": ""請在門口等我，不要按門鈴！""}","{""author"": ""阿哲"", ""message"": ""請在門口等我，不要按門鈴！""}",stop,1,,1,0,1,1,1,1.0,1,1,115.7,404.0,83.23593572798497,25
+12b-q4,json_system,FJ21,json,regression,template-01,"{""item"": ""豆漿"", ""qty"": 6}","{""item"": ""豆漿"", ""qty"": 6}
+",stop,1,,1,0,1,1,1,1.0,1,1,93.6,261.9,83.27286137447805,15
+12b-q4,json_system,FJ22,json,regression,template-02,"{""city"": ""嘉義"", ""confirmed"": false}","{""city"": ""嘉義"", ""confirmed"": false}
+",stop,1,,1,0,1,1,1,1.0,1,1,102.6,257.1,84.18107997850144,14
+12b-q4,json_system,FJ23,json,regression,template-03,"{""name"": ""小雯"", ""email"": ""user3@example.com"", ""phone"": null}","{""name"": ""小雯"", ""email"": ""user3@example.com"", ""phone"": null}
+",stop,1,,1,0,1,1,1,1.0,1,1,98.5,374.7,86.8910386375485,25
+12b-q4,json_system,FJ24,json,regression,template-04,"{""items"": [""豆漿"", ""布丁"", ""紅茶""]}","{""items"": [""豆漿"", ""布丁"", ""紅茶""]}",stop,1,,1,0,1,1,1,1.0,1,1,106.4,270.4,85.42627712284299,15
+12b-q4,json_system,FJ25,json,regression,template-05,"{""time"": ""15:30"", ""online"": true, ""room"": null}","{""time"": ""15:30"", ""online"": true, ""room"": null}
+",stop,1,,1,0,1,1,1,1.0,1,1,98.4,342.2,86.13971040649739,22
+12b-q4,json_system,FJ26,json,regression,template-06,"{""amount"": 275, ""currency"": ""TWD"", ""paid"": true}","{""amount"": 275, ""currency"": ""TWD"", ""paid"": true}
+",stop,1,,1,0,1,1,1,1.0,1,1,101.6,345.3,86.1764730021421,22
+12b-q4,json_system,FJ27,json,regression,template-07,"{""recipient"": {""name"": ""小雯"", ""city"": ""嘉義""}, ""fragile"": true}","{""recipient"":{""name"":""小雯"",""city"":""嘉義""},""fragile"":true}
+",stop,1,,1,0,1,1,1,1.0,1,1,117.7,346.2,87.52888453189553,21
+12b-q4,json_system,FJ28,json,regression,template-08,"{""title"": ""整理嘉義行程"", ""done"": false, ""tags"": []}","{""title"": ""整理嘉義行程"", ""done"": false, ""tags"": []}
+",stop,1,,1,0,1,1,1,1.0,1,1,105.2,333.5,87.60326234548975,21
+12b-q4,json_system,FJ29,json,regression,template-09,"{""item"": ""豆漿"", ""qty"": 3}","{""item"": ""豆漿"", ""qty"": 3}
+",stop,1,,1,0,1,1,1,1.0,1,1,100.4,262.5,86.43736069693207,15
+12b-q4,json_system,FJ30,json,regression,template-10,"{""author"": ""小雯"", ""message"": ""請在門口等我，不要按門鈴！""}","{""author"": ""小雯"", ""message"": ""請在門口等我，不要按門鈴！""}
+",stop,1,,1,0,1,1,1,1.0,1,1,104.9,394.4,86.3918943669029,26
+12b-q4,json_system,FJ31,json,regression,template-01,"{""item"": ""飯糰"", ""qty"": 8}","{""item"": ""飯糰"", ""qty"": 8}
+",stop,1,,1,0,1,1,1,1.0,1,1,114.6,289.3,80.19062457040738,15
+12b-q4,json_system,FJ32,json,regression,template-02,"{""city"": ""花蓮"", ""confirmed"": false}","{""city"": ""花蓮"", ""confirmed"": false}
+",stop,1,,1,0,1,1,1,1.0,1,1,129.2,304.3,74.29717727878015,14
+12b-q4,json_system,FJ33,json,regression,template-03,"{""name"": ""家豪"", ""email"": ""user4@example.com"", ""phone"": null}","{""name"": ""家豪"", ""email"": ""user4@example.com"", ""phone"": null}
+",stop,1,,1,0,1,1,1,1.0,1,1,115.4,433.7,75.46647716195736,25
+12b-q4,json_system,FJ34,json,regression,template-04,"{""items"": [""飯糰"", ""布丁"", ""紅茶""]}","{""items"": [""飯糰"", ""布丁"", ""紅茶""]}",stop,1,,1,0,1,1,1,1.0,1,1,115.3,298.5,76.48684972519366,15
+12b-q4,json_system,FJ35,json,regression,template-05,"{""time"": ""16:30"", ""online"": true, ""room"": null}","{""time"": ""16:30"", ""online"": true, ""room"": null}
+",stop,1,,1,0,1,1,1,1.0,1,1,126.1,398.8,77.06563423182077,22
+12b-q4,json_system,FJ36,json,regression,template-06,"{""amount"": 350, ""currency"": ""TWD"", ""paid"": true}","{""amount"": 350, ""currency"": ""TWD"", ""paid"": true}
+",stop,1,,1,0,1,1,1,1.0,1,1,113.4,373.5,80.79036055583768,22
+12b-q4,json_system,FJ37,json,regression,template-07,"{""recipient"": {""name"": ""家豪"", ""city"": ""花蓮""}, ""fragile"": true}","{""recipient"": {""name"": ""家豪"", ""city"": ""花蓮""}, ""fragile"": true}
+",stop,1,,1,0,1,1,1,1.0,1,1,108.8,416.9,77.93371737337395,25
+12b-q4,json_system,FJ38,json,regression,template-08,"{""title"": ""整理花蓮行程"", ""done"": false, ""tags"": []}","{""title"": ""整理花蓮行程"", ""done"": false, ""tags"": []}
+",stop,1,,1,0,1,1,1,1.0,1,1,116.9,372.9,78.18944520679155,21
+12b-q4,json_system,FJ39,json,regression,template-09,"{""item"": ""飯糰"", ""qty"": 4}","{""item"": ""飯糰"", ""qty"": 4}
+",stop,1,,1,0,1,1,1,1.0,1,1,117.0,294.9,78.7773751378604,15
+12b-q4,json_system,FJ40,json,regression,template-10,"{""author"": ""家豪"", ""message"": ""請在門口等我，不要按門鈴！""}","{""author"": ""家豪"", ""message"": ""請在門口等我，不要按門鈴！""}",stop,1,,1,0,1,1,1,1.0,1,1,110.4,412.4,79.52734249444137,25
+12b-q4,json_system,FJ41,json,regression,template-01,"{""item"": ""咖啡"", ""qty"": 10}","{""item"": ""咖啡"", ""qty"": 10}
+",stop,1,,1,0,1,1,1,1.0,1,1,104.4,280.6,79.5328015997455,15
+12b-q4,json_system,FJ42,json,regression,template-02,"{""city"": ""高雄"", ""confirmed"": false}","{""city"": ""高雄"", ""confirmed"": false}
+",stop,1,,1,0,1,1,1,1.0,1,1,116.6,283.5,71.99553627675084,13
+12b-q4,json_system,FJ43,json,regression,template-03,"{""name"": ""怡君"", ""email"": ""user5@example.com"", ""phone"": null}","{""name"": ""怡君"", ""email"": ""user5@example.com"", ""phone"": null}
+",stop,1,,1,0,1,1,1,1.0,1,1,100.1,400.7,79.90305096482935,25
+12b-q4,json_system,FJ44,json,regression,template-04,"{""items"": [""咖啡"", ""布丁"", ""紅茶""]}","{""items"": [""咖啡"", ""布丁"", ""紅茶""]}",stop,1,,1,0,1,1,1,1.0,1,1,105.0,269.2,79.28182860488376,14
+12b-q4,json_system,FJ45,json,regression,template-05,"{""time"": ""17:30"", ""online"": true, ""room"": null}","{""time"": ""17:30"", ""online"": true, ""room"": null}
+",stop,1,,1,0,1,1,1,1.0,1,1,120.9,385.2,79.52075491703334,22
+12b-q4,json_system,FJ46,json,regression,template-06,"{""amount"": 425, ""currency"": ""TWD"", ""paid"": true}","{""amount"": 425, ""currency"": ""TWD"", ""paid"": true}
+",stop,1,,1,0,1,1,1,1.0,1,1,101.4,368.2,78.79451890318029,22
+12b-q4,json_system,FJ47,json,regression,template-07,"{""recipient"": {""name"": ""怡君"", ""city"": ""高雄""}, ""fragile"": true}","{""recipient"": {""name"": ""怡君"", ""city"": ""高雄""}, ""fragile"": true}
+",stop,1,,1,0,1,1,1,1.0,1,1,106.7,390.6,81.02585781723386,24
+12b-q4,json_system,FJ48,json,regression,template-08,"{""title"": ""整理高雄行程"", ""done"": false, ""tags"": []}","{""title"": ""整理高雄行程"", ""done"": false, ""tags"": []}
+",stop,1,,1,0,1,1,1,1.0,1,1,108.2,332.1,84.88585086896306,20
+12b-q4,json_system,FJ49,json,regression,template-09,"{""item"": ""咖啡"", ""qty"": 5}","{""item"": ""咖啡"", ""qty"": 5}
+",stop,1,,1,0,1,1,1,1.0,1,1,109.0,261.3,85.41561265990788,14
+12b-q4,json_system,FJ50,json,regression,template-10,"{""author"": ""怡君"", ""message"": ""請在門口等我，不要按門鈴！""}","{""author"": ""怡君"", ""message"": ""請在門口等我，不要按門鈴！""}",stop,1,,1,0,1,1,1,1.0,1,1,107.6,396.1,83.2142906675173,25

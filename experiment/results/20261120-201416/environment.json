@@ -1,0 +1,36 @@
+{
+  "created_utc": "2026-11-20T12:14:16.881569+00:00",
+  "server_version": "version: 1.0.0-dev (build 12560, commit 2d8d00393)\nbuilt with Clang 22.1.8 for Windows x86_64\n",
+  "settings": [
+    "--no-mmproj",
+    "-ngl",
+    "all",
+    "-c",
+    "2048",
+    "-np",
+    "1",
+    "--fit",
+    "off",
+    "-fa",
+    "on",
+    "-b",
+    "512",
+    "-ub",
+    "128",
+    "--seed",
+    "42",
+    "--no-cache-prompt",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8080",
+    "-lv",
+    "4"
+  ],
+  "hardware": "name, driver_version, memory.total [MiB]\nNVIDIA GeForce RTX 5070 Ti, 621.01, 16303 MiB\n",
+  "question_sha256": {
+    "pilot": "fd2714ea1ee31859d5c427d1c68e1734d2b1639201b0903066a78962d7584f80",
+    "formal": "905a669d4291b5944d6510ea4e877c06325883d51f75c9e44d02104ce49ff5d1"
+  },
+  "note": "Synthetic fixed set: reading has 25 passages / 50 questions; JSON has 10 templates x 5. One run per configuration. 200ms nominal GPU sampling."
+}

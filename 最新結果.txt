@@ -1,0 +1,10 @@
+主比較（下載完成後連續測試）：
+F:\LocalLLM\experiment\results\20261120-205032
+初次檢查（中間有下載等待）：
+F:\LocalLLM\experiment\results\20261120-201416
+
+v2 改進版：
+F:\LocalLLM\experiment\results\v2-20261120-215208\報告_v2.md
+
+v3（修正 JSON template-10 歧義後的確認，最新）：
+F:\LocalLLM\experiment\results\v3-20261120-223251\報告_v3.md

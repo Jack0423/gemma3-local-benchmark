@@ -1,0 +1,1 @@
+& "F:\LocalLLM\Start-Model.ps1" -Model 12b-q4

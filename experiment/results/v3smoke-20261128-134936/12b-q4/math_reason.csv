@@ -1,0 +1,8 @@
+﻿model,condition,id,task,tier,group,expected,output,finish_reason,correct,final_found,raw_parse,fenced,tolerant_parse,root_object,schema_ok,field_acc,exact_strict,exact_tolerant,ttft_ms,total_ms,generation_tps,output_tokens
+12b-q4,math_reason,FM01,math,regression,FM01,"""1026""","38 × 27 可以這樣計算：
+
+1. 38 × 20 = 760
+2. 38 × 7 = 266
+3. 760 + 266 = 1026
+
+FINAL: 1026",stop,1,1,,,,,,,,,75.5,793.7,90.50214768558162,66

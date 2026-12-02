@@ -1,0 +1,41 @@
+[
+  {
+    "repo": "bartowski/google_gemma-3-12b-it-GGUF",
+    "filename": "google_gemma-3-12b-it-Q4_K_M.gguf",
+    "path": "F:\\LocalLLM\\huggingface\\hub\\models--bartowski--google_gemma-3-12b-it-GGUF\\snapshots\\648e3a36a77c8a9f12d86e741f9dcb9089c769c4\\google_gemma-3-12b-it-Q4_K_M.gguf",
+    "revision": "648e3a36a77c8a9f12d86e741f9dcb9089c769c4",
+    "latest_repository_revision": "648e3a36a77c8a9f12d86e741f9dcb9089c769c4",
+    "size_bytes": 7300575264,
+    "expected_sha256": "fc57f67efa46d711c346e587cbef7d049e95f3df8db2eb2271153343ef0acc7b",
+    "actual_sha256": "fc57f67efa46d711c346e587cbef7d049e95f3df8db2eb2271153343ef0acc7b",
+    "verified": true,
+    "checked_utc": "2026-11-20T12:43:49.175404+00:00",
+    "verification_method": "Full SHA256 via verify_models.py"
+  },
+  {
+    "repo": "bartowski/google_gemma-3-12b-it-GGUF",
+    "filename": "google_gemma-3-12b-it-Q8_0.gguf",
+    "path": "F:\\LocalLLM\\huggingface\\hub\\models--bartowski--google_gemma-3-12b-it-GGUF\\snapshots\\648e3a36a77c8a9f12d86e741f9dcb9089c769c4\\google_gemma-3-12b-it-Q8_0.gguf",
+    "revision": "648e3a36a77c8a9f12d86e741f9dcb9089c769c4",
+    "latest_repository_revision": "648e3a36a77c8a9f12d86e741f9dcb9089c769c4",
+    "size_bytes": 12509949984,
+    "expected_sha256": "da78c6801f4fae0061780cdd0c12cf7b1deb4459587dca1c2d3c1c11528b60e1",
+    "actual_sha256": "da78c6801f4fae0061780cdd0c12cf7b1deb4459587dca1c2d3c1c11528b60e1",
+    "verified": true,
+    "verification_method": "Full SHA256 in resume_downloads.py before atomic rename; successful ALL_DOWNLOADS_COMPLETE observed",
+    "checked_utc": "2026-11-20T12:47:06.464815+00:00"
+  },
+  {
+    "repo": "bartowski/google_gemma-3-27b-it-GGUF",
+    "filename": "google_gemma-3-27b-it-IQ3_M.gguf",
+    "path": "F:\\LocalLLM\\huggingface\\hub\\models--bartowski--google_gemma-3-27b-it-GGUF\\snapshots\\4a05c54413bd0d87d77a97af403266f69cec0ee6\\google_gemma-3-27b-it-IQ3_M.gguf",
+    "revision": "4a05c54413bd0d87d77a97af403266f69cec0ee6",
+    "latest_repository_revision": "4a05c54413bd0d87d77a97af403266f69cec0ee6",
+    "size_bytes": 12546790016,
+    "expected_sha256": "33c07cf49428853aa63f22f3a95cf05436cdb65ec908d56b02e1098c691e5c1a",
+    "actual_sha256": "33c07cf49428853aa63f22f3a95cf05436cdb65ec908d56b02e1098c691e5c1a",
+    "verified": true,
+    "verification_method": "Full SHA256 in resume_downloads.py before atomic rename; successful ALL_DOWNLOADS_COMPLETE observed",
+    "checked_utc": "2026-11-20T12:47:06.713020+00:00"
+  }
+]

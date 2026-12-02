@@ -1,0 +1,21 @@
+[
+  "F:\\LocalLLM\\llama.cpp\\llama-bench.exe",
+  "-m",
+  "F:\\LocalLLM\\huggingface\\hub\\models--bartowski--google_gemma-3-27b-it-GGUF\\snapshots\\4a05c54413bd0d87d77a97af403266f69cec0ee6\\google_gemma-3-27b-it-IQ3_M.gguf",
+  "-ngl",
+  "99",
+  "-fa",
+  "on",
+  "-b",
+  "512",
+  "-ub",
+  "128",
+  "-p",
+  "512",
+  "-n",
+  "128",
+  "-r",
+  "5",
+  "-o",
+  "json"
+]

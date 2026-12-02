@@ -1,0 +1,20 @@
+Server model: 27b-iq3
+Warming up...
+M01: 1 (395.2 ms)
+M02: 0 (721.9 ms)
+M03: 0 (1105.6 ms)
+M04: 0 (1090.6 ms)
+R01: 1 (721.1 ms)
+R02: 1 (915.0 ms)
+R03: 1 (869.5 ms)
+J01: 0 (1709.5 ms)
+J02: 0 (811.8 ms)
+J03: 0 (971.5 ms)
+math: 1/4
+choice: 3/3
+json: 0/3
+valid JSON: 0/3
+Median ttft_ms: 537.4 (10 responses)
+Median total_ms: 892.2 (10 responses)
+Median generation_tps: 14.0 (10 responses)
+Saved 10 rows to F:\LocalLLM\experiment\results\20261120-201416\27b-iq3\pilot.csv

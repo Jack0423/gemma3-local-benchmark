@@ -1,0 +1,2 @@
+﻿model,condition,id,task,tier,group,expected,output,finish_reason,correct,final_found,raw_parse,fenced,tolerant_parse,root_object,schema_ok,field_acc,exact_strict,exact_tolerant,ttft_ms,total_ms,generation_tps,output_tokens
+12b-q4,direct,FM01,math,regression,FM01,"""1026""",1026,stop,1,,,,,,,,,,75.8,125.1,81.18036247031843,5

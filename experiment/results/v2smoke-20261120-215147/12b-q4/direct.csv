@@ -1,0 +1,6 @@
+﻿model,condition,id,task,tier,group,expected,output,finish_reason,correct,final_found,raw_parse,fenced,tolerant_parse,root_object,schema_ok,field_acc,exact_strict,exact_tolerant,ttft_ms,total_ms,generation_tps,output_tokens
+12b-q4,direct,FM01,math,regression,FM01,"""1026""",1026,stop,1,,,,,,,,,,91.4,141.3,80.22301999558773,5
+12b-q4,direct,FM02,math,regression,FM02,"""39""",39,stop,1,,,,,,,,,,77.9,105.6,71.89589474441009,3
+12b-q4,direct,FM03,math,regression,FM03,"""1625""","2000 - 375
+1625
+",stop,0,,,,,,,,,,66.4,239.2,86.86738824510503,16

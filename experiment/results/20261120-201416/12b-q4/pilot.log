@@ -1,0 +1,20 @@
+Server model: 12b-q4
+Warming up...
+M01: 1 (173.2 ms)
+M02: 0 (138.8 ms)
+M03: 0 (125.5 ms)
+M04: 0 (122.2 ms)
+R01: 1 (112.1 ms)
+R02: 1 (133.2 ms)
+R03: 0 (126.2 ms)
+J01: 0 (457.0 ms)
+J02: 0 (365.5 ms)
+J03: 0 (406.5 ms)
+math: 1/4
+choice: 2/3
+json: 0/3
+valid JSON: 0/3
+Median ttft_ms: 84.6 (10 responses)
+Median total_ms: 136.0 (10 responses)
+Median generation_tps: 72.3 (10 responses)
+Saved 10 rows to F:\LocalLLM\experiment\results\20261120-201416\12b-q4\pilot.csv

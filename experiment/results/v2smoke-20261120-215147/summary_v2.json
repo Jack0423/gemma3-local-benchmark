@@ -1,0 +1,59 @@
+{
+  "run": "F:\\LocalLLM\\experiment\\results\\v2smoke-20261120-215147",
+  "models": {
+    "12b-q4": {
+      "direct_math_reg": [
+        2,
+        3
+      ],
+      "direct_math_hard": [
+        0,
+        0
+      ],
+      "reason_math_reg": [
+        3,
+        3
+      ],
+      "reason_math_hard": [
+        0,
+        0
+      ],
+      "choice_reg": [
+        0,
+        0
+      ],
+      "choice_hard": [
+        0,
+        0
+      ],
+      "json_direct": [
+        0,
+        0
+      ],
+      "json_system": [
+        3,
+        3
+      ],
+      "direct_all": [
+        2,
+        3
+      ],
+      "core": [
+        6,
+        6
+      ],
+      "json_layers_json_system": {
+        "raw_parse": 3.0,
+        "fenced": 0.0,
+        "tolerant_parse": 3.0,
+        "root_object": 3.0,
+        "schema_ok": 3.0,
+        "field_acc": 3.0,
+        "exact_strict": 3.0,
+        "exact_tolerant": 3.0
+      }
+    }
+  },
+  "comparisons": [],
+  "bench": {}
+}

@@ -1,0 +1,15 @@
+{
+  "README.md": "e62d89a18fb175295007c953fb7635bedb6640e5497a75587b74e2875bd7358c",
+  "project-file-guide.md": "1386f8d5b2bc4ec8599d09bf2e3efce835b54b674496000254a8608dd8428e7c",
+  "parameter-guide.md": "0ffd7b0e9c847e5fffdbaf76da4695eeb835be7842b73b49d4cecbfeb2b7714b",
+  "experiment-review.md": "7b2b9e76f1b2619eaee264d5d04399a80616e48663565a835d98e7008130020d",
+  "experiment-review-audit.json": "96b0bbba402eade27138d168caa8bafad1aa34a07a10e0fc2467bd5144a58260",
+  "Gemma3-results.txt": "dc6a91e2481741a82592c5097ce30ade3b29fe3dc882eeb97b967cb64d57e4ae",
+  "Gemma3-comparison.csv": "7bc056d6dea7926ee4221d4ba8d81ddf2bd2c6117fd4e4c9501f6b72846e526f",
+  "Gemma3-examples.txt": "e4d2f0d211b1d5779ce171a7e40d5e18429ba1f46903990561202ed00cab007e",
+  "Gemma3-experiment-results.zip": "5e7249ccce5a691e7e9a14942c6f9efa030a13480b3d8f89116836a2094681fc",
+  "second-data-review.md": "a5226d149b4ba083c349b7cad935246def21607d75023310671ae711189d6bf6",
+  "second-review-audit.json": "9396837ea1ca18cabeb24ae122848923cb3a1edd35b67d51bff911a8954658bb",
+  "second-review-disagreements.csv": "e4880a5b803ce4975c6e31b34744da3ebbe0605ddfcc9fda1f49478c13efedad",
+  "second_review.py": "4198ef727be0669df448d3dda4a75a539488346373d6a80aa7016b8417f42b8a"
+}

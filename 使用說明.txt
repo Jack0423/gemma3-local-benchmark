@@ -1,0 +1,51 @@
+Gemma 3 深度學習期末專題實驗工具
+
+根目錄 F:\LocalLLM
+程式 llama.cpp\
+權重 huggingface\hub\
+題庫與評測程式 experiment\
+每次原始結果 experiment\results\日期時間\
+
+日常使用
+雙擊 Start-12B-Q4.cmd、Start-12B-Q8.cmd 或 Start-27B-IQ3.cmd。
+程式會先停止同一資料夾的舊伺服器，再啟動指定模型。
+看到 listening 後，開 http://127.0.0.1:8080。
+停止可關閉該視窗，或雙擊 Stop-Server.cmd。
+伺服器一次只開一組，避免顯存不足。
+
+一鍵重新實驗
+雙擊 Run-All-Tests.cmd。
+依序測 12B Q4、12B Q8、27B IQ3，各 10 題試測與 150 題正式候選題庫。
+此流程會停止同資料夾的聊天伺服器；測試期間請勿聊天或切換模型。
+每次使用新的結果資料夾，不覆寫舊結果。
+完整實驗結束後，雙擊任一模型啟動檔恢復聊天。
+
+新增／重新下載指定權重
+雙擊 Download-Models.cmd。已有的權重由快取重用，新的權重寫入 F 槽。
+只下載文字模型，不下載額外視覺 mmproj。
+目前保留首次下載的 mmproj 作為原始下載檔，但所有實驗皆停用視覺配套。
+
+固定設定
+llama.cpp build 12560，CUDA 13.5 x64，所有層 GPU offload。
+context 2048、parallel 1、Flash Attention on、batch 512、ubatch 128、fit off。
+temperature 0、seed 42、max_tokens 128、不重用跨題 prompt cache。
+GPU 約每 200 ms 採樣，保存整卡用量及 Windows 程序專用／共用 GPU 記憶體。
+
+重要檔案
+evaluate.py：原交接評分器，僅 Python 標準函式庫。
+pilot.jsonl：原交接 10 題。
+formal.jsonl：固定的自編繁中 150 題（每項任務 50 題）。
+build_formal.py：題庫來源，執行會重建題庫。開始正式比較後請勿改題或答案。
+run_suite.py：一鍵執行、逐組切換、記憶體監測及比較表。
+report_results.py：從原始結果產生文字報告與差異案例。
+results\...\comparison.csv：各組比較。
+results\...\實驗結果說明.txt：結果、設定、評分與限制。
+results\...\差異案例.txt：同題作答比較。
+results\...\各模型\pilot.csv / formal.csv：逐題完整原始作答。
+results\...\各模型\server.log / gpu-memory.csv：GPU 層與採樣紀錄。
+
+題庫為課程原型，非公開標準基準。閱讀有 25 篇短文，每篇兩問；JSON 有 10 類模板各五筆。
+Markdown 外框會使嚴格 JSON 評分不通過，報告另提供去外框的診斷，但不修改主分數。
+已保存初次檢查及下載完成後連續重跑的結果，主比較採後者（20261120-205032）。
+主比較每組各一輪，未據此估計多輪誤差。若要發表效能比較，應固定背景程式並多跑幾輪。
+這是推論與量化評估，不包含自行訓練或微調，請對照課程要求。

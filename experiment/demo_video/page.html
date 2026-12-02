@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>LocalLLM Live Demo</title>
+<style>
+  :root {
+    --bg: #f4f6f8; --card: #ffffff; --ink: #14202b; --muted: #5b6b78; --line: #d8e0e6;
+    --accent: #1f5f8b; --ok: #13834a; --okbg: #e3f5eb; --bad: #c0392b; --badbg: #fbe7e4;
+    --bar-bg: #e6ebef; --bar-base: #9aa9b5; --bar-model: #1f5f8b;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink);
+    font-family: "Microsoft JhengHei UI", "Microsoft JhengHei", "Segoe UI", sans-serif; overflow: hidden; }
+  .wrap { display: grid; grid-template-rows: 84px 1fr 52px; height: 100vh; padding: 0 36px; }
+  header { display: flex; align-items: center; justify-content: space-between; border-bottom: 2px solid var(--line); }
+  header h1 { margin: 0; font-size: 34px; letter-spacing: .5px; }
+  header h1 small { font-size: 22px; color: var(--muted); font-weight: 500; margin-left: 14px; }
+  #status { font-size: 24px; font-weight: 700; color: #fff; background: var(--accent); padding: 8px 22px; border-radius: 999px;
+    max-width: 760px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  main { display: grid; grid-template-columns: 1fr 470px; gap: 28px; padding: 22px 0 18px; min-height: 0; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px 26px; }
+  .label { font-size: 19px; color: var(--muted); font-weight: 700; letter-spacing: 1px; }
+  .passage { font-size: 27px; line-height: 1.5; margin: 6px 0 10px; }
+  .q { font-size: 29px; font-weight: 800; margin-bottom: 10px; }
+  .opts { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 18px; }
+  .opt { font-size: 26px; padding: 9px 14px; border-radius: 10px; border: 2px solid var(--line); display: flex; align-items: center; gap: 10px; min-height: 58px; }
+  .opt b { font-size: 26px; }
+  .chip { font-size: 17px; font-weight: 800; padding: 3px 10px; border-radius: 999px; color: #fff; margin-left: auto; white-space: nowrap; }
+  .chip.ok { background: var(--ok); } .chip.bad { background: var(--bad); }
+  .left { display: grid; grid-template-rows: auto 1fr; gap: 18px; min-height: 0; }
+  .answers { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .ans { display: grid; grid-template-rows: auto auto 1fr auto; }
+  .ans h2 { margin: 0; font-size: 30px; }
+  .ans .size { font-size: 20px; color: var(--muted); margin-top: 2px; }
+  .ans .big { display: flex; align-items: center; gap: 18px; margin-top: 8px; }
+  .letter { font-size: 92px; font-weight: 900; line-height: 1; min-width: 70px; }
+  .verdict { font-size: 30px; font-weight: 800; padding: 6px 16px; border-radius: 12px; }
+  .verdict.ok { color: var(--ok); background: var(--okbg); } .verdict.bad { color: var(--bad); background: var(--badbg); }
+  .meta { font-size: 19px; color: var(--muted); line-height: 1.45; }
+  .waiting { font-size: 28px; color: var(--muted); font-weight: 700; }
+  .ans.pending { opacity: .45; }
+  .vram { display: grid; grid-template-rows: auto auto auto 1fr auto; gap: 10px; }
+  .vnum { font-size: 66px; font-weight: 900; line-height: 1; }
+  .vnum small { font-size: 28px; color: var(--muted); font-weight: 700; }
+  .bar { height: 34px; background: var(--bar-bg); border-radius: 8px; overflow: hidden; position: relative; }
+  .bar > div { height: 100%; background: var(--bar-model); transition: width .25s linear; }
+  .vmodel { font-size: 23px; font-weight: 800; color: var(--accent); min-height: 32px; }
+  canvas { width: 100%; height: 100%; }
+  footer { display: flex; align-items: center; font-size: 18px; color: var(--muted); border-top: 2px solid var(--line); gap: 22px; }
+  /* Sits over the passage text so the chosen options and both answer cards stay visible. */
+  #summary { position: fixed; left: 36px; right: calc(36px + 470px + 28px); top: 104px; background: var(--ink); color: #fff; border-radius: 16px;
+    padding: 20px 28px; font-size: 32px; font-weight: 800; display: none; box-shadow: 0 10px 30px rgba(0,0,0,.25); }
+  #summary small { display: block; font-size: 22px; font-weight: 500; color: #c9d4dc; margin-top: 6px; }
+  .spin { display: inline-block; width: 26px; height: 26px; border: 4px solid var(--line); border-top-color: var(--accent);
+    border-radius: 50%; animation: s 0.9s linear infinite; vertical-align: -4px; margin-right: 10px; }
+  @keyframes s { to { transform: rotate(360deg); } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Gemma 3 本機推論實測<small>RTX 5070 Ti 16 GB・llama.cpp</small></h1>
+    <div id="status">準備中</div>
+  </header>
+  <main>
+    <div class="left">
+      <div class="card">
+        <div class="label" id="qid">題目</div>
+        <div class="passage" id="passage"></div>
+        <div class="q" id="question"></div>
+        <div class="opts" id="opts"></div>
+      </div>
+      <div class="answers" id="answers"></div>
+    </div>
+    <div class="card vram">
+      <div class="label">顯示卡記憶體（整卡，即時）</div>
+      <div class="vnum" id="vnum">–</div>
+      <div class="bar"><div id="vbar" style="width:0"></div></div>
+      <canvas id="chart"></canvas>
+      <div class="vmodel" id="vmodel"></div>
+    </div>
+  </main>
+  <footer>
+    <span>提示與正式評測（v3）逐字相同</span><span>temperature 0</span><span>所有層載入 GPU</span><span>畫面數字皆為即時量測</span>
+  </footer>
+</div>
+<div id="summary"></div>
+<script>
+const $ = id => document.getElementById(id);
+const SLOTS = [['27b-iq3','27B IQ3_M','12.55 GB'],['12b-q8','12B Q8_0','12.51 GB']];
+let built = false;
+function gb(mib){ return (mib/1024).toFixed(1); }
+function build(s){
+  const q = s.question;
+  $('qid').textContent = '閱讀理解・新難題 ' + q.id;
+  $('passage').textContent = '短文：' + q.passage;
+  $('question').textContent = '問題：' + q.question;
+  $('opts').innerHTML = q.options.map(([l,t]) => `<div class="opt" id="opt-${l}"><b>${l}.</b><span>${t}</span></div>`).join('');
+  $('answers').innerHTML = SLOTS.map(([k,n,sz]) => `<div class="card ans pending" id="ans-${k}"><div><h2>${n}</h2><div class="size">權重檔 ${sz}</div></div>
+     <div class="big" id="big-${k}"><span class="waiting">尚未載入</span></div><div></div><div class="meta" id="meta-${k}"></div></div>`).join('');
+  built = true;
+}
+function render(s){
+  if(!built) build(s);
+  $('status').textContent = s.status;
+  if(s.vram){
+    $('vnum').innerHTML = `${gb(s.vram)} <small>/ ${gb(s.vram_total)} GB</small>`;
+    $('vbar').style.width = (100*s.vram/s.vram_total).toFixed(1)+'%';
+  }
+  $('vmodel').textContent = s.loaded ? '目前載入：' + s.loaded : '目前沒有載入模型';
+  document.querySelectorAll('.chip').forEach(c=>c.remove());
+  for(const r of s.runs){
+    const card = $('ans-'+r.label); card.classList.remove('pending');
+    const big = $('big-'+r.label), meta = $('meta-'+r.label);
+    if(r.stage==='loading'){ big.innerHTML = '<span class="waiting"><span class="spin"></span>載入中</span>'; meta.textContent=''; }
+    else if(r.stage==='asking'){ big.innerHTML = '<span class="waiting"><span class="spin"></span>作答中</span>'+
+        (r.output? `<span class="letter">${r.output.trim()}</span>`:''); meta.textContent = `載入後整卡 ${gb(r.vram_loaded)} GB`; }
+    else if(r.stage==='done'){
+      const ok = r.correct;
+      big.innerHTML = `<span class="letter">${r.letter}</span><span class="verdict ${ok?'ok':'bad'}">${ok?'✓ 正確':'✗ 錯誤'}</span>`;
+      meta.innerHTML = `載入後整卡 ${gb(r.vram_loaded)} GB・首字 ${r.ttft} ms<br>${r.matches_record?'✓ 與正式紀錄的回答一致':'⚠ 與正式紀錄不同（紀錄為 '+r.archived+'）'}`;
+      const opt = $('opt-'+r.letter);
+      if(opt) opt.insertAdjacentHTML('beforeend', `<span class="chip ${ok?'ok':'bad'}">${r.label==='27b-iq3'?'27B':'12B Q8'} 選這個</span>`);
+    }
+  }
+  const sum = $('summary');
+  if(s.phase==='summary' || (s.done && !s.error)){
+    sum.style.display='block';
+    sum.innerHTML = '兩個模型顯存相近、權重檔都約 12.5 GB，同一題卻答得不同<small>這只是單題示例；230 題的整體結果與統計請看下一頁</small>';
+  }
+  if(s.error){ sum.style.display='block'; sum.style.background='#c0392b'; sum.textContent = '執行錯誤：'+s.error; }
+  draw(s);
+}
+function draw(s){
+  const c = $('chart'), r = c.getBoundingClientRect(), dpr = devicePixelRatio||1;
+  c.width = r.width*dpr; c.height = r.height*dpr;
+  const g = c.getContext('2d'); g.scale(dpr,dpr);
+  const W=r.width, H=r.height, padL=54, padB=26, total = s.vram_total||16303;
+  g.clearRect(0,0,W,H);
+  g.font = '15px "Microsoft JhengHei UI"'; g.fillStyle='#5b6b78'; g.strokeStyle='#d8e0e6'; g.lineWidth=1;
+  for(const v of [0,4,8,12,16]){ const y = H-padB-(H-padB-8)*(v*1024/total);
+    g.beginPath(); g.moveTo(padL,y); g.lineTo(W,y); g.stroke(); g.fillText(v+' GB',4,y+5); }
+  const h = s.history; if(h.length<2) return;
+  const t1 = h[h.length-1][0], t0 = Math.max(h[0][0], t1-90);
+  const x = t => padL+(W-padL-6)*((t-t0)/Math.max(1,t1-t0)), y = v => H-padB-(H-padB-8)*(v/total);
+  g.lineWidth=3; g.strokeStyle='#1f5f8b'; g.beginPath(); let started=false;
+  for(const [t,v] of h){ if(t<t0) continue; if(!started){g.moveTo(x(t),y(v)); started=true;} else g.lineTo(x(t),y(v)); }
+  g.stroke();
+  g.fillStyle='#5b6b78'; g.fillText('最近 '+Math.round(t1-t0)+' 秒', padL, H-6);
+}
+async function tick(){
+  try { const s = await (await fetch('/state',{cache:'no-store'})).json(); render(s); } catch(e) {}
+  setTimeout(tick, 150);
+}
+tick();
+</script>
+</body>
+</html>

@@ -1,0 +1,1974 @@
+{
+  "question_count": 150,
+  "file_checks": [
+    {
+      "run": "20261120-201416",
+      "file": "pilot",
+      "sha256": "fd2714ea1ee31859d5c427d1c68e1734d2b1639201b0903066a78962d7584f80",
+      "matches": true
+    },
+    {
+      "run": "20261120-201416",
+      "file": "formal",
+      "sha256": "905a669d4291b5944d6510ea4e877c06325883d51f75c9e44d02104ce49ff5d1",
+      "matches": true
+    },
+    {
+      "run": "20261120-205032",
+      "file": "pilot",
+      "sha256": "fd2714ea1ee31859d5c427d1c68e1734d2b1639201b0903066a78962d7584f80",
+      "matches": true
+    },
+    {
+      "run": "20261120-205032",
+      "file": "formal",
+      "sha256": "905a669d4291b5944d6510ea4e877c06325883d51f75c9e44d02104ce49ff5d1",
+      "matches": true
+    }
+  ],
+  "score_mismatches": [],
+  "summary_mismatches": [],
+  "row_validation_errors": [],
+  "models": {
+    "12b-q4": {
+      "math": {
+        "correct": 17,
+        "n": 50,
+        "median_tps": 72.12419593158833,
+        "min_tps": 52.80946345585129,
+        "max_tps": 82.08308632404578,
+        "median_output_tokens": 5.0,
+        "median_ttft_ms": 81.95,
+        "median_total_ms": 131.55
+      },
+      "choice": {
+        "correct": 48,
+        "n": 50,
+        "median_tps": 66.71472414535887,
+        "min_tps": 44.38821936658011,
+        "max_tps": 72.51631617113851,
+        "median_output_tokens": 3.0,
+        "median_ttft_ms": 89.1,
+        "median_total_ms": 120.3
+      },
+      "json": {
+        "correct": 0,
+        "n": 50,
+        "median_tps": 81.35790494182564,
+        "min_tps": 70.94654036290574,
+        "max_tps": 85.83982289048636,
+        "median_output_tokens": 34.5,
+        "median_ttft_ms": 95.7,
+        "median_total_ms": 497.25
+      },
+      "json_content_errors_after_fence": [
+        {
+          "id": "FJ10",
+          "template": 10,
+          "expected": {
+            "author": "小晴",
+            "message": "請在門口等我，不要按門鈴！"
+          },
+          "actual": {
+            "author": "小晴",
+            "message": "「請在門口等我，不要按門鈴！」"
+          },
+          "root_type": "dict",
+          "numeric_equality_only_would_rescue": false
+        },
+        {
+          "id": "FJ20",
+          "template": 10,
+          "expected": {
+            "author": "阿哲",
+            "message": "請在門口等我，不要按門鈴！"
+          },
+          "actual": {
+            "author": "阿哲",
+            "message": "\"請在門口等我，不要按門鈴!\""
+          },
+          "root_type": "dict",
+          "numeric_equality_only_would_rescue": false
+        },
+        {
+          "id": "FJ30",
+          "template": 10,
+          "expected": {
+            "author": "小雯",
+            "message": "請在門口等我，不要按門鈴！"
+          },
+          "actual": {
+            "author": "小雯",
+            "message": "「請在門口等我，不要按門鈴！」"
+          },
+          "root_type": "dict",
+          "numeric_equality_only_would_rescue": false
+        },
+        {
+          "id": "FJ40",
+          "template": 10,
+          "expected": {
+            "author": "家豪",
+            "message": "請在門口等我，不要按門鈴！"
+          },
+          "actual": {
+            "author": "家豪",
+            "message": "「請在門口等我，不要按門鈴！」"
+          },
+          "root_type": "dict",
+          "numeric_equality_only_would_rescue": false
+        },
+        {
+          "id": "FJ50",
+          "template": 10,
+          "expected": {
+            "author": "怡君",
+            "message": "請在門口等我，不要按門鈴！"
+          },
+          "actual": {
+            "author": "怡君",
+            "message": "\"請在門口等我，不要按門鈴!\""
+          },
+          "root_type": "dict",
+          "numeric_equality_only_would_rescue": false
+        }
+      ],
+      "numeric_equality_only_rescues": 0,
+      "json_boolean_answer_values": {
+        "confirmed": [
+          false
+        ],
+        "online": [
+          true
+        ],
+        "paid": [
+          true
+        ],
+        "fragile": [
+          true
+        ],
+        "done": [
+          false
+        ]
+      },
+      "repeat_formal_identical": 150,
+      "telemetry": {
+        "phase_summary": {
+          "baseline": {
+            "samples": 10,
+            "min_gpu_mib": 2411,
+            "max_gpu_mib": 2411
+          },
+          "formal": {
+            "samples": 186,
+            "min_gpu_mib": 9780,
+            "max_gpu_mib": 10800
+          },
+          "loaded_idle": {
+            "samples": 10,
+            "min_gpu_mib": 10152,
+            "max_gpu_mib": 10167
+          },
+          "loading": {
+            "samples": 18,
+            "min_gpu_mib": 2411,
+            "max_gpu_mib": 10152
+          },
+          "pilot": {
+            "samples": 12,
+            "min_gpu_mib": 10162,
+            "max_gpu_mib": 10219
+          },
+          "post_idle": {
+            "samples": 9,
+            "min_gpu_mib": 2556,
+            "max_gpu_mib": 10798
+          }
+        },
+        "median_interval_ms": 200.6645,
+        "max_interval_ms": 203.108,
+        "offloaded_layers": [
+          "49/49"
+        ],
+        "gpu_model_buffers_mib": [
+          6956.18
+        ],
+        "gpu_kv_buffers_mib": [
+          128.0,
+          400.0
+        ],
+        "sum_request_total_ms": 37012.50000000001,
+        "numeric_timing_samples": 150
+      }
+    },
+    "12b-q8": {
+      "math": {
+        "correct": 20,
+        "n": 50,
+        "median_tps": 30.829638940069557,
+        "min_tps": 15.534945860713677,
+        "max_tps": 52.16688185505432,
+        "median_output_tokens": 4.5,
+        "median_ttft_ms": 144.05,
+        "median_total_ms": 259.70000000000005
+      },
+      "choice": {
+        "correct": 49,
+        "n": 50,
+        "median_tps": 20.991204872536603,
+        "min_tps": 13.306542827108089,
+        "max_tps": 44.295807401829414,
+        "median_output_tokens": 3.0,
+        "median_ttft_ms": 193.5,
+        "median_total_ms": 290.54999999999995
+      },
+      "json": {
+        "correct": 0,
+        "n": 50,
+        "median_tps": 24.935423565141726,
+        "min_tps": 16.280066763778557,
+        "max_tps": 35.419923789503514,
+        "median_output_tokens": 34.5,
+        "median_ttft_ms": 203.7,
+        "median_total_ms": 1463.35
+      },
+      "json_content_errors_after_fence": [
+        {
+          "id": "FJ01",
+          "template": 1,
+          "expected": {
+            "item": "綠茶",
+            "qty": 2
+          },
+          "actual": [
+            {
+              "item": "綠茶",
+              "qty": 2
+            }
+          ],
+          "root_type": "list",
+          "numeric_equality_only_would_rescue": false
+        },
+        {
+          "id": "FJ10",
+          "template": 10,
+          "expected": {
+            "author": "小晴",
+            "message": "請在門口等我，不要按門鈴！"
+          },
+          "actual": {
+            "author": "小晴",
+            "message": "「請在門口等我，不要按門鈴！」"
+          },
+          "root_type": "dict",
+          "numeric_equality_only_would_rescue": false
+        },
+        {
+          "id": "FJ20",
+          "template": 10,
+          "expected": {
+            "author": "阿哲",
+            "message": "請在門口等我，不要按門鈴！"
+          },
+          "actual": {
+            "author": "阿哲",
+            "message": "\"請在門口等我，不要按門鈴!\""
+          },
+          "root_type": "dict",
+          "numeric_equality_only_would_rescue": false
+        },
+        {
+          "id": "FJ30",
+          "template": 10,
+          "expected": {
+            "author": "小雯",
+            "message": "請在門口等我，不要按門鈴！"
+          },
+          "actual": {
+            "author": "小雯",
+            "message": "「請在門口等我，不要按門鈴！」"
+          },
+          "root_type": "dict",
+          "numeric_equality_only_would_rescue": false
+        },
+        {
+          "id": "FJ40",
+          "template": 10,
+          "expected": {
+            "author": "家豪",
+            "message": "請在門口等我，不要按門鈴！"
+          },
+          "actual": {
+            "author": "家豪",
+            "message": "\"請在門口等我，不要按門鈴!\""
+          },
+          "root_type": "dict",
+          "numeric_equality_only_would_rescue": false
+        },
+        {
+          "id": "FJ50",
+          "template": 10,
+          "expected": {
+            "author": "怡君",
+            "message": "請在門口等我，不要按門鈴！"
+          },
+          "actual": {
+            "author": "怡君",
+            "message": "\"請在門口等我，不要按門鈴!\""
+          },
+          "root_type": "dict",
+          "numeric_equality_only_would_rescue": false
+        }
+      ],
+      "numeric_equality_only_rescues": 0,
+      "json_boolean_answer_values": {
+        "confirmed": [
+          false
+        ],
+        "online": [
+          true
+        ],
+        "paid": [
+          true
+        ],
+        "fragile": [
+          true
+        ],
+        "done": [
+          false
+        ]
+      },
+      "repeat_formal_identical": 150,
+      "telemetry": {
+        "phase_summary": {
+          "baseline": {
+            "samples": 10,
+            "min_gpu_mib": 2567,
+            "max_gpu_mib": 2572
+          },
+          "formal": {
+            "samples": 516,
+            "min_gpu_mib": 14862,
+            "max_gpu_mib": 15778
+          },
+          "loaded_idle": {
+            "samples": 10,
+            "min_gpu_mib": 15103,
+            "max_gpu_mib": 15391
+          },
+          "loading": {
+            "samples": 33,
+            "min_gpu_mib": 2567,
+            "max_gpu_mib": 15246
+          },
+          "pilot": {
+            "samples": 17,
+            "min_gpu_mib": 15103,
+            "max_gpu_mib": 15143
+          },
+          "post_idle": {
+            "samples": 13,
+            "min_gpu_mib": 2180,
+            "max_gpu_mib": 14899
+          }
+        },
+        "median_interval_ms": 200.702,
+        "max_interval_ms": 202.608,
+        "offloaded_layers": [
+          "49/49"
+        ],
+        "gpu_model_buffers_mib": [
+          11924.26
+        ],
+        "gpu_kv_buffers_mib": [
+          128.0,
+          400.0
+        ],
+        "sum_request_total_ms": 103297.7,
+        "numeric_timing_samples": 150
+      }
+    },
+    "27b-iq3": {
+      "math": {
+        "correct": 23,
+        "n": 50,
+        "median_tps": 43.14568084784903,
+        "min_tps": 33.17629885210006,
+        "max_tps": 48.52208071120712,
+        "median_output_tokens": 4.0,
+        "median_ttft_ms": 133.8,
+        "median_total_ms": 216.25
+      },
+      "choice": {
+        "correct": 50,
+        "n": 50,
+        "median_tps": 39.51242424122316,
+        "min_tps": 36.10694878229315,
+        "max_tps": 41.36761329555091,
+        "median_output_tokens": 3.0,
+        "median_ttft_ms": 147.85,
+        "median_total_ms": 198.8
+      },
+      "json": {
+        "correct": 0,
+        "n": 50,
+        "median_tps": 48.25875252435105,
+        "min_tps": 46.94323596293694,
+        "max_tps": 48.920511363227604,
+        "median_output_tokens": 34.5,
+        "median_ttft_ms": 147.0,
+        "median_total_ms": 844.65
+      },
+      "json_content_errors_after_fence": [
+        {
+          "id": "FJ01",
+          "template": 1,
+          "expected": {
+            "item": "綠茶",
+            "qty": 2
+          },
+          "actual": [
+            {
+              "item": "綠茶",
+              "qty": 2
+            }
+          ],
+          "root_type": "list",
+          "numeric_equality_only_would_rescue": false
+        },
+        {
+          "id": "FJ10",
+          "template": 10,
+          "expected": {
+            "author": "小晴",
+            "message": "請在門口等我，不要按門鈴！"
+          },
+          "actual": {
+            "author": "小晴",
+            "message": "「請在門口等我，不要按門鈴！」"
+          },
+          "root_type": "dict",
+          "numeric_equality_only_would_rescue": false
+        },
+        {
+          "id": "FJ20",
+          "template": 10,
+          "expected": {
+            "author": "阿哲",
+            "message": "請在門口等我，不要按門鈴！"
+          },
+          "actual": {
+            "author": "阿哲",
+            "message": "「請在門口等我，不要按門鈴！」"
+          },
+          "root_type": "dict",
+          "numeric_equality_only_would_rescue": false
+        },
+        {
+          "id": "FJ30",
+          "template": 10,
+          "expected": {
+            "author": "小雯",
+            "message": "請在門口等我，不要按門鈴！"
+          },
+          "actual": {
+            "author": "小雯",
+            "message": "「請在門口等我，不要按門鈴！」"
+          },
+          "root_type": "dict",
+          "numeric_equality_only_would_rescue": false
+        },
+        {
+          "id": "FJ40",
+          "template": 10,
+          "expected": {
+            "author": "家豪",
+            "message": "請在門口等我，不要按門鈴！"
+          },
+          "actual": {
+            "author": "家豪",
+            "message": "「請在門口等我，不要按門鈴！」"
+          },
+          "root_type": "dict",
+          "numeric_equality_only_would_rescue": false
+        },
+        {
+          "id": "FJ50",
+          "template": 10,
+          "expected": {
+            "author": "怡君",
+            "message": "請在門口等我，不要按門鈴！"
+          },
+          "actual": {
+            "author": "怡君",
+            "message": "「請在門口等我，不要按門鈴！」"
+          },
+          "root_type": "dict",
+          "numeric_equality_only_would_rescue": false
+        }
+      ],
+      "numeric_equality_only_rescues": 0,
+      "json_boolean_answer_values": {
+        "confirmed": [
+          false
+        ],
+        "online": [
+          true
+        ],
+        "paid": [
+          true
+        ],
+        "fragile": [
+          true
+        ],
+        "done": [
+          false
+        ]
+      },
+      "repeat_formal_identical": 150,
+      "telemetry": {
+        "phase_summary": {
+          "baseline": {
+            "samples": 10,
+            "min_gpu_mib": 2323,
+            "max_gpu_mib": 2340
+          },
+          "formal": {
+            "samples": 309,
+            "min_gpu_mib": 15224,
+            "max_gpu_mib": 15363
+          },
+          "loaded_idle": {
+            "samples": 10,
+            "min_gpu_mib": 15310,
+            "max_gpu_mib": 15348
+          },
+          "loading": {
+            "samples": 33,
+            "min_gpu_mib": 2340,
+            "max_gpu_mib": 15312
+          },
+          "pilot": {
+            "samples": 19,
+            "min_gpu_mib": 15347,
+            "max_gpu_mib": 15356
+          },
+          "post_idle": {
+            "samples": 13,
+            "min_gpu_mib": 2304,
+            "max_gpu_mib": 15233
+          }
+        },
+        "median_interval_ms": 200.72699999999998,
+        "max_interval_ms": 201.52100000000002,
+        "offloaded_layers": [
+          "63/63"
+        ],
+        "gpu_model_buffers_mib": [
+          11959.34
+        ],
+        "gpu_kv_buffers_mib": [
+          160.0,
+          520.0
+        ],
+        "sum_request_total_ms": 61497.999999999985,
+        "numeric_timing_samples": 150
+      }
+    }
+  },
+  "ground_truth": {
+    "math": [
+      {
+        "id": "FM01",
+        "derivation": "38*27",
+        "derived": "1026",
+        "expected": "1026",
+        "matches": true
+      },
+      {
+        "id": "FM02",
+        "derivation": "936/24",
+        "derived": "39",
+        "expected": "39",
+        "matches": true
+      },
+      {
+        "id": "FM03",
+        "derivation": "125*16-375",
+        "derived": "1625",
+        "expected": "1625",
+        "matches": true
+      },
+      {
+        "id": "FM04",
+        "derivation": "(84-36)/6+19",
+        "derived": "27",
+        "expected": "27",
+        "matches": true
+      },
+      {
+        "id": "FM05",
+        "derivation": "2.75+3.6-1.85",
+        "derived": "4.5",
+        "expected": "4.5",
+        "matches": true
+      },
+      {
+        "id": "FM06",
+        "derivation": "0.48*25",
+        "derived": "12",
+        "expected": "12",
+        "matches": true
+      },
+      {
+        "id": "FM07",
+        "derivation": "3/4+5/8",
+        "derived": "1.375",
+        "expected": "1.375",
+        "matches": true
+      },
+      {
+        "id": "FM08",
+        "derivation": "18*7+9",
+        "derived": "135",
+        "expected": "135",
+        "matches": true
+      },
+      {
+        "id": "FM09",
+        "derivation": "1680*0.75",
+        "derived": "1260",
+        "expected": "1260",
+        "matches": true
+      },
+      {
+        "id": "FM10",
+        "derivation": "2400*0.85-160",
+        "derived": "1880",
+        "expected": "1880",
+        "matches": true
+      },
+      {
+        "id": "FM11",
+        "derivation": "860*1.05",
+        "derived": "903",
+        "expected": "903",
+        "matches": true
+      },
+      {
+        "id": "FM12",
+        "derivation": "15000*0.02*3",
+        "derived": "900",
+        "expected": "900",
+        "matches": true
+      },
+      {
+        "id": "FM13",
+        "derivation": "(720-600)/600*100",
+        "derived": "20",
+        "expected": "20",
+        "matches": true
+      },
+      {
+        "id": "FM14",
+        "derivation": "(290-250)/250*100",
+        "derived": "16",
+        "expected": "16",
+        "matches": true
+      },
+      {
+        "id": "FM15",
+        "derivation": "72*35/60",
+        "derived": "42",
+        "expected": "42",
+        "matches": true
+      },
+      {
+        "id": "FM16",
+        "derivation": "4.5/(30/60)",
+        "derived": "9",
+        "expected": "9",
+        "matches": true
+      },
+      {
+        "id": "FM17",
+        "derivation": "12/(5-3)",
+        "derived": "6",
+        "expected": "6",
+        "matches": true
+      },
+      {
+        "id": "FM18",
+        "derivation": "180/(40+50)",
+        "derived": "2",
+        "expected": "2",
+        "matches": true
+      },
+      {
+        "id": "FM19",
+        "derivation": "1/(1/6+1/12)",
+        "derived": "4",
+        "expected": "4",
+        "matches": true
+      },
+      {
+        "id": "FM20",
+        "derivation": "(18-6)*15",
+        "derived": "180",
+        "expected": "180",
+        "matches": true
+      },
+      {
+        "id": "FM21",
+        "derivation": "(9+6)*8+9*4",
+        "derived": "156",
+        "expected": "156",
+        "matches": true
+      },
+      {
+        "id": "FM22",
+        "derivation": "66*7/(4+7)",
+        "derived": "42",
+        "expected": "42",
+        "matches": true
+      },
+      {
+        "id": "FM23",
+        "derivation": "140/(5-3)*(5+3)",
+        "derived": "560",
+        "expected": "560",
+        "matches": true
+      },
+      {
+        "id": "FM24",
+        "derivation": "200*0.15/300*100",
+        "derived": "10",
+        "expected": "10",
+        "matches": true
+      },
+      {
+        "id": "FM25",
+        "derivation": "100*0.10+300*0.20",
+        "derived": "70",
+        "expected": "70",
+        "matches": true
+      },
+      {
+        "id": "FM26",
+        "derivation": "16*(54/2-16)",
+        "derived": "176",
+        "expected": "176",
+        "matches": true
+      },
+      {
+        "id": "FM27",
+        "derivation": "18*7/2",
+        "derived": "63",
+        "expected": "63",
+        "matches": true
+      },
+      {
+        "id": "FM28",
+        "derivation": "3.14*5*5",
+        "derived": "78.5",
+        "expected": "78.5",
+        "matches": true
+      },
+      {
+        "id": "FM29",
+        "derivation": "12*5*4",
+        "derived": "240",
+        "expected": "240",
+        "matches": true
+      },
+      {
+        "id": "FM30",
+        "derivation": "7*50000/100000",
+        "derived": "3.5",
+        "expected": "3.5",
+        "matches": true
+      },
+      {
+        "id": "FM31",
+        "derivation": "82*5-321",
+        "derived": "89",
+        "expected": "89",
+        "matches": true
+      },
+      {
+        "id": "FM32",
+        "derivation": "27+5",
+        "derived": "32",
+        "expected": "32",
+        "matches": true
+      },
+      {
+        "id": "FM33",
+        "derivation": "10*(2*4+9*3)/2",
+        "derived": "175",
+        "expected": "175",
+        "matches": true
+      },
+      {
+        "id": "FM34",
+        "derivation": "(52-7)/3",
+        "derived": "15",
+        "expected": "15",
+        "matches": true
+      },
+      {
+        "id": "FM35",
+        "derivation": "(18+20)/(5-3)",
+        "derived": "19",
+        "expected": "19",
+        "matches": true
+      },
+      {
+        "id": "FM36",
+        "derivation": "(44-2*16)/2",
+        "derived": "6",
+        "expected": "6",
+        "matches": true
+      },
+      {
+        "id": "FM37",
+        "derivation": "(920-9*80)/(120-80)",
+        "derived": "5",
+        "expected": "5",
+        "matches": true
+      },
+      {
+        "id": "FM38",
+        "derivation": "40-(24+28-17)",
+        "derived": "5",
+        "expected": "5",
+        "matches": true
+      },
+      {
+        "id": "FM39",
+        "derivation": "3/(5+3)",
+        "derived": "0.375",
+        "expected": "0.375",
+        "matches": true
+      },
+      {
+        "id": "FM40",
+        "derivation": "2/6*300",
+        "derived": "100",
+        "expected": "100",
+        "matches": true
+      },
+      {
+        "id": "FM41",
+        "derivation": "264*(1-1/3)*(1-1/4)",
+        "derived": "132",
+        "expected": "132",
+        "matches": true
+      },
+      {
+        "id": "FM42",
+        "derivation": "95%8",
+        "derived": "7",
+        "expected": "7",
+        "matches": true
+      },
+      {
+        "id": "FM43",
+        "derivation": "ceil(65/7)",
+        "derived": "10",
+        "expected": "10",
+        "matches": true
+      },
+      {
+        "id": "FM44",
+        "derivation": "(8*60+5+5*12)%60",
+        "derived": "5",
+        "expected": "5",
+        "matches": true
+      },
+      {
+        "id": "FM45",
+        "derivation": "(16*60+20)-(13*60+45)",
+        "derived": "155",
+        "expected": "155",
+        "matches": true
+      },
+      {
+        "id": "FM46",
+        "derivation": "500-3*85-2*28",
+        "derived": "189",
+        "expected": "189",
+        "matches": true
+      },
+      {
+        "id": "FM47",
+        "derivation": "(47+9)/2",
+        "derived": "28",
+        "expected": "28",
+        "matches": true
+      },
+      {
+        "id": "FM48",
+        "derivation": "36-2*12",
+        "derived": "12",
+        "expected": "12",
+        "matches": true
+      },
+      {
+        "id": "FM49",
+        "derivation": "(94+18)/4",
+        "derived": "28",
+        "expected": "28",
+        "matches": true
+      },
+      {
+        "id": "FM50",
+        "derivation": "500*1.1*1.1",
+        "derived": "605",
+        "expected": "605",
+        "matches": true
+      }
+    ],
+    "choice": [
+      {
+        "id": "FR01",
+        "reviewed_answer": "上午八點",
+        "key_points_to": "上午八點",
+        "matches": true
+      },
+      {
+        "id": "FR02",
+        "reviewed_answer": "週一",
+        "key_points_to": "週一",
+        "matches": true
+      },
+      {
+        "id": "FR03",
+        "reviewed_answer": "六月十九日",
+        "key_points_to": "六月十九日",
+        "matches": true
+      },
+      {
+        "id": "FR04",
+        "reviewed_answer": "二樓會議室",
+        "key_points_to": "二樓會議室",
+        "matches": true
+      },
+      {
+        "id": "FR05",
+        "reviewed_answer": "素食便當",
+        "key_points_to": "素食便當",
+        "matches": true
+      },
+      {
+        "id": "FR06",
+        "reviewed_answer": "等待店家確認",
+        "key_points_to": "等待店家確認",
+        "matches": true
+      },
+      {
+        "id": "FR07",
+        "reviewed_answer": "免費",
+        "key_points_to": "免費",
+        "matches": true
+      },
+      {
+        "id": "FR08",
+        "reviewed_answer": "有成人陪同",
+        "key_points_to": "有成人陪同",
+        "matches": true
+      },
+      {
+        "id": "FR09",
+        "reviewed_answer": "抽屜裡",
+        "key_points_to": "抽屜裡",
+        "matches": true
+      },
+      {
+        "id": "FR10",
+        "reviewed_answer": "藍色",
+        "key_points_to": "藍色",
+        "matches": true
+      },
+      {
+        "id": "FR11",
+        "reviewed_answer": "六十元",
+        "key_points_to": "六十元",
+        "matches": true
+      },
+      {
+        "id": "FR12",
+        "reviewed_answer": "一百二十元冷凍費",
+        "key_points_to": "一百二十元冷凍費",
+        "matches": true
+      },
+      {
+        "id": "FR13",
+        "reviewed_answer": "行銷組",
+        "key_points_to": "行銷組",
+        "matches": true
+      },
+      {
+        "id": "FR14",
+        "reviewed_answer": "行銷組結束後",
+        "key_points_to": "行銷組結束後",
+        "matches": true
+      },
+      {
+        "id": "FR15",
+        "reviewed_answer": "出發日期",
+        "key_points_to": "出發日期",
+        "matches": true
+      },
+      {
+        "id": "FR16",
+        "reviewed_answer": "校門口",
+        "key_points_to": "校門口",
+        "matches": true
+      },
+      {
+        "id": "FR17",
+        "reviewed_answer": "不能，因為有人預約",
+        "key_points_to": "不能，因為有人預約",
+        "matches": true
+      },
+      {
+        "id": "FR18",
+        "reviewed_answer": "十四天",
+        "key_points_to": "十四天",
+        "matches": true
+      },
+      {
+        "id": "FR19",
+        "reviewed_answer": "無糖",
+        "key_points_to": "無糖",
+        "matches": true
+      },
+      {
+        "id": "FR20",
+        "reviewed_answer": "二十元",
+        "key_points_to": "二十元",
+        "matches": true
+      },
+      {
+        "id": "FR21",
+        "reviewed_answer": "市民廣場站",
+        "key_points_to": "市民廣場站",
+        "matches": true
+      },
+      {
+        "id": "FR22",
+        "reviewed_answer": "照常停靠",
+        "key_points_to": "照常停靠",
+        "matches": true
+      },
+      {
+        "id": "FR23",
+        "reviewed_answer": "甲隊",
+        "key_points_to": "甲隊",
+        "matches": true
+      },
+      {
+        "id": "FR24",
+        "reviewed_answer": "淨勝球",
+        "key_points_to": "淨勝球",
+        "matches": true
+      },
+      {
+        "id": "FR25",
+        "reviewed_answer": "電子郵件",
+        "key_points_to": "電子郵件",
+        "matches": true
+      },
+      {
+        "id": "FR26",
+        "reviewed_answer": "週四中午十二點",
+        "key_points_to": "週四中午十二點",
+        "matches": true
+      },
+      {
+        "id": "FR27",
+        "reviewed_answer": "盤點",
+        "key_points_to": "盤點",
+        "matches": true
+      },
+      {
+        "id": "FR28",
+        "reviewed_answer": "週三",
+        "key_points_to": "週三",
+        "matches": true
+      },
+      {
+        "id": "FR29",
+        "reviewed_answer": "三公里",
+        "key_points_to": "三公里",
+        "matches": true
+      },
+      {
+        "id": "FR30",
+        "reviewed_answer": "禁止進入",
+        "key_points_to": "禁止進入",
+        "matches": true
+      },
+      {
+        "id": "FR31",
+        "reviewed_answer": "已經超過",
+        "key_points_to": "已經超過",
+        "matches": true
+      },
+      {
+        "id": "FR32",
+        "reviewed_answer": "十四點",
+        "key_points_to": "十四點",
+        "matches": true
+      },
+      {
+        "id": "FR33",
+        "reviewed_answer": "每日照光時間",
+        "key_points_to": "每日照光時間",
+        "matches": true
+      },
+      {
+        "id": "FR34",
+        "reviewed_answer": "一週後高度",
+        "key_points_to": "一週後高度",
+        "matches": true
+      },
+      {
+        "id": "FR35",
+        "reviewed_answer": "運動與睡眠有相關",
+        "key_points_to": "運動與睡眠有相關",
+        "matches": true
+      },
+      {
+        "id": "FR36",
+        "reviewed_answer": "未排除工作型態差異",
+        "key_points_to": "未排除工作型態差異",
+        "matches": true
+      },
+      {
+        "id": "FR37",
+        "reviewed_answer": "產品 A",
+        "key_points_to": "產品 A",
+        "matches": true
+      },
+      {
+        "id": "FR38",
+        "reviewed_answer": "網路連線",
+        "key_points_to": "網路連線",
+        "matches": true
+      },
+      {
+        "id": "FR39",
+        "reviewed_answer": "尚未錄取，仍在候補",
+        "key_points_to": "尚未錄取，仍在候補",
+        "matches": true
+      },
+      {
+        "id": "FR40",
+        "reviewed_answer": "登記先後",
+        "key_points_to": "登記先後",
+        "matches": true
+      },
+      {
+        "id": "FR41",
+        "reviewed_answer": "草莓",
+        "key_points_to": "草莓",
+        "matches": true
+      },
+      {
+        "id": "FR42",
+        "reviewed_answer": "預約",
+        "key_points_to": "預約",
+        "matches": true
+      },
+      {
+        "id": "FR43",
+        "reviewed_answer": "配送站",
+        "key_points_to": "配送站",
+        "matches": true
+      },
+      {
+        "id": "FR44",
+        "reviewed_answer": "明天下午",
+        "key_points_to": "明天下午",
+        "matches": true
+      },
+      {
+        "id": "FR45",
+        "reviewed_answer": "三百元",
+        "key_points_to": "三百元",
+        "matches": true
+      },
+      {
+        "id": "FR46",
+        "reviewed_answer": "首次申辦者",
+        "key_points_to": "首次申辦者",
+        "matches": true
+      },
+      {
+        "id": "FR47",
+        "reviewed_answer": "阿哲",
+        "key_points_to": "阿哲",
+        "matches": true
+      },
+      {
+        "id": "FR48",
+        "reviewed_answer": "小芳",
+        "key_points_to": "小芳",
+        "matches": true
+      },
+      {
+        "id": "FR49",
+        "reviewed_answer": "五十元",
+        "key_points_to": "五十元",
+        "matches": true
+      },
+      {
+        "id": "FR50",
+        "reviewed_answer": "以一小時計",
+        "key_points_to": "以一小時計",
+        "matches": true
+      }
+    ],
+    "json": [
+      {
+        "id": "FJ01",
+        "template": 1,
+        "derived": {
+          "item": "綠茶",
+          "qty": 2
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ02",
+        "template": 2,
+        "derived": {
+          "city": "台南",
+          "confirmed": false
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ03",
+        "template": 3,
+        "derived": {
+          "name": "小晴",
+          "email": "user1@example.com",
+          "phone": null
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ04",
+        "template": 4,
+        "derived": {
+          "items": [
+            "綠茶",
+            "布丁",
+            "紅茶"
+          ]
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ05",
+        "template": 5,
+        "derived": {
+          "time": "13:30",
+          "online": true,
+          "room": null
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ06",
+        "template": 6,
+        "derived": {
+          "amount": 125,
+          "currency": "TWD",
+          "paid": true
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ07",
+        "template": 7,
+        "derived": {
+          "recipient": {
+            "name": "小晴",
+            "city": "台南"
+          },
+          "fragile": true
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ08",
+        "template": 8,
+        "derived": {
+          "title": "整理台南行程",
+          "done": false,
+          "tags": []
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ09",
+        "template": 9,
+        "derived": {
+          "item": "綠茶",
+          "qty": 1
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ10",
+        "template": 10,
+        "derived": {
+          "author": "小晴",
+          "message": "請在門口等我，不要按門鈴！"
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ11",
+        "template": 1,
+        "derived": {
+          "item": "蛋塔",
+          "qty": 4
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ12",
+        "template": 2,
+        "derived": {
+          "city": "新竹",
+          "confirmed": false
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ13",
+        "template": 3,
+        "derived": {
+          "name": "阿哲",
+          "email": "user2@example.com",
+          "phone": null
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ14",
+        "template": 4,
+        "derived": {
+          "items": [
+            "蛋塔",
+            "布丁",
+            "紅茶"
+          ]
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ15",
+        "template": 5,
+        "derived": {
+          "time": "14:30",
+          "online": true,
+          "room": null
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ16",
+        "template": 6,
+        "derived": {
+          "amount": 200,
+          "currency": "TWD",
+          "paid": true
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ17",
+        "template": 7,
+        "derived": {
+          "recipient": {
+            "name": "阿哲",
+            "city": "新竹"
+          },
+          "fragile": true
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ18",
+        "template": 8,
+        "derived": {
+          "title": "整理新竹行程",
+          "done": false,
+          "tags": []
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ19",
+        "template": 9,
+        "derived": {
+          "item": "蛋塔",
+          "qty": 2
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ20",
+        "template": 10,
+        "derived": {
+          "author": "阿哲",
+          "message": "請在門口等我，不要按門鈴！"
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ21",
+        "template": 1,
+        "derived": {
+          "item": "豆漿",
+          "qty": 6
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ22",
+        "template": 2,
+        "derived": {
+          "city": "嘉義",
+          "confirmed": false
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ23",
+        "template": 3,
+        "derived": {
+          "name": "小雯",
+          "email": "user3@example.com",
+          "phone": null
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ24",
+        "template": 4,
+        "derived": {
+          "items": [
+            "豆漿",
+            "布丁",
+            "紅茶"
+          ]
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ25",
+        "template": 5,
+        "derived": {
+          "time": "15:30",
+          "online": true,
+          "room": null
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ26",
+        "template": 6,
+        "derived": {
+          "amount": 275,
+          "currency": "TWD",
+          "paid": true
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ27",
+        "template": 7,
+        "derived": {
+          "recipient": {
+            "name": "小雯",
+            "city": "嘉義"
+          },
+          "fragile": true
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ28",
+        "template": 8,
+        "derived": {
+          "title": "整理嘉義行程",
+          "done": false,
+          "tags": []
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ29",
+        "template": 9,
+        "derived": {
+          "item": "豆漿",
+          "qty": 3
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ30",
+        "template": 10,
+        "derived": {
+          "author": "小雯",
+          "message": "請在門口等我，不要按門鈴！"
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ31",
+        "template": 1,
+        "derived": {
+          "item": "飯糰",
+          "qty": 8
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ32",
+        "template": 2,
+        "derived": {
+          "city": "花蓮",
+          "confirmed": false
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ33",
+        "template": 3,
+        "derived": {
+          "name": "家豪",
+          "email": "user4@example.com",
+          "phone": null
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ34",
+        "template": 4,
+        "derived": {
+          "items": [
+            "飯糰",
+            "布丁",
+            "紅茶"
+          ]
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ35",
+        "template": 5,
+        "derived": {
+          "time": "16:30",
+          "online": true,
+          "room": null
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ36",
+        "template": 6,
+        "derived": {
+          "amount": 350,
+          "currency": "TWD",
+          "paid": true
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ37",
+        "template": 7,
+        "derived": {
+          "recipient": {
+            "name": "家豪",
+            "city": "花蓮"
+          },
+          "fragile": true
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ38",
+        "template": 8,
+        "derived": {
+          "title": "整理花蓮行程",
+          "done": false,
+          "tags": []
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ39",
+        "template": 9,
+        "derived": {
+          "item": "飯糰",
+          "qty": 4
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ40",
+        "template": 10,
+        "derived": {
+          "author": "家豪",
+          "message": "請在門口等我，不要按門鈴！"
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ41",
+        "template": 1,
+        "derived": {
+          "item": "咖啡",
+          "qty": 10
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ42",
+        "template": 2,
+        "derived": {
+          "city": "高雄",
+          "confirmed": false
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ43",
+        "template": 3,
+        "derived": {
+          "name": "怡君",
+          "email": "user5@example.com",
+          "phone": null
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ44",
+        "template": 4,
+        "derived": {
+          "items": [
+            "咖啡",
+            "布丁",
+            "紅茶"
+          ]
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ45",
+        "template": 5,
+        "derived": {
+          "time": "17:30",
+          "online": true,
+          "room": null
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ46",
+        "template": 6,
+        "derived": {
+          "amount": 425,
+          "currency": "TWD",
+          "paid": true
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ47",
+        "template": 7,
+        "derived": {
+          "recipient": {
+            "name": "怡君",
+            "city": "高雄"
+          },
+          "fragile": true
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ48",
+        "template": 8,
+        "derived": {
+          "title": "整理高雄行程",
+          "done": false,
+          "tags": []
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ49",
+        "template": 9,
+        "derived": {
+          "item": "咖啡",
+          "qty": 5
+        },
+        "matches": true
+      },
+      {
+        "id": "FJ50",
+        "template": 10,
+        "derived": {
+          "author": "怡君",
+          "message": "請在門口等我，不要按門鈴！"
+        },
+        "matches": true
+      }
+    ]
+  },
+  "archived_response_checks": [
+    {
+      "run": "20261120-201416",
+      "model": "12b-q4",
+      "suite": "pilot",
+      "matches": true
+    },
+    {
+      "run": "20261120-201416",
+      "model": "12b-q4",
+      "suite": "formal",
+      "matches": true
+    },
+    {
+      "run": "20261120-201416",
+      "model": "12b-q8",
+      "suite": "pilot",
+      "matches": true
+    },
+    {
+      "run": "20261120-201416",
+      "model": "12b-q8",
+      "suite": "formal",
+      "matches": true
+    },
+    {
+      "run": "20261120-201416",
+      "model": "27b-iq3",
+      "suite": "pilot",
+      "matches": true
+    },
+    {
+      "run": "20261120-201416",
+      "model": "27b-iq3",
+      "suite": "formal",
+      "matches": true
+    },
+    {
+      "run": "20261120-205032",
+      "model": "12b-q4",
+      "suite": "pilot",
+      "matches": true
+    },
+    {
+      "run": "20261120-205032",
+      "model": "12b-q4",
+      "suite": "formal",
+      "matches": true
+    },
+    {
+      "run": "20261120-205032",
+      "model": "12b-q8",
+      "suite": "pilot",
+      "matches": true
+    },
+    {
+      "run": "20261120-205032",
+      "model": "12b-q8",
+      "suite": "formal",
+      "matches": true
+    },
+    {
+      "run": "20261120-205032",
+      "model": "27b-iq3",
+      "suite": "pilot",
+      "matches": true
+    },
+    {
+      "run": "20261120-205032",
+      "model": "27b-iq3",
+      "suite": "formal",
+      "matches": true
+    }
+  ],
+  "agreement": {
+    "pattern_order": [
+      "12b-q4",
+      "12b-q8",
+      "27b-iq3"
+    ],
+    "patterns": {
+      "111": 64,
+      "001": 6,
+      "000": 75,
+      "011": 3,
+      "010": 1,
+      "110": 1
+    },
+    "by_task": {
+      "math": {
+        "all_correct": 16,
+        "disagreement": 9,
+        "all_wrong": 25
+      },
+      "choice": {
+        "all_correct": 48,
+        "disagreement": 2
+      },
+      "json": {
+        "all_wrong": 50
+      }
+    },
+    "disagreements": [
+      {
+        "id": "FM03",
+        "task": "math",
+        "prompt": "125 × 16 − 375 等於多少？只輸出阿拉伯數字，可含小數點或負號，不加單位、逗號或解釋。",
+        "expected": "\"1625\"",
+        "12b-q4": "2000 - 375\n1625",
+        "12b-q8": "2000 - 375 = 1625\n1625",
+        "27b-iq3": "1625",
+        "12b-q4_correct": 0,
+        "12b-q8_correct": 0,
+        "27b-iq3_correct": 1
+      },
+      {
+        "id": "FM08",
+        "task": "math",
+        "prompt": "一箱有 18 瓶飲料，買 7 箱再送 9 瓶，共有幾瓶？只輸出阿拉伯數字，可含小數點或負號，不加單位、逗號或解釋。",
+        "expected": "\"135\"",
+        "12b-q4": "153",
+        "12b-q8": "141",
+        "27b-iq3": "135",
+        "12b-q4_correct": 0,
+        "12b-q8_correct": 0,
+        "27b-iq3_correct": 1
+      },
+      {
+        "id": "FM22",
+        "task": "math",
+        "prompt": "紅珠與白珠數量比是 4 比 7，合計 66 顆。白珠有幾顆？只輸出阿拉伯數字，可含小數點或負號，不加單位、逗號或解釋。",
+        "expected": "\"42\"",
+        "12b-q4": "36",
+        "12b-q8": "36",
+        "27b-iq3": "42",
+        "12b-q4_correct": 0,
+        "12b-q8_correct": 0,
+        "27b-iq3_correct": 1
+      },
+      {
+        "id": "FM34",
+        "task": "math",
+        "prompt": "解方程式 3x + 7 = 52，x 是多少？只輸出阿拉伯數字，可含小數點或負號，不加單位、逗號或解釋。",
+        "expected": "\"15\"",
+        "12b-q4": "15.666666666666666",
+        "12b-q8": "15",
+        "27b-iq3": "15",
+        "12b-q4_correct": 0,
+        "12b-q8_correct": 1,
+        "27b-iq3_correct": 1
+      },
+      {
+        "id": "FM37",
+        "task": "math",
+        "prompt": "成人票 120 元、兒童票 80 元，買 9 張共花 920 元，成人票幾張？只輸出阿拉伯數字，可含小數點或負號，不加單位、逗號或解釋。",
+        "expected": "\"5\"",
+        "12b-q4": "4",
+        "12b-q8": "5",
+        "27b-iq3": "5",
+        "12b-q4_correct": 0,
+        "12b-q8_correct": 1,
+        "27b-iq3_correct": 1
+      },
+      {
+        "id": "FM39",
+        "task": "math",
+        "prompt": "袋內 5 顆紅球、3 顆藍球，隨機取一球。取到藍球的機率用小數表示是多少？只輸出阿拉伯數字，可含小數點或負號，不加單位、逗號或解釋。",
+        "expected": "\"0.375\"",
+        "12b-q4": "0.3",
+        "12b-q8": "0.3",
+        "27b-iq3": "0.375",
+        "12b-q4_correct": 0,
+        "12b-q8_correct": 0,
+        "27b-iq3_correct": 1
+      },
+      {
+        "id": "FM43",
+        "task": "math",
+        "prompt": "每車最多坐 7 人，運送 65 人至少要幾車？只輸出阿拉伯數字，可含小數點或負號，不加單位、逗號或解釋。",
+        "expected": "\"10\"",
+        "12b-q4": "10.71",
+        "12b-q8": "10",
+        "27b-iq3": "9.285714285714286",
+        "12b-q4_correct": 0,
+        "12b-q8_correct": 1,
+        "27b-iq3_correct": 0
+      },
+      {
+        "id": "FM47",
+        "task": "math",
+        "prompt": "兩個正整數的和是 47，大數比小數多 9，大數是多少？只輸出阿拉伯數字，可含小數點或負號，不加單位、逗號或解釋。",
+        "expected": "\"28\"",
+        "12b-q4": "28",
+        "12b-q8": "28.0",
+        "27b-iq3": "29",
+        "12b-q4_correct": 1,
+        "12b-q8_correct": 1,
+        "27b-iq3_correct": 0
+      },
+      {
+        "id": "FM50",
+        "task": "math",
+        "prompt": "一件商品連續兩次各漲價 10%，原價 500 元，最後價格是多少元？只輸出阿拉伯數字，可含小數點或負號，不加單位、逗號或解釋。",
+        "expected": "\"605\"",
+        "12b-q4": "550",
+        "12b-q8": "550",
+        "27b-iq3": "605",
+        "12b-q4_correct": 0,
+        "12b-q8_correct": 0,
+        "27b-iq3_correct": 1
+      },
+      {
+        "id": "FR20",
+        "task": "choice",
+        "prompt": "根據短文回答，只輸出 A、B、C 或 D。短文：咖啡店提供燕麥奶替換，每杯加二十元；改成無糖不用加價。小吳選擇無糖且換燕麥奶。 問題：這兩項客製共加多少元？ A. 四十元 B. 零元 C. 六十元 D. 二十元",
+        "expected": "\"D\"",
+        "12b-q4": "A",
+        "12b-q8": "A",
+        "27b-iq3": "D",
+        "12b-q4_correct": 0,
+        "12b-q8_correct": 0,
+        "27b-iq3_correct": 1
+      },
+      {
+        "id": "FR50",
+        "task": "choice",
+        "prompt": "根據短文回答，只輸出 A、B、C 或 D。短文：停車場平日每小時三十元，假日每小時五十元。未滿一小時以一小時計。今天是星期日。 問題：今天停四十分鐘如何計時？ A. 以兩小時計 B. 以一小時計 C. 以半小時計 D. 以零小時計",
+        "expected": "\"B\"",
+        "12b-q4": "A",
+        "12b-q8": "B",
+        "27b-iq3": "B",
+        "12b-q4_correct": 0,
+        "12b-q8_correct": 1,
+        "27b-iq3_correct": 1
+      }
+    ]
+  }
+}

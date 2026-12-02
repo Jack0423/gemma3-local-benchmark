@@ -1,0 +1,4 @@
+capture 8 0 1238 724 screen 1440 900
+{"runs": [{"label": "27b-iq3", "name": "27B IQ3_M", "size": "12.55 GB", "output": "B\n", "stage": "done", "archived": "B", "vram_loaded": 13942, "ttft": 187, "letter": "B", "correct": true, "matches_record": true}, {"label": "12b-q8", "name": "12B Q8_0", "size": "12.51 GB", "output": "A\n", "stage": "done", "archived": "A", "vram_loaded": 13700, "ttft": 157, "letter": "A", "correct": false, "matches_record": true}], "error": null}
+
+saved F:\LocalLLM\期末繳交\上台展示影片.mp4

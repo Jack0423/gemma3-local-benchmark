@@ -1,0 +1,57 @@
+{
+  "created": "2026-11-28T13:38:37.280328",
+  "server_settings": [
+    "--no-mmproj",
+    "-ngl",
+    "all",
+    "-c",
+    "2048",
+    "-np",
+    "1",
+    "--fit",
+    "off",
+    "-fa",
+    "on",
+    "-b",
+    "512",
+    "-ub",
+    "128",
+    "--seed",
+    "42",
+    "--no-cache-prompt",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "8080",
+    "-lv",
+    "4"
+  ],
+  "server_version": "version: 1.0.0-dev (build 12560, commit 2d8d00393)\nbuilt with Clang 22.1.8 for Windows x86_64\n",
+  "hardware": "name, driver_version, memory.total [MiB], clocks.max.sm [MHz], clocks.max.memory [MHz]\nNVIDIA GeForce RTX 5070 Ti, 621.24, 16303 MiB, 3090 MHz, 14001 MHz\n",
+  "sha256": {
+    "questions_v3.jsonl": "7d05257679b23208661108f45598ee0c19876b4399643cc489685f7f6c9d2650",
+    "score_v2.py": "45f701af124e2147084c575d072139440f1a848ee958fd467eb4c09a0eeaa9ea",
+    "run_v2.py": "0617c68ab00d73b5a04afeeecf1edc1405040303eb07bbb1ef203fdbd0c556f3",
+    "PLAN_v3.md": "b22fc23c5e82b9de4ec238eaadbf4040998b769ebfff21dc6b6649a8f86725ce"
+  },
+  "conditions": {
+    "direct": {
+      "task": null,
+      "max_tokens": 128,
+      "system": null
+    },
+    "json_system": {
+      "task": "json",
+      "max_tokens": 128,
+      "system": "你是資料抽取工具。只輸出一個原始 JSON 物件本身：第一個字元必須是 {，最後一個字元必須是 }。不要使用 ``` 程式碼區塊，不要加任何說明。"
+    },
+    "math_reason": {
+      "task": "math",
+      "max_tokens": 1024,
+      "system": null
+    }
+  },
+  "reason_suffix": "請逐步計算。最後一行只寫「FINAL: 答案」，答案為阿拉伯數字，可含小數點或負號，不加單位或逗號。",
+  "smoke": 1,
+  "only": "12b-q4"
+}

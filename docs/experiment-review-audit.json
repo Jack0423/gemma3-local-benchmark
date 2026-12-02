@@ -1,0 +1,55 @@
+{
+  "source": "F:\\LocalLLM\\experiment\\results\\20261120-205032",
+  "models": {
+    "12b-q4": {
+      "correct": 65,
+      "json_fenced": 50,
+      "json_after_fence_valid": 50,
+      "json_after_fence_exact": 45,
+      "json_after_fence_array": 0,
+      "math_format_failures": 3
+    },
+    "12b-q8": {
+      "correct": 69,
+      "json_fenced": 50,
+      "json_after_fence_valid": 50,
+      "json_after_fence_exact": 44,
+      "json_after_fence_array": 1,
+      "math_format_failures": 2
+    },
+    "27b-iq3": {
+      "correct": 73,
+      "json_fenced": 50,
+      "json_after_fence_valid": 50,
+      "json_after_fence_exact": 44,
+      "json_after_fence_array": 1,
+      "math_format_failures": 1
+    }
+  },
+  "paired_tests": [
+    {
+      "first": "27b-iq3",
+      "second": "12b-q8",
+      "first_only": 6,
+      "second_only": 2,
+      "exact_two_sided_p": 0.2890625,
+      "bonferroni_three_comparisons_p": 0.8671875
+    },
+    {
+      "first": "12b-q8",
+      "second": "12b-q4",
+      "first_only": 4,
+      "second_only": 0,
+      "exact_two_sided_p": 0.125,
+      "bonferroni_three_comparisons_p": 0.375
+    },
+    {
+      "first": "27b-iq3",
+      "second": "12b-q4",
+      "first_only": 9,
+      "second_only": 1,
+      "exact_two_sided_p": 0.021484375,
+      "bonferroni_three_comparisons_p": 0.064453125
+    }
+  ]
+}

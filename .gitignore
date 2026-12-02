@@ -1,0 +1,13 @@
+# 模型權重（約 31 GB）與 llama.cpp 執行檔：用 Download-Models.cmd 與官方 release 取得
+huggingface/
+llama.cpp/
+archives/
+*.gguf
+
+# 製作簡報時的暫存、備份與執行中產生的檔案
+.report-build/
+logs/
+__pycache__/
+*.pyc
+*.lock
+experiment/demo_video/demo_raw.mp4

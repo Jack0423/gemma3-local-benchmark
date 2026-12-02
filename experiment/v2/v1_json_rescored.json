@@ -1,0 +1,36 @@
+{
+  "source": "F:\\LocalLLM\\experiment\\results\\20261120-205032",
+  "n": 50,
+  "layers": {
+    "12b-q4": {
+      "raw_parse": 0,
+      "fenced": 50,
+      "tolerant_parse": 50,
+      "root_object": 50,
+      "schema_ok": 50,
+      "field_acc": 0.95,
+      "exact_strict": 0,
+      "exact_tolerant": 45
+    },
+    "12b-q8": {
+      "raw_parse": 0,
+      "fenced": 50,
+      "tolerant_parse": 50,
+      "root_object": 49,
+      "schema_ok": 49,
+      "field_acc": 0.93,
+      "exact_strict": 0,
+      "exact_tolerant": 44
+    },
+    "27b-iq3": {
+      "raw_parse": 0,
+      "fenced": 50,
+      "tolerant_parse": 50,
+      "root_object": 49,
+      "schema_ok": 49,
+      "field_acc": 0.93,
+      "exact_strict": 0,
+      "exact_tolerant": 44
+    }
+  }
+}

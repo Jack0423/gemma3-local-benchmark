@@ -1,0 +1,21 @@
+﻿model,condition,id,task,tier,group,expected,output,finish_reason,correct,final_found,raw_parse,fenced,tolerant_parse,root_object,schema_ok,field_acc,exact_strict,exact_tolerant,ttft_ms,total_ms,generation_tps,output_tokens
+12b-q4,math_reason,FM01,math,regression,FM01,"""1026""","38 × 27 可以這樣計算：
+
+1. 38 × 20 = 760
+2. 38 × 7 = 266
+3. 760 + 266 = 1026
+
+FINAL: 1026",stop,1,1,,,,,,,,,114.0,868.6,86.17066829993225,66
+12b-q4,math_reason,FM02,math,regression,FM02,"""39""","936 ÷ 24
+
+1.  首先，看 93，24 乘以 3 等於 72，小於 93。
+2.  93 - 72 = 21。
+3.  將 6 降下來，變成 216。
+4.  24 乘以 9 等於 216。
+5.  216 - 216 = 0。
+
+FINAL: 39",stop,1,1,,,,,,,,,103.1,1333.0,87.01380022607323,108
+12b-q4,math_reason,FM03,math,regression,FM03,"""1625""","125 × 16 = 2000
+2000 − 375 = 1625
+
+FINAL: 1625",stop,1,1,,,,,,,,,93.4,524.7,85.76269693549023,38

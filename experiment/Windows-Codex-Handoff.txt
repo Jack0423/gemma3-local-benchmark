@@ -1,0 +1,75 @@
+給 Windows Codex 的交接｜深度學習期末專題
+語言：繁體中文（台灣）
+目標桌機：DESKTOP-1CN16NB（如果在桌機上，本機執行即可）
+
+一、請先接手的工作
+
+使用者已回到 Windows 桌機，想知道目前裝了什麼、能不能開始做實驗。先在這台做唯讀檢查，回報現況和最短的下一步。確認執行環境確實為 Windows 桌機。先前對話的終端接到 M1 MacBook Air，Mac 上的規格與軟體不能當作 Windows 現況。
+
+請查 GPU 型號、專用顯存總量、驅動版本與空載顯存、CPU、系統 RAM、候選磁碟可用空間、Python 版本，以及有沒有 llama.cpp、LM Studio、Ollama 或已下載的 Gemma 3 權重。可先用 nvidia-smi、Get-CimInstance、Get-Volume、Get-Command、py -3 --version，再針對常見安裝和模型快取位置檢查。檢查時先沿用已有的工具和權重。等使用者決定開始安裝或下載後再做那些動作。
+
+歷史紀錄指向 GeForce RTX 5070 Ti，NVIDIA 規格為 16 GB GDDR7。此前尚未在這台 Windows 桌機做即時硬體、軟體、模型或顯存檢查。
+官方規格：https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/
+
+二、專題怎麼選到這題
+
+使用者在上深度學習課，期末可考慮實驗或可展示成品。最初討論過資料增強、類別不平衡、遷移學習、知識蒸餾、去噪，以及語音簡報控制、手寫數字、回收物辨識、寵物去背、肢體操作網頁。後來焦點轉到本地 LLM 的參數量、量化與顯存。
+
+使用者原本想比 27B Q3 與 18B Q4，也主動問是否應選顯存占用更接近的組合。早先舉例的 Gemma 2 27B Q3_K_M 為 13.42 GB、IRIS 18B Q4_K_M 為 11.0 GB，兩者是公開權重範例，未認定為使用者原本指定的模型。最後建議改用同系列 Gemma 3，權重檔大小更接近。曾依 Mac 建議 Qwen2.5 小模型，使用者已糾正目標是 Windows 桌機。
+
+建議題目
+「16 GB 顯卡上的本地 LLM：相近顯存預算下，27B IQ3 還是 12B Q8 表現更好？」
+
+這是模型壓縮後的推論評估。是否符合課程仍依教師要求，尤其如果明訂要自行訓練或微調。已有研究顯示大模型在壓縮後常有優勢，但結果隨任務與量化方法改變。這份報告應明確限定為這些模型、硬體、設定和題庫的實測。
+研究背景：https://arxiv.org/abs/2409.11055
+
+三、已定的三個測試組
+
+同一家族的兩個模型尺寸、三份量化權重，採同一 GGUF 發布者。
+
+A. Gemma 3 27B Instruct IQ3_M，約 12.55 GB
+   bartowski/google_gemma-3-27b-it-GGUF:IQ3_M
+B. Gemma 3 12B Instruct Q8_0，約 12.51 GB
+   bartowski/google_gemma-3-12b-it-GGUF:Q8_0
+C. Gemma 3 12B Instruct Q4_K_M，約 7.30 GB
+   bartowski/google_gemma-3-12b-it-GGUF:Q4_K_M
+
+A 和 B 權重檔差約 0.04 GB（40 MB），是主比較；實際峰值顯存仍要測。C 和 B 用相同 12B 模型比較量化精度，量出降到 Q4 後的顯存、速度和品質差異。A 和 B 同時變動模型尺寸與量化，結論針對配置的取捨。
+三份權重約 32.36 GB，之前建議預留至少 40 GB。正文只測文字，不需要下載視覺 mmproj 或整個模型儲存庫。
+
+27B 權重：https://huggingface.co/bartowski/google_gemma-3-27b-it-GGUF
+12B 權重：https://huggingface.co/bartowski/google_gemma-3-12b-it-GGUF
+
+四、已完成的工具包與執行方式
+
+本 ZIP 同時包含 evaluate.py 和 pilot.jsonl。若使用者只貼了此交接內容，請請他把 ZIP 或兩個檔案上傳到 Windows 的 Codex 對話，或在獲得授權的 Windows 工作目錄重建。舊 Mac 絕對路徑不適用於 Windows。
+evaluate.py 只用 Python 標準函式庫，連至 http://127.0.0.1:8080，查伺服器模型 ID，暖機後逐題呼叫 /v1/chat/completions。每題獨立，temperature=0，max_tokens=128，要求不重用請求間的 prompt cache。它保存逐題原始作答、評分、JSON 解析、結束原因、首段可見文字延遲、總耗時，以及伺服器提供時的生成速度和輸出 token 數。CSV 同名檔不覆寫。
+已用模擬串流驗證 10 筆資料的評分與 CSV 輸出，包括 JSON 無法解析和可解析但欄位值錯誤。未在真實 Windows + llama.cpp CUDA 環境執行，實測數字一律待取得。
+
+等使用者同意實際跑時，先選體積最小的 12B Q4。在 llama-server.exe 與相容 CUDA DLL 所在資料夾開 PowerShell A：
+
+$model = 'bartowski/google_gemma-3-12b-it-GGUF:Q4_K_M'
+.\llama-server.exe -hf $model -ngl all -c 2048 -np 1 --host 127.0.0.1 --port 8080
+
+先確認啟動紀錄辨識 RTX 5070 Ti、所有模型層載入 GPU。瀏覽 http://127.0.0.1:8080，手動問 17 × 24，只回數字，預期 408。在工具包所在資料夾另開 PowerShell B：
+
+py -3 .\evaluate.py .\pilot.jsonl .\pilot_12b_q4.csv
+
+停止上一組伺服器後，換另一組模型，使用 pilot_12b_q8.csv 或 pilot_27b_iq3.csv。三組各得 10 筆作答。若上下文必須從 2048 改小，三組都用同一設定重跑，並確認提示和輸出放得下。記錄 llama.cpp 版本、GPU 層數、驅動版本和設定。可優先檢查 Windows 有沒有現成可用的 CUDA 執行環境。
+Windows 版本：https://github.com/ggml-org/llama.cpp/releases
+伺服器與 API：https://github.com/ggml-org/llama.cpp/tree/master/tools/server
+
+五、顯存、正式題庫與報告
+
+每組從啟動模型前開始另開 PowerShell C 記錄，保持背景程式一致。以 Q4 為例：
+
+nvidia-smi --query-gpu=timestamp,name,memory.used,memory.total --format=csv,nounits -lms 200 -f .\vram_12b_q4.csv
+
+每組用不同檔名。記錄空載、推論期間的最高採樣值及差值。這是整張卡的 MiB，包含桌面，200 ms 採樣可能漏掉短峰值。用伺服器日誌核對 GPU 層，並留意 Windows 工作管理員的共用 GPU 記憶體，以免把落到系統記憶體的配置當作完全在專用顯存執行。GPU 峰值尚未實測。
+NVIDIA 工具文件：https://docs.nvidia.com/deploy/nvidia-smi/index.html
+
+正式題庫建議另建 formal.jsonl，共 150 題，繁中閱讀選擇、數學短答、JSON 欄位抽取各 50 題。先固定題庫、答案和評分規則。同一份題庫三組各跑一次，共 450 筆作答。JSON 不加服務端格式約束，以保留量測指令遵循的意義。若同時做效能測試，可各跑三輪並保留原始結果。生成速度欄若因版本未回傳而空白，可額外用 llama-bench 在相同設定測速並獨立報告。
+
+報告列出每個任務的答對數／總題數。JSON 另報解析率與完整欄位正確率。列出實測顯存、首段文字延遲和生成速度，並挑出同一道題在兩組一對一錯的例子。所有先前示意分數均未實測。模型檔大小與實際 GPU 用量請各自呈現。
+
+正式題庫格式沿用 pilot.jsonl。數學可參考 GSM8K：https://github.com/openai/grade-school-math

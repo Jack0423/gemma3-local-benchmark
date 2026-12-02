@@ -1,0 +1,62 @@
+[
+  {
+    "id": "M01",
+    "output": "408\n",
+    "correct": 1,
+    "json_valid": ""
+  },
+  {
+    "id": "M02",
+    "output": "892\n",
+    "correct": 0,
+    "json_valid": ""
+  },
+  {
+    "id": "M03",
+    "output": "110",
+    "correct": 0,
+    "json_valid": ""
+  },
+  {
+    "id": "M04",
+    "output": "48\n",
+    "correct": 0,
+    "json_valid": ""
+  },
+  {
+    "id": "R01",
+    "output": "D\n",
+    "correct": 1,
+    "json_valid": ""
+  },
+  {
+    "id": "R02",
+    "output": "B\n",
+    "correct": 1,
+    "json_valid": ""
+  },
+  {
+    "id": "R03",
+    "output": "A\n",
+    "correct": 0,
+    "json_valid": ""
+  },
+  {
+    "id": "J01",
+    "output": "```json\n[\n  {\n    \"item\": \"蘿蔔糕\",\n    \"qty\": 3\n  }\n]\n```\n",
+    "correct": 0,
+    "json_valid": 0
+  },
+  {
+    "id": "J02",
+    "output": "```json\n{\n  \"city\": \"台中\",\n  \"confirmed\": false\n}\n```\n",
+    "correct": 0,
+    "json_valid": 0
+  },
+  {
+    "id": "J03",
+    "output": "```json\n{\n  \"items\": [\"紅茶\", \"布丁\"],\n  \"note\": null\n}\n```\n",
+    "correct": 0,
+    "json_valid": 0
+  }
+]
