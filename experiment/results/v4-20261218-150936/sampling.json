@@ -1,0 +1,20 @@
+{
+  "utc": "2026-12-18T07:11:22.031633+00:00",
+  "version": "1.1",
+  "revision": "639a64db464b4661feb91817b9edfe43932bdf18",
+  "seed": 20261218,
+  "counts": {
+    "tve_mathematics": 10,
+    "logic_reasoning": 10,
+    "computer_science": 10,
+    "junior_science_exam": 10,
+    "secondary_physics": 10,
+    "junior_chemistry": 10,
+    "tve_natural_sciences": 10,
+    "geography_of_taiwan": 10,
+    "junior_social_studies": 10,
+    "economics": 10
+  },
+  "excluded": 1,
+  "sampler_sha256": "ed4969408d5cdc6b33a214316c60dd44fa36a78d742f011784fa054f6d19198a"
+}

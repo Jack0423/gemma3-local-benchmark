@@ -1,0 +1,49 @@
+{
+  "time": "2026-12-18T07:52:49.546494+00:00",
+  "checks": {
+    "27b-iq3": {
+      "formal": {
+        "B": 100,
+        "tmmlu": 100,
+        "C": 100,
+        "custom": 60
+      },
+      "repeat": {
+        "A": 10,
+        "D": 10
+      }
+    },
+    "12b-q8": {
+      "formal": {
+        "B": 100,
+        "tmmlu": 100,
+        "C": 100,
+        "custom": 60
+      },
+      "repeat": {
+        "A": 10,
+        "D": 10
+      }
+    },
+    "12b-q4": {
+      "formal": {
+        "B": 100,
+        "tmmlu": 100,
+        "C": 100,
+        "custom": 60
+      },
+      "repeat": {
+        "A": 10,
+        "D": 10
+      }
+    }
+  },
+  "formal": 1080,
+  "repeat": 60,
+  "history_intact": true,
+  "paired_recomputed": true,
+  "raw_regraded": true,
+  "manifest_verified": true,
+  "seconds": 1380.767998,
+  "scope": "第一、二優先。未製作第三優先圖表與試算表。"
+}

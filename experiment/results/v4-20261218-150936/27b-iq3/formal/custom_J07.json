@@ -1,0 +1,64 @@
+{
+  "run_id": "v4-20261218-150936",
+  "model": "27b-iq3",
+  "model_sha256": "33c07cf49428853aa63f22f3a95cf05436cdb65ec908d56b02e1098c691e5c1a",
+  "dataset": "custom",
+  "source": "Codex",
+  "task": "json",
+  "condition": "custom",
+  "question_id": "J07",
+  "group_id": "J07",
+  "prompt": "記分板分上下半場，主隊依序得12及9分，客隊依序得8及13分，未打延長，裁判姓名不詳。只記各半場得分與是否有延長賽，不記總分，但要保留裁判欄。\n只輸出原始 JSON 物件。以下為型別表，物件各層鍵都必填，禁止額外欄位。陣列按原順序，[型別]表示每個元素的型別，| 表示二擇一。缺漏填 null，數字不含單位，布林用 true 或 false。\n{\"score\": {\"home\": [\"integer\"], \"away\": [\"integer\"]}, \"overtime\": \"boolean\", \"referee\": \"string|null\"}",
+  "system_prompt": "你是資料抽取工具。只輸出一個原始 JSON 物件本身：第一個字元必須是 {，最後一個字元必須是 }。不要使用 ``` 程式碼區塊，不要加任何說明。",
+  "expected_answer": {
+    "score": {
+      "home": [
+        12,
+        9
+      ],
+      "away": [
+        8,
+        13
+      ]
+    },
+    "overtime": false,
+    "referee": null
+  },
+  "max_tokens": 512,
+  "raw_output": "{\"score\": {\"home\": [12, 9], \"away\": [8, 13]}, \"overtime\": false, \"referee\": null}",
+  "ttft_ms": 268.0503999999928,
+  "total_ms": 971.5603999998166,
+  "finish_reason": "stop",
+  "input_tokens": 214,
+  "output_tokens": 36,
+  "generation_tps": 49.757680097923114,
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 214,
+    "prompt_ms": 217.749,
+    "prompt_per_token_ms": 1.017518691588785,
+    "prompt_per_second": 982.782928968675,
+    "predicted_n": 36,
+    "predicted_ms": 703.409,
+    "predicted_per_token_ms": 20.0974,
+    "predicted_per_second": 49.757680097923114
+  },
+  "timestamp": "2026-12-18T07:30:54.121074+00:00",
+  "retry_count": 0,
+  "error": null,
+  "session": "run-20261218-152840-912663",
+  "correct": 1,
+  "strict_correct": 1,
+  "format_correct": 1,
+  "content_correct": 1,
+  "unanswered": 0,
+  "raw_parse": 1,
+  "tolerant_parse": 1,
+  "root_object": 1,
+  "schema_ok": 1,
+  "field_acc": 1.0,
+  "exact_strict": 1,
+  "exact_tolerant": 1,
+  "fenced": 0,
+  "issues": []
+}

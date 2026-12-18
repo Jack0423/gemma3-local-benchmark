@@ -1,0 +1,73 @@
+{
+  "run_id": "v4-20261218-150936",
+  "model": "27b-iq3",
+  "model_sha256": "33c07cf49428853aa63f22f3a95cf05436cdb65ec908d56b02e1098c691e5c1a",
+  "dataset": "custom",
+  "source": "Codex",
+  "task": "json",
+  "condition": "custom",
+  "question_id": "J05",
+  "group_id": "J05",
+  "prompt": "列車班次字串081，起站西園，上午7時5分開；經過湖口不停；終站新山上午8時2分到。依序列三站，到開時刻用HH:MM，沒記的時刻為缺值，起終站均停。\n只輸出原始 JSON 物件。以下為型別表，物件各層鍵都必填，禁止額外欄位。陣列按原順序，[型別]表示每個元素的型別，| 表示二擇一。缺漏填 null，數字不含單位，布林用 true 或 false。\n{\"train\": \"string\", \"stops\": [{\"station\": \"string\", \"arrive\": \"string|null\", \"depart\": \"string|null\", \"stop\": \"boolean\"}]}",
+  "system_prompt": "你是資料抽取工具。只輸出一個原始 JSON 物件本身：第一個字元必須是 {，最後一個字元必須是 }。不要使用 ``` 程式碼區塊，不要加任何說明。",
+  "expected_answer": {
+    "train": "081",
+    "stops": [
+      {
+        "station": "西園",
+        "arrive": null,
+        "depart": "07:05",
+        "stop": true
+      },
+      {
+        "station": "湖口",
+        "arrive": null,
+        "depart": null,
+        "stop": false
+      },
+      {
+        "station": "新山",
+        "arrive": "08:02",
+        "depart": null,
+        "stop": true
+      }
+    ]
+  },
+  "max_tokens": 512,
+  "raw_output": "{\"train\": \"081\", \"stops\": [{\"station\": \"西園\", \"arrive\": null, \"depart\": \"07:05\", \"stop\": true}, {\"station\": \"湖口\", \"arrive\": null, \"depart\": null, \"stop\": false}, {\"station\": \"新山\", \"arrive\": \"08:02\", \"depart\": null, \"stop\": true}]}",
+  "ttft_ms": 253.39119999989634,
+  "total_ms": 2008.3282999999028,
+  "finish_reason": "stop",
+  "input_tokens": 224,
+  "output_tokens": 88,
+  "generation_tps": 49.5738359550485,
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 224,
+    "prompt_ms": 222.918,
+    "prompt_per_token_ms": 0.9951696428571429,
+    "prompt_per_second": 1004.8538027436097,
+    "predicted_n": 88,
+    "predicted_ms": 1754.958,
+    "predicted_per_token_ms": 20.17193103448276,
+    "predicted_per_second": 49.5738359550485
+  },
+  "timestamp": "2026-12-18T07:29:46.781485+00:00",
+  "retry_count": 0,
+  "error": null,
+  "session": "run-20261218-152840-912663",
+  "correct": 1,
+  "strict_correct": 1,
+  "format_correct": 1,
+  "content_correct": 1,
+  "unanswered": 0,
+  "raw_parse": 1,
+  "tolerant_parse": 1,
+  "root_object": 1,
+  "schema_ok": 1,
+  "field_acc": 1.0,
+  "exact_strict": 1,
+  "exact_tolerant": 1,
+  "fenced": 0,
+  "issues": []
+}

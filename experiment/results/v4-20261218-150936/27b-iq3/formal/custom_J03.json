@@ -1,0 +1,72 @@
+{
+  "run_id": "v4-20261218-150936",
+  "model": "27b-iq3",
+  "model_sha256": "33c07cf49428853aa63f22f3a95cf05436cdb65ec908d56b02e1098c691e5c1a",
+  "dataset": "custom",
+  "source": "Codex",
+  "task": "json",
+  "condition": "custom",
+  "question_id": "J03",
+  "group_id": "J03",
+  "prompt": "校刊兩稿，先是標題「他說\"走\"」，作者依序阿川、小石，已接受，頁碼未排。後是標題「霧／雨」，作者林白，未接受，頁碼未排。標題去外層書名用的「」，保留內文。期別字串03。\n只輸出原始 JSON 物件。以下為型別表，物件各層鍵都必填，禁止額外欄位。陣列按原順序，[型別]表示每個元素的型別，| 表示二擇一。缺漏填 null，數字不含單位，布林用 true 或 false。\n{\"issue\": \"string\", \"papers\": [{\"title\": \"string\", \"authors\": [\"string\"], \"accepted\": \"boolean\", \"page\": \"integer|null\"}]}",
+  "system_prompt": "你是資料抽取工具。只輸出一個原始 JSON 物件本身：第一個字元必須是 {，最後一個字元必須是 }。不要使用 ``` 程式碼區塊，不要加任何說明。",
+  "expected_answer": {
+    "issue": "03",
+    "papers": [
+      {
+        "title": "他說\"走\"",
+        "authors": [
+          "阿川",
+          "小石"
+        ],
+        "accepted": true,
+        "page": null
+      },
+      {
+        "title": "霧／雨",
+        "authors": [
+          "林白"
+        ],
+        "accepted": false,
+        "page": null
+      }
+    ]
+  },
+  "max_tokens": 512,
+  "raw_output": "{\"issue\": \"03\", \"papers\": [{\"title\": \"他說\\\"走\\\"\", \"authors\": [\"阿川\", \"小石\"], \"accepted\": true, \"page\": null}, {\"title\": \"霧／雨\", \"authors\": [\"林白\"], \"accepted\": false, \"page\": null}]}",
+  "ttft_ms": 279.16259999983595,
+  "total_ms": 1566.3368999998966,
+  "finish_reason": "stop",
+  "input_tokens": 232,
+  "output_tokens": 65,
+  "generation_tps": 49.722177334145464,
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 232,
+    "prompt_ms": 220.291,
+    "prompt_per_token_ms": 0.9495301724137931,
+    "prompt_per_second": 1053.1524211157061,
+    "predicted_n": 65,
+    "predicted_ms": 1287.152,
+    "predicted_per_token_ms": 20.11175,
+    "predicted_per_second": 49.722177334145464
+  },
+  "timestamp": "2026-12-18T07:35:34.621964+00:00",
+  "retry_count": 0,
+  "error": null,
+  "session": "run-20261218-152840-912663",
+  "correct": 1,
+  "strict_correct": 1,
+  "format_correct": 1,
+  "content_correct": 1,
+  "unanswered": 0,
+  "raw_parse": 1,
+  "tolerant_parse": 1,
+  "root_object": 1,
+  "schema_ok": 1,
+  "field_acc": 1.0,
+  "exact_strict": 1,
+  "exact_tolerant": 1,
+  "fenced": 0,
+  "issues": []
+}

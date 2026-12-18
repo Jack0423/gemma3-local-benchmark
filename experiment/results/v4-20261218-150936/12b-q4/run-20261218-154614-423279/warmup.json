@@ -1,0 +1,20 @@
+{
+  "raw_output": "C\n",
+  "ttft_ms": 96.76319999971383,
+  "total_ms": 126.96719999985362,
+  "finish_reason": "stop",
+  "input_tokens": 17,
+  "output_tokens": 3,
+  "generation_tps": 66.37682121403206,
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 17,
+    "prompt_ms": 84.67,
+    "prompt_per_token_ms": 4.9805882352941175,
+    "prompt_per_second": 200.77949687020197,
+    "predicted_n": 3,
+    "predicted_ms": 30.131,
+    "predicted_per_token_ms": 15.0655,
+    "predicted_per_second": 66.37682121403206
+  }
+}

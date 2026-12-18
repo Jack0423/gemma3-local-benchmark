@@ -1,0 +1,43 @@
+{
+  "model": "27b-iq3",
+  "question": {
+    "id": "smoke",
+    "task": "logic",
+    "answer": "C",
+    "prompt": "請只輸出大寫字母 C。",
+    "limit": 12
+  },
+  "tokenizer": {
+    "n": 17,
+    "template": "<start_of_turn>user\n請只輸出大寫字母 C。<end_of_turn>\n<start_of_turn>model\n"
+  },
+  "response": {
+    "raw_output": "C\n",
+    "ttft_ms": 131.7300000000614,
+    "total_ms": 179.88259999992806,
+    "finish_reason": "stop",
+    "input_tokens": 17,
+    "output_tokens": 3,
+    "generation_tps": 41.58263509158575,
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 17,
+      "prompt_ms": 119.786,
+      "prompt_per_token_ms": 7.046235294117647,
+      "prompt_per_second": 141.91975689980464,
+      "predicted_n": 3,
+      "predicted_ms": 48.097,
+      "predicted_per_token_ms": 24.0485,
+      "predicted_per_second": 41.58263509158575
+    }
+  },
+  "grade": {
+    "correct": 1,
+    "strict_correct": 1,
+    "format_correct": 1,
+    "content_correct": 1,
+    "unanswered": 0,
+    "multiple": 0,
+    "explanation": 0
+  }
+}

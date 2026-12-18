@@ -1,0 +1,206 @@
+{
+  "strict": {
+    "totals": {
+      "27b-iq3": 226,
+      "12b-q8": 218,
+      "12b-q4": 215
+    },
+    "pairs": [
+      {
+        "dataset": "strict",
+        "a": "27b-iq3",
+        "b": "12b-q8",
+        "n": 230,
+        "both": 216,
+        "neither": 2,
+        "a_only": 10,
+        "b_only": 2,
+        "diff_pp": 3.4782608695652173,
+        "low": 0.411522633744856,
+        "high": 7.317073170731707,
+        "clusters": 165,
+        "p": 0.03857421875,
+        "sign": 0.08984375,
+        "p_holm": 0.0771484375,
+        "sign_holm": 0.1796875
+      },
+      {
+        "dataset": "strict",
+        "a": "12b-q8",
+        "b": "12b-q4",
+        "n": 230,
+        "both": 212,
+        "neither": 9,
+        "a_only": 6,
+        "b_only": 3,
+        "diff_pp": 1.3043478260869565,
+        "low": -2.262443438914027,
+        "high": 4.368932038834951,
+        "clusters": 165,
+        "p": 0.5078125,
+        "sign": 0.671875,
+        "p_holm": 0.5078125,
+        "sign_holm": 0.671875
+      },
+      {
+        "dataset": "strict",
+        "a": "27b-iq3",
+        "b": "12b-q4",
+        "n": 230,
+        "both": 213,
+        "neither": 2,
+        "a_only": 13,
+        "b_only": 2,
+        "diff_pp": 4.782608695652174,
+        "low": 1.7094017094017095,
+        "high": 8.21917808219178,
+        "clusters": 165,
+        "p": 0.00738525390625,
+        "sign": 0.00738525390625,
+        "p_holm": 0.02215576171875,
+        "sign_holm": 0.02215576171875
+      }
+    ]
+  },
+  "numeric": {
+    "totals": {
+      "27b-iq3": 226,
+      "12b-q8": 218,
+      "12b-q4": 218
+    },
+    "pairs": [
+      {
+        "dataset": "numeric",
+        "a": "27b-iq3",
+        "b": "12b-q8",
+        "n": 230,
+        "both": 216,
+        "neither": 2,
+        "a_only": 10,
+        "b_only": 2,
+        "diff_pp": 3.4782608695652173,
+        "low": 0.411522633744856,
+        "high": 7.317073170731707,
+        "clusters": 165,
+        "p": 0.03857421875,
+        "sign": 0.08984375,
+        "p_holm": 0.11572265625,
+        "sign_holm": 0.1796875
+      },
+      {
+        "dataset": "numeric",
+        "a": "12b-q8",
+        "b": "12b-q4",
+        "n": 230,
+        "both": 215,
+        "neither": 9,
+        "a_only": 3,
+        "b_only": 3,
+        "diff_pp": 0.0,
+        "low": -3.3333333333333335,
+        "high": 2.510460251046025,
+        "clusters": 165,
+        "p": 1.0,
+        "sign": 1.0,
+        "p_holm": 1.0,
+        "sign_holm": 1.0
+      },
+      {
+        "dataset": "numeric",
+        "a": "27b-iq3",
+        "b": "12b-q4",
+        "n": 230,
+        "both": 216,
+        "neither": 2,
+        "a_only": 10,
+        "b_only": 2,
+        "diff_pp": 3.4782608695652173,
+        "low": 0.819672131147541,
+        "high": 6.493506493506493,
+        "clusters": 165,
+        "p": 0.03857421875,
+        "sign": 0.03857421875,
+        "p_holm": 0.11572265625,
+        "sign_holm": 0.11572265625
+      }
+    ]
+  },
+  "math": [
+    {
+      "model": "27b-iq3",
+      "condition": "A",
+      "strict_correct": 45,
+      "content_correct": 45,
+      "format_correct": 98,
+      "missing": 2,
+      "wrong_value": 53,
+      "truncated": 0,
+      "format_errors": 2,
+      "changed": []
+    },
+    {
+      "model": "27b-iq3",
+      "condition": "D",
+      "strict_correct": 100,
+      "content_correct": 100,
+      "format_correct": 100,
+      "missing": 0,
+      "wrong_value": 0,
+      "truncated": 0,
+      "format_errors": 0,
+      "changed": []
+    },
+    {
+      "model": "12b-q8",
+      "condition": "A",
+      "strict_correct": 36,
+      "content_correct": 36,
+      "format_correct": 97,
+      "missing": 3,
+      "wrong_value": 61,
+      "truncated": 0,
+      "format_errors": 3,
+      "changed": []
+    },
+    {
+      "model": "12b-q8",
+      "condition": "D",
+      "strict_correct": 98,
+      "content_correct": 98,
+      "format_correct": 100,
+      "missing": 0,
+      "wrong_value": 2,
+      "truncated": 0,
+      "format_errors": 0,
+      "changed": []
+    },
+    {
+      "model": "12b-q4",
+      "condition": "A",
+      "strict_correct": 34,
+      "content_correct": 34,
+      "format_correct": 97,
+      "missing": 3,
+      "wrong_value": 63,
+      "truncated": 0,
+      "format_errors": 3,
+      "changed": []
+    },
+    {
+      "model": "12b-q4",
+      "condition": "D",
+      "strict_correct": 94,
+      "content_correct": 97,
+      "format_correct": 97,
+      "missing": 0,
+      "wrong_value": 3,
+      "truncated": 0,
+      "format_errors": 3,
+      "changed": [
+        "FM34",
+        "FM35",
+        "HM36"
+      ]
+    }
+  ]
+}

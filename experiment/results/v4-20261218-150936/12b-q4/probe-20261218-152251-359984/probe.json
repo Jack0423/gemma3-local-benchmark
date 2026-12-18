@@ -1,0 +1,26 @@
+[
+  {
+    "n": 17,
+    "template": "<start_of_turn>user\n請只輸出大寫字母 C。<end_of_turn>\n<start_of_turn>model\n"
+  },
+  {
+    "raw_output": "C\n",
+    "ttft_ms": 99.23850000041057,
+    "total_ms": 131.06680000009874,
+    "finish_reason": "stop",
+    "input_tokens": 17,
+    "output_tokens": 3,
+    "generation_tps": 62.93266205160478,
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 17,
+      "prompt_ms": 97.713,
+      "prompt_per_token_ms": 5.7478235294117646,
+      "prompt_per_second": 173.9788973831527,
+      "predicted_n": 3,
+      "predicted_ms": 31.78,
+      "predicted_per_token_ms": 15.89,
+      "predicted_per_second": 62.93266205160478
+    }
+  }
+]

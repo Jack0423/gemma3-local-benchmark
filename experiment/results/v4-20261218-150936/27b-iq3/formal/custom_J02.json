@@ -1,0 +1,63 @@
+{
+  "run_id": "v4-20261218-150936",
+  "model": "27b-iq3",
+  "model_sha256": "33c07cf49428853aa63f22f3a95cf05436cdb65ec908d56b02e1098c691e5c1a",
+  "dataset": "custom",
+  "source": "Codex",
+  "task": "json",
+  "condition": "custom",
+  "question_id": "J02",
+  "group_id": "J02",
+  "prompt": "勘查紀錄為2026年3月9日上午8時5分，站名東口，經度121.5，緯度23.75。觀測溫度依時序是18.2、漏測、19度。時間用YYYY-MM-DDTHH:MM，漏測保留位置。\n只輸出原始 JSON 物件。以下為型別表，物件各層鍵都必填，禁止額外欄位。陣列按原順序，[型別]表示每個元素的型別，| 表示二擇一。缺漏填 null，數字不含單位，布林用 true 或 false。\n{\"at\": \"string\", \"station\": \"string\", \"location\": {\"lon\": \"number\", \"lat\": \"number\"}, \"temperatures\": [\"number|null\"]}",
+  "system_prompt": "你是資料抽取工具。只輸出一個原始 JSON 物件本身：第一個字元必須是 {，最後一個字元必須是 }。不要使用 ``` 程式碼區塊，不要加任何說明。",
+  "expected_answer": {
+    "at": "2026-03-09T08:05",
+    "station": "東口",
+    "location": {
+      "lon": 121.5,
+      "lat": 23.75
+    },
+    "temperatures": [
+      18.2,
+      null,
+      19
+    ]
+  },
+  "max_tokens": 512,
+  "raw_output": "{\"at\": \"2026-03-09T08:05\", \"station\": \"東口\", \"location\": {\"lon\": 121.5, \"lat\": 23.75}, \"temperatures\": [18.2, null, 19.0]}",
+  "ttft_ms": 268.77349999995204,
+  "total_ms": 1665.6356000003143,
+  "finish_reason": "stop",
+  "input_tokens": 233,
+  "output_tokens": 70,
+  "generation_tps": 49.39749375730223,
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 233,
+    "prompt_ms": 242.543,
+    "prompt_per_token_ms": 1.0409570815450644,
+    "prompt_per_second": 960.6543994260811,
+    "predicted_n": 70,
+    "predicted_ms": 1396.832,
+    "predicted_per_token_ms": 20.243942028985508,
+    "predicted_per_second": 49.39749375730223
+  },
+  "timestamp": "2026-12-18T07:30:37.681176+00:00",
+  "retry_count": 0,
+  "error": null,
+  "session": "run-20261218-152840-912663",
+  "correct": 1,
+  "strict_correct": 1,
+  "format_correct": 1,
+  "content_correct": 1,
+  "unanswered": 0,
+  "raw_parse": 1,
+  "tolerant_parse": 1,
+  "root_object": 1,
+  "schema_ok": 1,
+  "field_acc": 1.0,
+  "exact_strict": 1,
+  "exact_tolerant": 1,
+  "fenced": 0,
+  "issues": []
+}
