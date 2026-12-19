@@ -1,0 +1,100 @@
+{
+  "qid": "M09",
+  "expected": "36",
+  "events": [
+    {
+      "event": "record_start",
+      "t": 0.0
+    },
+    {
+      "event": "12b-q4_load_start",
+      "t": 1.5
+    },
+    {
+      "event": "12b-q4_loaded",
+      "t": 6.406,
+      "load_sec": 3.86,
+      "vram_loaded_mib": 9847
+    },
+    {
+      "event": "12b-q4_gen_start",
+      "t": 8.906
+    },
+    {
+      "event": "12b-q4_gen_end",
+      "t": 14.25,
+      "tps": 82.74,
+      "tokens": 414,
+      "gen_sec": 5.0,
+      "peak_vram_mib": 9899
+    },
+    {
+      "event": "12b-q4_hold_end",
+      "t": 16.75
+    },
+    {
+      "event": "27b-iq3_load_start",
+      "t": 18.922
+    },
+    {
+      "event": "27b-iq3_loaded",
+      "t": 26.391,
+      "load_sec": 6.41,
+      "vram_loaded_mib": 15031
+    },
+    {
+      "event": "27b-iq3_gen_start",
+      "t": 28.891
+    },
+    {
+      "event": "27b-iq3_gen_end",
+      "t": 38.813,
+      "tps": 48.61,
+      "tokens": 463,
+      "gen_sec": 9.5,
+      "peak_vram_mib": 15052
+    },
+    {
+      "event": "27b-iq3_hold_end",
+      "t": 42.313
+    },
+    {
+      "event": "record_end",
+      "t": 43.609
+    }
+  ],
+  "results": [
+    {
+      "qid": "M09",
+      "expected": "36",
+      "alias": "12b-q4",
+      "title": "Gemma-3 12B Q4_K_M",
+      "load_sec": 3.86,
+      "vram_loaded_mib": 9847,
+      "peak_vram_mib": 9899,
+      "tps": 82.74,
+      "tokens": 414,
+      "gen_sec": 5.0,
+      "ttft_ms": 297,
+      "extracted": "36",
+      "passed": true,
+      "text": "設成人票數為x，學生票數為y，兒童票數為z。\n根據題目，有以下方程式：\nx + y + z = 96  (1)\nx = z + 12  (2)\n320x + 200y + 120z = 21600  (3)\n\n將(2)代入(1)：\nz + 12 + y + z = 96\n2z + y = 84\ny = 84 - 2z  (4)\n\n將(2)和(4)代入(3)：\n320(z + 12) + 200(84 - 2z) + 120z = 21600\n320z + 3840 + 16800 - 400z + 120z = 21600\n40z + 20640 = 21600\n40z = 960\nz = 24\n\n將z = 24代入(4)：\ny = 84 - 2 * 24\ny = 84 - 48\ny = 36\n\n將z = 24代入(2)：\nx = 24 + 12\nx = 36\n\n驗算：\nx + y + z = 36 + 36 + 24 = 96\n320 * 36 + 200 * 36 + 120 * 24 = 11520 + 7200 + 2880 = 21600\n\n學生票數為y = 36。\n\nFINAL: 36"
+    },
+    {
+      "qid": "M09",
+      "expected": "36",
+      "alias": "27b-iq3",
+      "title": "Gemma-3 27B IQ3_M",
+      "load_sec": 6.41,
+      "vram_loaded_mib": 15031,
+      "peak_vram_mib": 15052,
+      "tps": 48.61,
+      "tokens": 463,
+      "gen_sec": 9.5,
+      "ttft_ms": 359,
+      "extracted": "36",
+      "passed": true,
+      "text": "設成人票 x 張，學生票 y 張，兒童票 z 張。\n\nx + y + z = 96  ...(1)\nx = z + 12  ...(2)\n320x + 200y + 120z = 21600  ...(3)\n\n將(2)代入(1)：\n(z + 12) + y + z = 96\ny + 2z = 84  ...(4)\n\n將(2)代入(3)：\n320(z + 12) + 200y + 120z = 21600\n320z + 3840 + 200y + 120z = 21600\n200y + 440z = 17760\n10y + 22z = 888  ...(5)\n\n從(4)得到 y = 84 - 2z，代入(5)：\n10(84 - 2z) + 22z = 888\n840 - 20z + 22z = 888\n2z = 48\nz = 24\n\n將 z = 24 代入 (4)：\ny + 2(24) = 84\ny + 48 = 84\ny = 36\n\n將 z = 24 代入 (2)：\nx = 24 + 12\nx = 36\n\n驗算：\nx + y + z = 36 + 36 + 24 = 96\n320x + 200y + 120z = 320(36) + 200(36) + 120(24) = 11520 + 7200 + 2880 = 21600\n\nFINAL: 36\n"
+    }
+  ]
+}
