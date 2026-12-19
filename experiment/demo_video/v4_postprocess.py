@@ -40,7 +40,7 @@ def main():
         sub_files.append(sf)
 
     chain = [
-        'trim=start=0.0:end=44.8',
+        'trim=start=0.0:end=43.0',
         'setpts=PTS-STARTPTS',
         'fps=30',
         'pad=1920:1080:0:0:color=0x0d1117',
