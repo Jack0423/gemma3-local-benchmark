@@ -1,0 +1,302 @@
+{
+  "v2": {
+    "rebuilt_differences": [],
+    "archive_hash_match": {
+      "questions_v2.jsonl": true,
+      "score_v2.py": false,
+      "run_v2.py": false,
+      "PLAN_v2.md": true
+    },
+    "audit": {
+      "run": "v2-20261120-215208",
+      "regraded": 1140,
+      "core": {
+        "12b-q4": [
+          210,
+          230
+        ],
+        "12b-q8": [
+          213,
+          230
+        ],
+        "27b-iq3": [
+          226,
+          230
+        ]
+      },
+      "cluster_sign_p": [
+        0.044921875,
+        0.671875,
+        0.003692626953125
+      ],
+      "cluster_sign_holm": [
+        0.08984375,
+        0.671875,
+        0.011077880859375
+      ]
+    },
+    "logs": {
+      "27b-iq3": {
+        "offload": [
+          "63/63"
+        ],
+        "peak": 14439,
+        "command": [
+          "F:\\LocalLLM\\llama.cpp\\llama-server.exe",
+          "-m",
+          "F:\\LocalLLM\\huggingface\\hub\\models--bartowski--google_gemma-3-27b-it-GGUF\\snapshots\\4a05c54413bd0d87d77a97af403266f69cec0ee6\\google_gemma-3-27b-it-IQ3_M.gguf",
+          "--alias",
+          "27b-iq3",
+          "--no-mmproj",
+          "-ngl",
+          "all",
+          "-c",
+          "2048",
+          "-np",
+          "1",
+          "--fit",
+          "off",
+          "-fa",
+          "on",
+          "-b",
+          "512",
+          "-ub",
+          "128",
+          "--seed",
+          "42",
+          "--no-cache-prompt",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "8080",
+          "-lv",
+          "4"
+        ]
+      },
+      "12b-q8": {
+        "offload": [
+          "49/49"
+        ],
+        "peak": 14425,
+        "command": [
+          "F:\\LocalLLM\\llama.cpp\\llama-server.exe",
+          "-m",
+          "F:\\LocalLLM\\huggingface\\hub\\models--bartowski--google_gemma-3-12b-it-GGUF\\snapshots\\648e3a36a77c8a9f12d86e741f9dcb9089c769c4\\google_gemma-3-12b-it-Q8_0.gguf",
+          "--alias",
+          "12b-q8",
+          "--no-mmproj",
+          "-ngl",
+          "all",
+          "-c",
+          "2048",
+          "-np",
+          "1",
+          "--fit",
+          "off",
+          "-fa",
+          "on",
+          "-b",
+          "512",
+          "-ub",
+          "128",
+          "--seed",
+          "42",
+          "--no-cache-prompt",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "8080",
+          "-lv",
+          "4"
+        ]
+      },
+      "12b-q4": {
+        "offload": [
+          "49/49"
+        ],
+        "peak": 9106,
+        "command": [
+          "F:\\LocalLLM\\llama.cpp\\llama-server.exe",
+          "-m",
+          "F:\\LocalLLM\\huggingface\\hub\\models--bartowski--google_gemma-3-12b-it-GGUF\\snapshots\\648e3a36a77c8a9f12d86e741f9dcb9089c769c4\\google_gemma-3-12b-it-Q4_K_M.gguf",
+          "--alias",
+          "12b-q4",
+          "--no-mmproj",
+          "-ngl",
+          "all",
+          "-c",
+          "2048",
+          "-np",
+          "1",
+          "--fit",
+          "off",
+          "-fa",
+          "on",
+          "-b",
+          "512",
+          "-ub",
+          "128",
+          "--seed",
+          "42",
+          "--no-cache-prompt",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "8080",
+          "-lv",
+          "4"
+        ]
+      }
+    }
+  },
+  "v3": {
+    "rebuilt_differences": [],
+    "archive_hash_match": {
+      "questions_v3.jsonl": true,
+      "score_v2.py": false,
+      "run_v2.py": false,
+      "PLAN_v3.md": true
+    },
+    "audit": {
+      "run": "v3-20261120-223251",
+      "regraded": 1140,
+      "core": {
+        "12b-q4": [
+          215,
+          230
+        ],
+        "12b-q8": [
+          218,
+          230
+        ],
+        "27b-iq3": [
+          226,
+          230
+        ]
+      },
+      "cluster_sign_p": [
+        0.08984375,
+        0.671875,
+        0.00738525390625
+      ],
+      "cluster_sign_holm": [
+        0.1796875,
+        0.671875,
+        0.02215576171875
+      ]
+    },
+    "logs": {
+      "27b-iq3": {
+        "offload": [
+          "63/63"
+        ],
+        "peak": 15924,
+        "command": [
+          "F:\\LocalLLM\\llama.cpp\\llama-server.exe",
+          "-m",
+          "F:\\LocalLLM\\huggingface\\hub\\models--bartowski--google_gemma-3-27b-it-GGUF\\snapshots\\4a05c54413bd0d87d77a97af403266f69cec0ee6\\google_gemma-3-27b-it-IQ3_M.gguf",
+          "--alias",
+          "27b-iq3",
+          "--no-mmproj",
+          "-ngl",
+          "all",
+          "-c",
+          "2048",
+          "-np",
+          "1",
+          "--fit",
+          "off",
+          "-fa",
+          "on",
+          "-b",
+          "512",
+          "-ub",
+          "128",
+          "--seed",
+          "42",
+          "--no-cache-prompt",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "8080",
+          "-lv",
+          "4"
+        ]
+      },
+      "12b-q8": {
+        "offload": [
+          "49/49"
+        ],
+        "peak": 14976,
+        "command": [
+          "F:\\LocalLLM\\llama.cpp\\llama-server.exe",
+          "-m",
+          "F:\\LocalLLM\\huggingface\\hub\\models--bartowski--google_gemma-3-12b-it-GGUF\\snapshots\\648e3a36a77c8a9f12d86e741f9dcb9089c769c4\\google_gemma-3-12b-it-Q8_0.gguf",
+          "--alias",
+          "12b-q8",
+          "--no-mmproj",
+          "-ngl",
+          "all",
+          "-c",
+          "2048",
+          "-np",
+          "1",
+          "--fit",
+          "off",
+          "-fa",
+          "on",
+          "-b",
+          "512",
+          "-ub",
+          "128",
+          "--seed",
+          "42",
+          "--no-cache-prompt",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "8080",
+          "-lv",
+          "4"
+        ]
+      },
+      "12b-q4": {
+        "offload": [
+          "49/49"
+        ],
+        "peak": 9907,
+        "command": [
+          "F:\\LocalLLM\\llama.cpp\\llama-server.exe",
+          "-m",
+          "F:\\LocalLLM\\huggingface\\hub\\models--bartowski--google_gemma-3-12b-it-GGUF\\snapshots\\648e3a36a77c8a9f12d86e741f9dcb9089c769c4\\google_gemma-3-12b-it-Q4_K_M.gguf",
+          "--alias",
+          "12b-q4",
+          "--no-mmproj",
+          "-ngl",
+          "all",
+          "-c",
+          "2048",
+          "-np",
+          "1",
+          "--fit",
+          "off",
+          "-fa",
+          "on",
+          "-b",
+          "512",
+          "-ub",
+          "128",
+          "--seed",
+          "42",
+          "--no-cache-prompt",
+          "--host",
+          "127.0.0.1",
+          "--port",
+          "8080",
+          "-lv",
+          "4"
+        ]
+      }
+    }
+  }
+}

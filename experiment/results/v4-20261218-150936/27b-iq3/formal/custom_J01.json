@@ -1,0 +1,72 @@
+{
+  "run_id": "v4-20261218-150936",
+  "model": "27b-iq3",
+  "model_sha256": "33c07cf49428853aa63f22f3a95cf05436cdb65ec908d56b02e1098c691e5c1a",
+  "dataset": "custom",
+  "source": "Codex",
+  "task": "json",
+  "condition": "custom",
+  "question_id": "J01",
+  "group_id": "J01",
+  "prompt": "收據編號0007，買家葉青，無統編。依序買「茶，青」兩包單價85.5元、杯一個單價120元。已付款。保留編號前導零，不計總價。\n只輸出原始 JSON 物件。以下為型別表，物件各層鍵都必填，禁止額外欄位。陣列按原順序，[型別]表示每個元素的型別，| 表示二擇一。缺漏填 null，數字不含單位，布林用 true 或 false。\n{\"id\": \"string\", \"buyer\": {\"name\": \"string\", \"tax\": \"string|null\"}, \"items\": [{\"name\": \"string\", \"qty\": \"integer\", \"price\": \"number\"}], \"paid\": \"boolean\"}",
+  "system_prompt": "你是資料抽取工具。只輸出一個原始 JSON 物件本身：第一個字元必須是 {，最後一個字元必須是 }。不要使用 ``` 程式碼區塊，不要加任何說明。",
+  "expected_answer": {
+    "id": "0007",
+    "buyer": {
+      "name": "葉青",
+      "tax": null
+    },
+    "items": [
+      {
+        "name": "茶，青",
+        "qty": 2,
+        "price": 85.5
+      },
+      {
+        "name": "杯",
+        "qty": 1,
+        "price": 120
+      }
+    ],
+    "paid": true
+  },
+  "max_tokens": 512,
+  "raw_output": "{\"id\": \"0007\", \"buyer\": {\"name\": \"葉青\", \"tax\": null}, \"items\": [{\"name\": \"茶\", \"qty\": 2, \"price\": 85.5}, {\"name\": \"杯\", \"qty\": 1, \"price\": 120}], \"paid\": true}",
+  "ttft_ms": 258.1403999997747,
+  "total_ms": 1724.7063999998318,
+  "finish_reason": "stop",
+  "input_tokens": 233,
+  "output_tokens": 74,
+  "generation_tps": 49.77624554826488,
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 233,
+    "prompt_ms": 226.533,
+    "prompt_per_token_ms": 0.972244635193133,
+    "prompt_per_second": 1028.5477171096486,
+    "predicted_n": 74,
+    "predicted_ms": 1466.563,
+    "predicted_per_token_ms": 20.089904109589042,
+    "predicted_per_second": 49.77624554826488
+  },
+  "timestamp": "2026-12-18T07:32:27.759114+00:00",
+  "retry_count": 0,
+  "error": null,
+  "session": "run-20261218-152840-912663",
+  "correct": 0,
+  "strict_correct": 0,
+  "format_correct": 1,
+  "content_correct": 0,
+  "unanswered": 0,
+  "raw_parse": 1,
+  "tolerant_parse": 1,
+  "root_object": 1,
+  "schema_ok": 1,
+  "field_acc": 0.75,
+  "exact_strict": 0,
+  "exact_tolerant": 0,
+  "fenced": 0,
+  "issues": [
+    "$.items[0].name:value"
+  ]
+}

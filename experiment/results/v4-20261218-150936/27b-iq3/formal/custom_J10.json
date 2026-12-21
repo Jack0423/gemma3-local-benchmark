@@ -1,0 +1,69 @@
+{
+  "run_id": "v4-20261218-150936",
+  "model": "27b-iq3",
+  "model_sha256": "33c07cf49428853aa63f22f3a95cf05436cdb65ec908d56b02e1098c691e5c1a",
+  "dataset": "custom",
+  "source": "Codex",
+  "task": "json",
+  "condition": "custom",
+  "question_id": "J10",
+  "group_id": "J10",
+  "prompt": "倉儲盤點庫位字串B/02，期初30件。依序有入庫5件單據字串01、出庫8件未附單、盤盈2件單據字串03。變動以帶正負意義的整數記錄，增加寫正數，減少寫負數，不加正號。尚未覆核。\n只輸出原始 JSON 物件。以下為型別表，物件各層鍵都必填，禁止額外欄位。陣列按原順序，[型別]表示每個元素的型別，| 表示二擇一。缺漏填 null，數字不含單位，布林用 true 或 false。\n{\"bin\": \"string\", \"opening\": \"integer\", \"changes\": [{\"delta\": \"integer\", \"doc\": \"string|null\"}], \"reviewed\": \"boolean\"}",
+  "system_prompt": "你是資料抽取工具。只輸出一個原始 JSON 物件本身：第一個字元必須是 {，最後一個字元必須是 }。不要使用 ``` 程式碼區塊，不要加任何說明。",
+  "expected_answer": {
+    "bin": "B/02",
+    "opening": 30,
+    "changes": [
+      {
+        "delta": 5,
+        "doc": "01"
+      },
+      {
+        "delta": -8,
+        "doc": null
+      },
+      {
+        "delta": 2,
+        "doc": "03"
+      }
+    ],
+    "reviewed": false
+  },
+  "max_tokens": 512,
+  "raw_output": "{\"bin\": \"B/02\", \"opening\": 30, \"changes\": [{\"delta\": 5, \"doc\": \"01\"}, {\"delta\": -8, \"doc\": null}, {\"delta\": 2, \"doc\": \"03\"}], \"reviewed\": false}",
+  "ttft_ms": 254.56210000038482,
+  "total_ms": 1511.8217000003824,
+  "finish_reason": "stop",
+  "input_tokens": 241,
+  "output_tokens": 63,
+  "generation_tps": 49.31594018453707,
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 241,
+    "prompt_ms": 232.688,
+    "prompt_per_token_ms": 0.9655103734439834,
+    "prompt_per_second": 1035.7216530289488,
+    "predicted_n": 63,
+    "predicted_ms": 1257.2,
+    "predicted_per_token_ms": 20.27741935483871,
+    "predicted_per_second": 49.31594018453707
+  },
+  "timestamp": "2026-12-18T07:30:53.140905+00:00",
+  "retry_count": 0,
+  "error": null,
+  "session": "run-20261218-152840-912663",
+  "correct": 1,
+  "strict_correct": 1,
+  "format_correct": 1,
+  "content_correct": 1,
+  "unanswered": 0,
+  "raw_parse": 1,
+  "tolerant_parse": 1,
+  "root_object": 1,
+  "schema_ok": 1,
+  "field_acc": 1.0,
+  "exact_strict": 1,
+  "exact_tolerant": 1,
+  "fenced": 0,
+  "issues": []
+}

@@ -1,0 +1,68 @@
+{
+  "run_id": "v4-20261218-150936",
+  "model": "12b-q8",
+  "model_sha256": "da78c6801f4fae0061780cdd0c12cf7b1deb4459587dca1c2d3c1c11528b60e1",
+  "dataset": "custom",
+  "source": "Codex",
+  "task": "json",
+  "condition": "custom",
+  "question_id": "J09",
+  "group_id": "J09",
+  "prompt": "活動報名名單依序為許安（成人，素食，帶一名同伴）、羅晴（非成人，未說飲食，無同伴）。飲食若有就填原詞。候補名單無人，以空的姓名字串陣列表示。場次名稱「夜場#2」不含引號。\n只輸出原始 JSON 物件。以下為型別表，物件各層鍵都必填，禁止額外欄位。陣列按原順序，[型別]表示每個元素的型別，| 表示二擇一。缺漏填 null，數字不含單位，布林用 true 或 false。\n{\"session\": \"string\", \"people\": [{\"name\": \"string\", \"adult\": \"boolean\", \"diet\": \"string|null\", \"guests\": \"integer\"}], \"waiting\": [\"string\"]}",
+  "system_prompt": "你是資料抽取工具。只輸出一個原始 JSON 物件本身：第一個字元必須是 {，最後一個字元必須是 }。不要使用 ``` 程式碼區塊，不要加任何說明。",
+  "expected_answer": {
+    "session": "夜場#2",
+    "people": [
+      {
+        "name": "許安",
+        "adult": true,
+        "diet": "素食",
+        "guests": 1
+      },
+      {
+        "name": "羅晴",
+        "adult": false,
+        "diet": null,
+        "guests": 0
+      }
+    ],
+    "waiting": []
+  },
+  "max_tokens": 512,
+  "raw_output": "{\"session\": \"夜場#2\", \"people\": [{\"name\": \"許安\", \"adult\": true, \"diet\": \"素食\", \"guests\": 1}, {\"name\": \"羅晴\", \"adult\": false, \"diet\": null, \"guests\": 0}], \"waiting\": []}",
+  "ttft_ms": 163.48689999995258,
+  "total_ms": 1320.6614999999147,
+  "finish_reason": "stop",
+  "input_tokens": 236,
+  "output_tokens": 66,
+  "generation_tps": 56.169434667602246,
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 236,
+    "prompt_ms": 141.476,
+    "prompt_per_token_ms": 0.5994745762711864,
+    "prompt_per_second": 1668.127456246996,
+    "predicted_n": 66,
+    "predicted_ms": 1157.213,
+    "predicted_per_token_ms": 17.803276923076922,
+    "predicted_per_second": 56.169434667602246
+  },
+  "timestamp": "2026-12-18T07:43:16.243295+00:00",
+  "retry_count": 0,
+  "error": null,
+  "session": "run-20261218-153812-717554",
+  "correct": 1,
+  "strict_correct": 1,
+  "format_correct": 1,
+  "content_correct": 1,
+  "unanswered": 0,
+  "raw_parse": 1,
+  "tolerant_parse": 1,
+  "root_object": 1,
+  "schema_ok": 1,
+  "field_acc": 1.0,
+  "exact_strict": 1,
+  "exact_tolerant": 1,
+  "fenced": 0,
+  "issues": []
+}

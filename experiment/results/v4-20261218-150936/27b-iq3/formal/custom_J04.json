@@ -1,0 +1,66 @@
+{
+  "run_id": "v4-20261218-150936",
+  "model": "27b-iq3",
+  "model_sha256": "33c07cf49428853aa63f22f3a95cf05436cdb65ec908d56b02e1098c691e5c1a",
+  "dataset": "custom",
+  "source": "Codex",
+  "task": "json",
+  "condition": "custom",
+  "question_id": "J04",
+  "group_id": "J04",
+  "prompt": "備份設定檔路徑為 D:\\研究\\a.txt，僅週一與週四執行，依此順序以中文週名記錄。開始時間晚上9點07分，採24小時HH:MM。保留14天，不壓縮，遠端位址未填。\n只輸出原始 JSON 物件。以下為型別表，物件各層鍵都必填，禁止額外欄位。陣列按原順序，[型別]表示每個元素的型別，| 表示二擇一。缺漏填 null，數字不含單位，布林用 true 或 false。\n{\"file\": \"string\", \"schedule\": {\"days\": [\"string\"], \"start\": \"string\"}, \"keepDays\": \"integer\", \"compress\": \"boolean\", \"remote\": \"string|null\"}",
+  "system_prompt": "你是資料抽取工具。只輸出一個原始 JSON 物件本身：第一個字元必須是 {，最後一個字元必須是 }。不要使用 ``` 程式碼區塊，不要加任何說明。",
+  "expected_answer": {
+    "file": "D:\\研究\\a.txt",
+    "schedule": {
+      "days": [
+        "週一",
+        "週四"
+      ],
+      "start": "21:07"
+    },
+    "keepDays": 14,
+    "compress": false,
+    "remote": null
+  },
+  "max_tokens": 512,
+  "raw_output": "{\"file\": \"D:\\\\研究\\\\a.txt\", \"schedule\": {\"days\": [\"星期一\", \"星期四\"], \"start\": \"21:07\"}, \"keepDays\": 14, \"compress\": false, \"remote\": null}",
+  "ttft_ms": 238.71869999993578,
+  "total_ms": 1332.2245999997904,
+  "finish_reason": "stop",
+  "input_tokens": 229,
+  "output_tokens": 55,
+  "generation_tps": 49.38515482246037,
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 229,
+    "prompt_ms": 218.339,
+    "prompt_per_token_ms": 0.9534454148471616,
+    "prompt_per_second": 1048.8277403487239,
+    "predicted_n": 55,
+    "predicted_ms": 1093.446,
+    "predicted_per_token_ms": 20.249,
+    "predicted_per_second": 49.38515482246037
+  },
+  "timestamp": "2026-12-18T07:36:25.398956+00:00",
+  "retry_count": 0,
+  "error": null,
+  "session": "run-20261218-152840-912663",
+  "correct": 0,
+  "strict_correct": 0,
+  "format_correct": 1,
+  "content_correct": 0,
+  "unanswered": 0,
+  "raw_parse": 1,
+  "tolerant_parse": 1,
+  "root_object": 1,
+  "schema_ok": 1,
+  "field_acc": 0.8,
+  "exact_strict": 0,
+  "exact_tolerant": 0,
+  "fenced": 0,
+  "issues": [
+    "$.schedule.days[0]:value",
+    "$.schedule.days[1]:value"
+  ]
+}

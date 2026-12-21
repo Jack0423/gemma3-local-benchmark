@@ -1,0 +1,7 @@
+# 補充實驗 v4
+原專案 af48572acc603a039da98e4531cea61be033d1be，GitHub HEAD 同版。Windows Python 3.10.11，安裝 requirements.txt。執行 Run-V4-Tests.cmd 可接續本輪，自動在單一程序鎖內切換模型、統計、稽核及打包。不能同時開兩份。中斷後等本輪 llama-server 釋放 8080。每題先落地 .raw 再寫成 .json，意外中止若同時有兩者請先核對原文。原文保存在 raw_output，空值不當成零。僅在主機保持開機、已登入、電源與硬碟正常時能持續運作。worker.log 與 worker-error.log 記錄背景輸出，progress.json 看狀態，milestones.jsonl 看各模型進度，exceptions.jsonl 保留例外。
+ 
+分析以 experiment/results/v4-20261218-150936 為根。formal 和 repeat 逐題檔是主要證據，precheck、probe 及 warmup 不列入。summary_v4 各任務、各科與效能，statistical_analysis 配對及交互作用，control.csv 含歷史 A、D，paired.csv 的 low、high、diff_pp 單位為百分點。歷史重建在 rebuilt，v2、v3 環境與程式雜湊比較在 history_checks，正式 GPU 監測在 run-*。重建時先於原版專案展開，保留檔案原始換行，使用 Analyze-V4-Results.cmd，不需要模型；會重新計算 ZIP。獨立解壓可用 python -B -X utf8 experiment/v4/analyze_v4.py 以封存資料重算統計，不需要原專案其餘歷史檔。抽樣重建執行 sample_tmmlu.py，缺少原始 CSV 時依 revision 下載。驗算執行 answer_validation.py 和 score_v4.py。validate_questions.py 另會載入全部模型做三次非正式試機，已凍結的正式資料請勿原地重建。完整重跑請在獨立專案副本移開舊 v4 結果與 manifest 並設定環境變數 V4_RUN 為新 v4-時間戳記，依序執行 common.py、sample_tmmlu.py、rescore_v3.py、validate_questions.py、freeze.py 以及根目錄 Run-V4-Tests.cmd。相同電腦與模型路徑才能直接重跑，異機需檢視硬體與路徑防護，修改即屬新版本。
+
+來源見 TMMLU_README.md 與 https://huggingface.co/datasets/ikala/tmmluplus ，論文 https://arxiv.org/abs/2403.01858 。官方 test 零起算 index，雜湊分別為題幹 UTF-8、依 CSV 欄序預設 JSON 空白且不轉義中文的列、原始 CSV bytes。未重新散布整庫。
+27B 的發行檔名為 IQ3_M，b12560 實讀 IQ3_S mix，包含 iq3_s、q4_K、q6_K。12B Q4_K_M 包含 q4_K、q6_K。勿把標稱位數視為每個張量都相同。

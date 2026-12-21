@@ -1,0 +1,282 @@
+{
+  "run": "F:\\LocalLLM\\experiment\\results\\v2-20261120-215208",
+  "models": {
+    "12b-q4": {
+      "direct_math_reg": [
+        17,
+        50
+      ],
+      "direct_math_hard": [
+        17,
+        50
+      ],
+      "reason_math_reg": [
+        47,
+        50
+      ],
+      "reason_math_hard": [
+        47,
+        50
+      ],
+      "choice_reg": [
+        48,
+        50
+      ],
+      "choice_hard": [
+        23,
+        30
+      ],
+      "json_direct": [
+        0,
+        50
+      ],
+      "json_system": [
+        45,
+        50
+      ],
+      "direct_all": [
+        105,
+        230
+      ],
+      "core": [
+        210,
+        230
+      ],
+      "json_layers_direct": {
+        "raw_parse": 0.0,
+        "fenced": 50.0,
+        "tolerant_parse": 50.0,
+        "root_object": 50.0,
+        "schema_ok": 50.0,
+        "field_acc": 47.5,
+        "exact_strict": 0.0,
+        "exact_tolerant": 45.0
+      },
+      "json_layers_json_system": {
+        "raw_parse": 50.0,
+        "fenced": 0.0,
+        "tolerant_parse": 50.0,
+        "root_object": 50.0,
+        "schema_ok": 50.0,
+        "field_acc": 47.5,
+        "exact_strict": 45.0,
+        "exact_tolerant": 45.0
+      }
+    },
+    "12b-q8": {
+      "direct_math_reg": [
+        20,
+        50
+      ],
+      "direct_math_hard": [
+        16,
+        50
+      ],
+      "reason_math_reg": [
+        49,
+        50
+      ],
+      "reason_math_hard": [
+        49,
+        50
+      ],
+      "choice_reg": [
+        49,
+        50
+      ],
+      "choice_hard": [
+        24,
+        30
+      ],
+      "json_direct": [
+        0,
+        50
+      ],
+      "json_system": [
+        42,
+        50
+      ],
+      "direct_all": [
+        109,
+        230
+      ],
+      "core": [
+        213,
+        230
+      ],
+      "json_layers_direct": {
+        "raw_parse": 0.0,
+        "fenced": 50.0,
+        "tolerant_parse": 50.0,
+        "root_object": 49.0,
+        "schema_ok": 49.0,
+        "field_acc": 46.5,
+        "exact_strict": 0.0,
+        "exact_tolerant": 44.0
+      },
+      "json_layers_json_system": {
+        "raw_parse": 50.0,
+        "fenced": 0.0,
+        "tolerant_parse": 50.0,
+        "root_object": 50.0,
+        "schema_ok": 47.0,
+        "field_acc": 46.5,
+        "exact_strict": 42.0,
+        "exact_tolerant": 42.0
+      }
+    },
+    "27b-iq3": {
+      "direct_math_reg": [
+        23,
+        50
+      ],
+      "direct_math_hard": [
+        22,
+        50
+      ],
+      "reason_math_reg": [
+        50,
+        50
+      ],
+      "reason_math_hard": [
+        50,
+        50
+      ],
+      "choice_reg": [
+        50,
+        50
+      ],
+      "choice_hard": [
+        26,
+        30
+      ],
+      "json_direct": [
+        0,
+        50
+      ],
+      "json_system": [
+        50,
+        50
+      ],
+      "direct_all": [
+        121,
+        230
+      ],
+      "core": [
+        226,
+        230
+      ],
+      "json_layers_direct": {
+        "raw_parse": 0.0,
+        "fenced": 50.0,
+        "tolerant_parse": 50.0,
+        "root_object": 49.0,
+        "schema_ok": 49.0,
+        "field_acc": 46.5,
+        "exact_strict": 0.0,
+        "exact_tolerant": 44.0
+      },
+      "json_layers_json_system": {
+        "raw_parse": 50.0,
+        "fenced": 0.0,
+        "tolerant_parse": 50.0,
+        "root_object": 50.0,
+        "schema_ok": 50.0,
+        "field_acc": 50.0,
+        "exact_strict": 50.0,
+        "exact_tolerant": 50.0
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "first": "27b-iq3",
+      "second": "12b-q8",
+      "kind": "主比較",
+      "diff": 0.05652173913043478,
+      "ci95": [
+        0.00909090909090909,
+        0.11403508771929824
+      ],
+      "clusters": 165,
+      "first_only": 15,
+      "second_only": 2,
+      "p": 0.002349853515625,
+      "p_holm": 0.00469970703125
+    },
+    {
+      "first": "12b-q8",
+      "second": "12b-q4",
+      "kind": "次要",
+      "diff": 0.013043478260869565,
+      "ci95": [
+        -0.02262443438914027,
+        0.043689320388349516
+      ],
+      "clusters": 165,
+      "first_only": 6,
+      "second_only": 3,
+      "p": 0.5078125,
+      "p_holm": 0.5078125
+    },
+    {
+      "first": "27b-iq3",
+      "second": "12b-q4",
+      "kind": "次要",
+      "diff": 0.06956521739130435,
+      "ci95": [
+        0.023622047244094488,
+        0.12663755458515283
+      ],
+      "clusters": 165,
+      "first_only": 18,
+      "second_only": 2,
+      "p": 0.0004024505615234375,
+      "p_holm": 0.0012073516845703125
+    }
+  ],
+  "bench": {
+    "12b-q4": {
+      "pp512": [
+        3597.016332,
+        54.55804
+      ],
+      "tg128": [
+        88.795824,
+        3.347397
+      ],
+      "peak": 8963,
+      "baseline": 1278.0,
+      "dedicated": 7521.594,
+      "shared": 86.0
+    },
+    "12b-q8": {
+      "pp512": [
+        3433.440607,
+        49.082628
+      ],
+      "tg128": [
+        58.578138,
+        1.702449
+      ],
+      "peak": 13921,
+      "baseline": 1480.0,
+      "dedicated": 12489.633,
+      "shared": 86.0
+    },
+    "27b-iq3": {
+      "pp512": [
+        1867.055505,
+        8.577254
+      ],
+      "tg128": [
+        52.792118,
+        0.150435
+      ],
+      "peak": 14128,
+      "baseline": 1483.0,
+      "dedicated": 12585.641,
+      "shared": 90.0
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "state": "complete",
+  "time": "2026-12-18T07:52:51.649408+00:00",
+  "formal": 1080,
+  "repeat": 60,
+  "path": "F:\\LocalLLM\\Gemma3-v4-supplement.zip",
+  "size": 8592795,
+  "sha256": "dd6fd6c4b53cc9fbf3e97a8dc0c43cd628ad215fa1769f9f8886c81aa3ff5791",
+  "verified": true
+}

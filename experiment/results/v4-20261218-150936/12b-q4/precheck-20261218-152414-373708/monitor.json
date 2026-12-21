@@ -1,0 +1,4 @@
+{
+  "samples": 51,
+  "error": "RuntimeError('PdhAddEnglishCounterW failed: -1073738808')"
+}
